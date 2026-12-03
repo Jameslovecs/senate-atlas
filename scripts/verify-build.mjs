@@ -1,0 +1,8 @@
+import {readFile,access,stat} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const html=await readFile('dist/index.html','utf8'),data=JSON.parse(await readFile('dist/data.json','utf8'));
+for(const file of ['app.js','model.js','i18n.js','style.css','favicon.svg','manifest.webmanifest','.nojekyll'])await access('dist/'+file);
+assert.match(html,/type="module"/);assert.match(html,/Content-Security-Policy/);assert.doesNotMatch(html,/https?:\/\/.*(?:analytics|googletagmanager)/);
+for(const m of data.members){if(m.photo){const info=await stat('dist/'+m.photo);assert.ok(info.size>1000,'Invalid portrait: '+m.id)}assert.equal(m.policyCount,data.policies.filter(p=>p.senatorId===m.id).length);}
+assert.equal(data.members.length,100);assert.equal(data.meta.policySenatorCount,6);
+console.log('Static asset, portrait, policy count and CSP checks passed.');

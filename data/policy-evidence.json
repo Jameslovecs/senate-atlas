@@ -1,0 +1,254 @@
+[
+  {
+    "id": "warren-cfpb-20250210",
+    "senatorId": "W000817",
+    "topic": { "en": "Consumer financial protection", "zh": "金融消费者保护" },
+    "stance": {
+      "en": "Defended keeping the Consumer Financial Protection Bureau operating and enforcing consumer protections.",
+      "zh": "主张维持消费者金融保护局的运作，并继续执行消费者保护措施。"
+    },
+    "evidence": {
+      "en": "In remarks at CFPB headquarters, Warren opposed efforts to shut down the agency and called for its enforcement work to continue.",
+      "zh": "沃伦在消费者金融保护局总部发表讲话，反对关闭该机构的行动，并呼吁继续开展执法工作。"
+    },
+    "sourceTitle": "Warren’s remarks defending the CFPB",
+    "sourceUrl": "https://www.warren.senate.gov/newsroom/press-releases/at-cfpb-headquarters-warren-sounds-alarm-on-elon-musks-attack-against-consumer-financial-protection-bureau/",
+    "publishedAt": "2025-02-10",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "Records her remarks on this date; it is not a vote or a determination of the agency’s current status.",
+      "zh": "此记录反映她在该日的公开讲话，并非投票记录，也不用于认定该机构目前的状态。"
+    }
+  },
+  {
+    "id": "warren-stablecoin-affiliations-20250509",
+    "senatorId": "W000817",
+    "topic": { "en": "Big Tech and stablecoins", "zh": "大型科技企业与稳定币" },
+    "stance": {
+      "en": "Called for the GENIUS Act to bar major technology and commercial companies from owning or affiliating with stablecoin companies.",
+      "zh": "呼吁在《GENIUS 法案》中禁止大型科技及商业企业拥有稳定币公司或与其建立关联。"
+    },
+    "evidence": {
+      "en": "Her committee statement requested this restriction while raising concerns about financial privacy and companies controlling access to payments.",
+      "zh": "她在委员会发布的声明中要求加入这一限制，并对金融隐私及企业控制支付服务准入表示担忧。"
+    },
+    "sourceTitle": "Warren Statement on Reports of Meta’s Newest Crypto Project",
+    "sourceUrl": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-reports-of-metas-newest-crypto-project",
+    "publishedAt": "2025-05-09",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "This was a requested change to the bill under consideration in May 2025, not a description of the final law.",
+      "zh": "这是对2025年5月审议中法案提出的修改要求，并非对最终法律条文的描述。"
+    }
+  },
+  {
+    "id": "scott-firm-20250306",
+    "senatorId": "S001184",
+    "topic": { "en": "Bank supervision and access", "zh": "银行监管与服务准入" },
+    "stance": {
+      "en": "Proposed removing reputational risk from federal bank supervision to address denial of banking services to lawful customers.",
+      "zh": "提议从联邦银行监管中移除声誉风险因素，以应对合法客户被拒绝提供银行服务的问题。"
+    },
+    "evidence": {
+      "en": "Scott announced the Financial Integrity and Regulation Management (FIRM) Act, which would eliminate references to reputational risk in supervisory assessments of financial institutions.",
+      "zh": "斯科特宣布提出《金融诚信与监管管理法案》（FIRM Act），拟从金融机构监管评估中删除有关声誉风险的规定。"
+    },
+    "sourceTitle": "Scott Leads Effort to Combat Debanking",
+    "sourceUrl": "https://www.banking.senate.gov/newsroom/majority/scott-leads-effort-to-combat-debanking",
+    "publishedAt": "2025-03-06",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "An introduction announcement establishes his proposal, not enactment or a verified effect on access to banking.",
+      "zh": "提出法案的公告可证明其政策主张，但不能证明法案已成为法律，或已改善银行服务准入。"
+    }
+  },
+  {
+    "id": "scott-genius-20250313",
+    "senatorId": "S001184",
+    "topic": { "en": "Payment stablecoin regulation", "zh": "支付型稳定币监管" },
+    "stance": {
+      "en": "Supported a federal framework for payment stablecoins, including one-to-one reserve backing and anti-money-laundering compliance.",
+      "zh": "支持建立支付型稳定币联邦监管框架，包括一比一储备支持及反洗钱合规要求。"
+    },
+    "evidence": {
+      "en": "At the GENIUS Act committee markup, Scott endorsed these requirements and argued that clearer rules would protect consumers and support U.S. innovation.",
+      "zh": "在委员会审议《GENIUS 法案》时，斯科特支持上述要求，并表示明确规则有助于保护消费者及支持美国创新。"
+    },
+    "sourceTitle": "Scott Advances Stablecoin, Debanking Legislation Out of Banking Committee",
+    "sourceUrl": "https://www.banking.senate.gov/newsroom/majority/scott-advances-stablecoin-debanking-legislation-out-of-banking-committee",
+    "publishedAt": "2025-03-13",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "The source reports committee advancement and his remarks, not his later floor vote or the policy’s measured effects.",
+      "zh": "来源报道的是委员会通过审议及其讲话，并非他之后在参议院全院的投票记录，也未验证政策实际效果。"
+    }
+  },
+  {
+    "id": "lummis-bitcoin-reserve-20250311",
+    "senatorId": "L000571",
+    "topic": { "en": "Strategic Bitcoin reserve", "zh": "战略比特币储备" },
+    "stance": {
+      "en": "Proposed a statutory U.S. Bitcoin reserve and a program to purchase one million bitcoins.",
+      "zh": "提议以立法设立美国比特币储备，并实施购入一百万枚比特币的计划。"
+    },
+    "evidence": {
+      "en": "Lummis announced the BITCOIN Act, describing Treasury-operated secure vaults, a purchase program, and protections for private holders’ self-custody rights.",
+      "zh": "卢米斯宣布提出《BITCOIN 法案》，内容包括由财政部运营的安全储存设施、购入计划，以及对私人持有者自行保管资产权利的保护。"
+    },
+    "sourceTitle": "Lummis introduces the BITCOIN Act",
+    "sourceUrl": "https://www.lummis.senate.gov/press-releases/lummis-colleagues-introduce-legislation-to-codify-trumps-revolutionary-strategic-bitcoin-reserve-secure-americas-financial-future/",
+    "publishedAt": "2025-03-11",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "Describes proposed legislation and purchases, not completed federal purchases or demonstrated debt reduction.",
+      "zh": "此记录描述拟议立法及购入计划，并不表示联邦政府已完成购入或已实现债务减少。"
+    }
+  },
+  {
+    "id": "lummis-rise-ai-20250612",
+    "senatorId": "L000571",
+    "topic": { "en": "AI liability and professional duties", "zh": "人工智能责任与专业人员义务" },
+    "stance": {
+      "en": "Proposed conditional liability protection for AI developers while retaining professional users’ responsibility for their advice and decisions.",
+      "zh": "提议为人工智能开发者提供附条件的责任保护，同时保留专业使用者对其建议和决策的责任。"
+    },
+    "evidence": {
+      "en": "Her RISE Act announcement ties developer safe-harbor protection to public model documentation and says licensed professionals must verify outputs and exercise due diligence.",
+      "zh": "她发布的《RISE 法案》公告将开发者安全港保护与公开模型文档相挂钩，并要求持牌专业人员核验输出、履行尽职义务。"
+    },
+    "sourceTitle": "Lummis introduces the RISE Act on professional AI use",
+    "sourceUrl": "https://www.lummis.senate.gov/press-releases/lummis-introduces-ai-legislation-to-foster-development-strengthen-professional-responsibility/",
+    "publishedAt": "2025-06-12",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "This is the office’s summary of a proposed liability rule, not a statement of current law or immunity in a particular case.",
+      "zh": "这是议员办公室对拟议责任规则的概述，并非现行法律说明，也不代表特定案件可获得豁免。"
+    }
+  },
+  {
+    "id": "warner-genius-20250617",
+    "senatorId": "W000805",
+    "topic": { "en": "Payment stablecoin regulation", "zh": "支付型稳定币监管" },
+    "stance": {
+      "en": "Supported the GENIUS Act as a framework for stablecoin issuer standards and consumer and national-security safeguards.",
+      "zh": "支持《GENIUS 法案》建立稳定币发行者标准，并提供消费者及国家安全保障。"
+    },
+    "evidence": {
+      "en": "After Senate passage, Warner welcomed the bill while separately expressing concerns about conflicts and abuses involving crypto assets.",
+      "zh": "参议院通过法案后，华纳发表声明表示欢迎，同时另行表达了对加密资产相关利益冲突及滥用行为的担忧。"
+    },
+    "sourceTitle": "Warner Applauds Senate Passage of the Bipartisan Genius Act",
+    "sourceUrl": "https://www.warner.senate.gov/newsroom/press-releases/warner-applauds-senate-passage-of-the-bipartisan-genius-act/",
+    "publishedAt": "2025-06-17",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "A statement of support following Senate passage is not independently checked roll-call evidence or proof of policy effects.",
+      "zh": "参议院通过法案后的支持声明，并不等于经过独立核对的记名投票记录，也不能证明政策效果。"
+    }
+  },
+  {
+    "id": "warner-access-20250507",
+    "senatorId": "W000805",
+    "topic": { "en": "Social platform competition", "zh": "社交平台竞争" },
+    "stance": {
+      "en": "Proposed data portability and interoperability requirements for very large communications platforms.",
+      "zh": "提议要求超大型通信平台支持数据可携带性及互操作性。"
+    },
+    "evidence": {
+      "en": "Warner reintroduced the ACCESS Act with Hawley and Blumenthal. His office described requirements for platforms with over 100 million monthly U.S. users to support switching services and trusted account-management services.",
+      "zh": "华纳与霍利、布卢门撒尔重新提出《ACCESS 法案》。其办公室说明，该提案要求美国月活跃用户超过一亿的平台支持用户转移服务，并允许受信任的服务协助管理账户。"
+    },
+    "sourceTitle": "Warner and colleagues reintroduce the ACCESS Act",
+    "sourceUrl": "https://www.warner.senate.gov/newsroom/press-releases/as-big-tech-fights-antitrust-enforcement-in-the-courts-warner-colleagues-reintroduce-bipartisan-legislation-to-encourage-competition-in-social-media/",
+    "publishedAt": "2025-05-07",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "An introduced proposal; the source does not establish enactment or measured effects on competition.",
+      "zh": "这是一项已提出的法案；来源未证明其已成为法律，也未验证其对竞争的实际影响。"
+    }
+  },
+  {
+    "id": "vanhollen-consumer-opt-in-20250714",
+    "senatorId": "V000128",
+    "topic": { "en": "Subscription consumer protection", "zh": "订阅服务消费者保护" },
+    "stance": {
+      "en": "Proposed requiring express informed consent before free trials become paid, automatically renewing subscriptions.",
+      "zh": "提议要求免费试用转为付费自动续订前，取得消费者明确的知情同意。"
+    },
+    "evidence": {
+      "en": "Van Hollen and Representative Clarke reintroduced the Consumer OPT-IN Act, including consent and renewal-notice requirements, refunds for violations, and FTC rulemaking authority.",
+      "zh": "范霍伦与众议员克拉克重新提出《Consumer OPT-IN 法案》，内容包括同意及续订通知要求、违规退款，以及联邦贸易委员会的规则制定权限。"
+    },
+    "sourceTitle": "Van Hollen and Clarke reintroduce the Consumer OPT-IN Act",
+    "sourceUrl": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-clarke-introduce-bill-to-safeguard-consumers-from-online-subscription-traps-require-companies-to-shift-from-opt-out-requirements-to-opt-in",
+    "publishedAt": "2025-07-14",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "A reintroduction announcement; it does not establish that these proposed requirements are in force.",
+      "zh": "此来源为重新提出法案的公告，并不能证明这些拟议要求已生效。"
+    }
+  },
+  {
+    "id": "vanhollen-shutdown-finance-20251009",
+    "senatorId": "V000128",
+    "topic": { "en": "Financial relief during shutdowns", "zh": "政府停摆期间的金融纾困" },
+    "stance": {
+      "en": "Proposed requiring regulators to encourage financial flexibility for workers and small businesses affected by government shutdowns.",
+      "zh": "提议要求监管机构鼓励金融机构，为受政府停摆影响的工作人员及小企业提供灵活安排。"
+    },
+    "evidence": {
+      "en": "Van Hollen and Alsobrooks introduced the Shutdown Guidance for Financial Institutions Act and urged regulators to encourage fee relief and flexible credit arrangements.",
+      "zh": "范霍伦与奥尔索布鲁克斯提出《金融机构政府停摆指导法案》，并敦促监管机构鼓励减免费用及灵活的信贷安排。"
+    },
+    "sourceTitle": "Van Hollen and Alsobrooks propose shutdown financial guidance",
+    "sourceUrl": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-alsobrooks-colleagues-take-action-to-protect-federal-workers-financial-health-as-shutdown-threatens-economic-hardship",
+    "publishedAt": "2025-10-09",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "The proposal concerns regulatory guidance; it does not guarantee fee waivers or relief from an individual lender.",
+      "zh": "该提案涉及监管指导，并不保证任何一家贷款机构会提供费用减免或纾困。"
+    }
+  },
+  {
+    "id": "britt-guard-fraud-20250730",
+    "senatorId": "B001319",
+    "topic": { "en": "Elder financial fraud", "zh": "针对老年人的金融诈骗" },
+    "stance": {
+      "en": "Proposed expanding state and local investigators’ access to blockchain tracing tools to combat financial scams targeting older people.",
+      "zh": "提议扩大州及地方调查人员获取区块链追踪工具的渠道，以打击针对老年人的金融诈骗。"
+    },
+    "evidence": {
+      "en": "Britt and Gillibrand introduced the GUARD Act to allow existing federal grants to fund investigative staff, training, and blockchain resources, with federal tracing assistance.",
+      "zh": "布里特与吉利布兰德提出《GUARD 法案》，允许使用现有联邦拨款资助调查人员、培训及区块链资源，并提供联邦追踪协助。"
+    },
+    "sourceTitle": "Britt and Gillibrand introduce the GUARD Act",
+    "sourceUrl": "https://www.britt.senate.gov/news/press-releases/u-s-senators-katie-britt-kirsten-gillibrand-introduce-bipartisan-legislation-to-protect-elderly-from-financial-fraud/",
+    "publishedAt": "2025-07-30",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "Documents a jointly announced proposal, not enactment or verified reductions in fraud losses.",
+      "zh": "此记录证明的是共同宣布的提案，并非立法完成或诈骗损失已减少的证据。"
+    }
+  },
+  {
+    "id": "britt-credit-access-20250414",
+    "senatorId": "B001319",
+    "topic": { "en": "Alternative credit history", "zh": "替代性信用记录" },
+    "stance": {
+      "en": "Supported allowing rent, utility, and telecom payment histories to be reported to credit bureaus to help people with limited credit records.",
+      "zh": "支持向征信机构报送房租、公用事业及电信缴费记录，以帮助信用记录较少的人群。"
+    },
+    "evidence": {
+      "en": "Britt joined Tim Scott in introducing the Credit Access and Inclusion Act and argued that on-time non-loan payments should help consumers build credit histories.",
+      "zh": "布里特参与蒂姆·斯科特提出的《信贷准入与包容法案》，并主张按时支付非贷款账单应有助于消费者建立信用记录。"
+    },
+    "sourceTitle": "Britt and Scott support the Credit Access and Inclusion Act",
+    "sourceUrl": "https://www.britt.senate.gov/news/press-releases/u-s-senators-katie-britt-tim-scott-colleagues-lead-bill-to-expand-access-to-credit-for-hardworking-americans/",
+    "publishedAt": "2025-04-14",
+    "sourceType": "Official statement",
+    "caveat": {
+      "en": "Records her participation in Scott’s proposal, not a verified floor vote or a guarantee of higher credit scores.",
+      "zh": "此记录反映她参与支持斯科特的提案，并非经过核对的全院投票记录，也不保证信用分数会提高。"
+    }
+  }
+]

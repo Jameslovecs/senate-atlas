@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+data/raw/
+data/candidate/
+coverage/
+*.log
+.openai/*.local.*
