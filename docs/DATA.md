@@ -2,14 +2,14 @@
 
 ## Sources
 
-| Data | Source | Snapshot / edition |
-| --- | --- | --- |
-| Current member names, parties, states, classes, websites, Bioguide IDs | Senate member XML | 2026-12-03 |
-| Committee membership and chair/ranking labels | Senate committee assignment table | 2026-12-03 |
-| Education, career and election history | GPO Congressional Directory | 2026-02-20 edition |
-| Profile summaries and tags | Editorial paraphrases of the matched biography | Reviewed for this release |
-| Policy evidence | Dated senator/committee press releases | Original dates shown per record |
-| Portraits | unitedstates/images, keyed by Bioguide ID | Downloaded 2026-12-03; may be historical |
+| Data                                                                   | Source                                         | Snapshot / edition                       |
+| ---------------------------------------------------------------------- | ---------------------------------------------- | ---------------------------------------- |
+| Current member names, parties, states, classes, websites, Bioguide IDs | Senate member XML                              | 2026-12-03                               |
+| Committee membership and chair/ranking labels                          | Senate committee assignment table              | 2026-12-03                               |
+| Education, career and election history                                 | GPO Congressional Directory                    | 2026-02-20 edition                       |
+| Profile summaries and tags                                             | Editorial paraphrases of the matched biography | Reviewed for this release                |
+| Policy evidence                                                        | Dated senator/committee press releases         | Original dates shown per record          |
+| Portraits                                                              | unitedstates/images, keyed by Bioguide ID      | Downloaded 2026-12-03; may be historical |
 
 Every policy record contains a source URL, title, publication date, English/Chinese paraphrase, and a caveat separating the public statement from independently verified outcomes. Source types are explicit. Policy records in this release are official statements, not a vote database.
 
@@ -62,7 +62,10 @@ Required fields:
   "id": "stable-unique-record-id",
   "senatorId": "W000817",
   "topic": { "en": "Topic", "zh": "议题" },
-  "stance": { "en": "What was supported or proposed", "zh": "支持或提议了什么" },
+  "stance": {
+    "en": "What was supported or proposed",
+    "zh": "支持或提议了什么"
+  },
   "evidence": { "en": "What the source supports", "zh": "来源能支持的内容" },
   "sourceTitle": "Official source title",
   "sourceUrl": "https://www.senate.gov/",

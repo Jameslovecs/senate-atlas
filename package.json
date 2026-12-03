@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "description": "A bilingual, source-backed guide to U.S. senators and hearing context.",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",

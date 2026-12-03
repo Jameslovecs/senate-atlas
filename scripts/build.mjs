@@ -1,25 +1,155 @@
-import {readFile,writeFile,mkdir,rm,cp,readdir} from 'node:fs/promises';
-import {committeeNames,states} from '../src/i18n.js';
-import {committeeId} from '../src/model.js';
-const read=async p=>JSON.parse(await readFile(p,'utf8'));
-const raw=await read('data/senators.json');
-const summaries=await read('data/profile-summaries.json');
-const policies=await read('data/policy-evidence.json');
-const details=await read('data/committee-context.json');
-const files=new Set(await readdir('public/portraits'));
-const aliases={W000817:'Elizabeth Warren 伊丽莎白 沃伦',S001184:'Tim Scott 蒂姆 斯科特',S000033:'Bernie Sanders 伯尼 桑德斯',S000148:'Chuck Schumer 查克 舒默',C001098:'Ted Cruz 特德 克鲁兹',H001089:'Josh Hawley 乔什 霍利',M000355:'Mitch McConnell 米奇 麦康奈尔',L000571:'Cynthia Lummis 辛西娅 卢米斯',V000128:'Chris Van Hollen 克里斯 范霍伦',B001319:'Katie Britt 凯蒂 布里特',W000805:'Mark Warner 马克 沃纳',C000127:'Maria Cantwell 玛丽亚 坎特韦尔'};
-const all=[];
-for(const m of raw.members){
- const b=summaries[m.id];if(!b)throw Error('Missing summary: '+m.id);if(b.sourceName!==m.name)throw Error('Summary identity changed; review '+m.id);
- const committees=m.committees.map(c=>({id:committeeId(c),name:c.name.replace(/\s*\((Chairman|Ranking|Cochairman|Vice Chairman)\)\s*$/,''),role:/\(Ranking\)/.test(c.name)?'ranking':/\((Chairman|Cochairman)\)/.test(c.name)?'chair':'member',url:c.url}));
- all.push({id:m.id,name:m.name,policyCount:policies.filter(p=>p.senatorId===m.id).length,first_name:m.first_name,last_name:m.last_name,state:m.state,stateName:{en:states[m.state][0],zh:states[m.state][1]},party:m.party,class:m.class,website:m.website,bioguide_id:m.id,bio:m.bio,sections:m.sections,committees,aliases:aliases[m.id]||'',summary:b.summary,backgroundTags:b.backgroundTags||[],photo:files.has(m.id+'.jpg')?'portraits/'+m.id+'.jpg':null,biographySource:m.bio?'https://www.govinfo.gov/content/pkg/CDIR-'+raw.bioEdition+'/pdf/CDIR-'+raw.bioEdition+'.pdf':null,biographyVerified:!!m.bio});
+import { readFile, writeFile, mkdir, rm, cp, readdir } from "node:fs/promises";
+import { committeeNames, states } from "../src/i18n.js";
+import { committeeId } from "../src/model.js";
+const read = async (p) => JSON.parse(await readFile(p, "utf8"));
+const raw = await read("data/senators.json");
+const summaries = await read("data/profile-summaries.json");
+const policies = await read("data/policy-evidence.json");
+const details = await read("data/committee-context.json");
+const files = new Set(await readdir("public/portraits"));
+const aliases = {
+  W000817: "Elizabeth Warren 伊丽莎白 沃伦",
+  S001184: "Tim Scott 蒂姆 斯科特",
+  S000033: "Bernie Sanders 伯尼 桑德斯",
+  S000148: "Chuck Schumer 查克 舒默",
+  C001098: "Ted Cruz 特德 克鲁兹",
+  H001089: "Josh Hawley 乔什 霍利",
+  M000355: "Mitch McConnell 米奇 麦康奈尔",
+  L000571: "Cynthia Lummis 辛西娅 卢米斯",
+  V000128: "Chris Van Hollen 克里斯 范霍伦",
+  B001319: "Katie Britt 凯蒂 布里特",
+  W000805: "Mark Warner 马克 沃纳",
+  C000127: "Maria Cantwell 玛丽亚 坎特韦尔",
+};
+const all = [];
+for (const m of raw.members) {
+  const b = summaries[m.id];
+  if (!b) throw Error("Missing summary: " + m.id);
+  if (b.sourceName !== m.name)
+    throw Error("Summary identity changed; review " + m.id);
+  const committees = m.committees.map((c) => ({
+    id: committeeId(c),
+    name: c.name.replace(
+      /\s*\((Chairman|Ranking|Cochairman|Vice Chairman)\)\s*$/,
+      "",
+    ),
+    role: /\(Ranking\)/.test(c.name)
+      ? "ranking"
+      : /\((Chairman|Cochairman)\)/.test(c.name)
+        ? "chair"
+        : "member",
+    url: c.url,
+  }));
+  all.push({
+    id: m.id,
+    name: m.name,
+    policyCount: policies.filter((p) => p.senatorId === m.id).length,
+    first_name: m.first_name,
+    last_name: m.last_name,
+    state: m.state,
+    stateName: { en: states[m.state][0], zh: states[m.state][1] },
+    party: m.party,
+    class: m.class,
+    website: m.website,
+    bioguide_id: m.id,
+    bio: m.bio,
+    sections: m.sections,
+    committees,
+    aliases: aliases[m.id] || "",
+    summary: b.summary,
+    backgroundTags: b.backgroundTags || [],
+    photo: files.has(m.id + ".jpg") ? "portraits/" + m.id + ".jpg" : null,
+    biographySource: m.bio
+      ? "https://www.govinfo.gov/content/pkg/CDIR-" +
+        raw.bioEdition +
+        "/pdf/CDIR-" +
+        raw.bioEdition +
+        ".pdf"
+      : null,
+    biographyVerified: !!m.bio,
+  });
 }
-const committeeMap=new Map();for(const m of all)for(const c of m.committees){if(!committeeMap.has(c.id)){const n=committeeNames[c.id]||[c.name,c.name];committeeMap.set(c.id,{id:c.id,name:{en:n[0],zh:n[1]},url:c.url,...details[c.id]})}}
-const dataset={meta:{schemaVersion:1,retrieved:raw.retrieved,bioEdition:raw.bioEdition,policyReviewed:'2026-12-03',recordCount:all.length,biographyCount:all.filter(m=>m.bio).length,policyRecordCount:policies.length,policySenatorCount:new Set(policies.map(p=>p.senatorId)).size,sources:[{title:'U.S. Senate member directory',url:'https://www.senate.gov/general/contact_information/senators_cfm.xml',retrieved:raw.retrieved},{title:'Committee assignments',url:'https://www.senate.gov/general/committee_assignments/assignments.htm',retrieved:raw.retrieved},{title:'Congressional Directory',url:'https://www.govinfo.gov/content/pkg/CDIR-'+raw.bioEdition+'/pdf/CDIR-'+raw.bioEdition+'.pdf',published:raw.bioEdition},{title:'Portrait collection',url:'https://github.com/unitedstates/images',retrieved:raw.retrieved}],knownGaps:all.filter(m=>!m.bio||!m.committees.length).map(m=>({id:m.id,name:m.name,biography:!!m.bio,committees:!!m.committees.length}))},members:all,committees:[...committeeMap.values()].sort((a,b)=>a.name.en.localeCompare(b.name.en)),policies};
-if(all.length!==100||new Set(all.map(m=>m.id)).size!==100)throw Error('Expected 100 unique members; review roster changes before building.');
-for(const p of policies)if(!all.find(m=>m.id===p.senatorId))throw Error('Policy has unknown senator: '+p.id);
-await mkdir('dist',{recursive:true});for(const f of await readdir('dist'))await rm('dist/'+f,{force:true,recursive:true});
-await cp('public','dist',{recursive:true});for(const file of ['index.html','app.js','model.js','i18n.js','style.css'])await cp('src/'+file,'dist/'+file);
-await writeFile('dist/data.json',JSON.stringify(dataset));await writeFile('dist/.nojekyll','');
-await cp('src/index.html','dist/404.html');
-console.log(`Built ${all.length} profiles, ${dataset.meta.biographyCount} biographies, ${policies.length} policy records. No API keys or runtime dependencies.`);
+const committeeMap = new Map();
+for (const m of all)
+  for (const c of m.committees) {
+    if (!committeeMap.has(c.id)) {
+      const n = committeeNames[c.id] || [c.name, c.name];
+      committeeMap.set(c.id, {
+        id: c.id,
+        name: { en: n[0], zh: n[1] },
+        url: c.url,
+        ...details[c.id],
+      });
+    }
+  }
+const dataset = {
+  meta: {
+    schemaVersion: 1,
+    retrieved: raw.retrieved,
+    bioEdition: raw.bioEdition,
+    policyReviewed: "2026-12-03",
+    recordCount: all.length,
+    biographyCount: all.filter((m) => m.bio).length,
+    policyRecordCount: policies.length,
+    policySenatorCount: new Set(policies.map((p) => p.senatorId)).size,
+    sources: [
+      {
+        title: "U.S. Senate member directory",
+        url: "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+        retrieved: raw.retrieved,
+      },
+      {
+        title: "Committee assignments",
+        url: "https://www.senate.gov/general/committee_assignments/assignments.htm",
+        retrieved: raw.retrieved,
+      },
+      {
+        title: "Congressional Directory",
+        url:
+          "https://www.govinfo.gov/content/pkg/CDIR-" +
+          raw.bioEdition +
+          "/pdf/CDIR-" +
+          raw.bioEdition +
+          ".pdf",
+        published: raw.bioEdition,
+      },
+      {
+        title: "Portrait collection",
+        url: "https://github.com/unitedstates/images",
+        retrieved: raw.retrieved,
+      },
+    ],
+    knownGaps: all
+      .filter((m) => !m.bio || !m.committees.length)
+      .map((m) => ({
+        id: m.id,
+        name: m.name,
+        biography: !!m.bio,
+        committees: !!m.committees.length,
+      })),
+  },
+  members: all,
+  committees: [...committeeMap.values()].sort((a, b) =>
+    a.name.en.localeCompare(b.name.en),
+  ),
+  policies,
+};
+if (all.length !== 100 || new Set(all.map((m) => m.id)).size !== 100)
+  throw Error(
+    "Expected 100 unique members; review roster changes before building.",
+  );
+for (const p of policies)
+  if (!all.find((m) => m.id === p.senatorId))
+    throw Error("Policy has unknown senator: " + p.id);
+await mkdir("dist", { recursive: true });
+for (const f of await readdir("dist"))
+  await rm("dist/" + f, { force: true, recursive: true });
+await cp("public", "dist", { recursive: true });
+for (const file of ["index.html", "app.js", "model.js", "i18n.js", "style.css"])
+  await cp("src/" + file, "dist/" + file);
+await writeFile("dist/data.json", JSON.stringify(dataset));
+await writeFile("dist/.nojekyll", "");
+await cp("src/index.html", "dist/404.html");
+console.log(
+  `Built ${all.length} profiles, ${dataset.meta.biographyCount} biographies, ${policies.length} policy records. No API keys or runtime dependencies.`,
+);
