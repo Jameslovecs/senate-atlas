@@ -90,5 +90,6 @@ The site remains free and has no runtime dependencies. Print/PDF output remains 
 - Browser: downloaded and inspected the Chinese Huang brief; switched language while retaining the selected hearing.
 - Browser: searched Pelosi, opened her profile and photo-credit page; viewed the Court portrait collection and Roberts profile; verified President/VP photographs and Chinese executive-department content.
 - Browser console: no errors during the checked local flows.
+- Public release: GitHub Actions passed all 30 tests. Anonymous HTTPS requests returned 200 for the page, dataset, new modules/styles, and representative House, Court, witness, and all three venue photographs. Their bytes matched the tested local build. The live hearing page also rendered the updated Chinese copy and photographs in the browser.
 
 Thirteen House members and twelve other hearing witnesses still have no reviewed photo. The UI shows labeled initials rather than substituting another person. Native print/PDF output retains the earlier browser-specific verification limitation; Markdown download is verified.
