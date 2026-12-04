@@ -3,6 +3,10 @@ import { committeeNames, states } from "../src/i18n.js";
 import { committeeId } from "../src/model.js";
 const read = async (p) => JSON.parse(await readFile(p, "utf8"));
 import { validateHearings } from "../src/hearing-model.js";
+import { validateCivics } from "../src/civics-model.js";
+const [house, government, learning, events] = await Promise.all([
+  "data/house-members.json", "data/government.json", "data/learning-guide.json", "data/politics-events.json",
+].map(read));
 const hearings = await read("data/hearings.json");
 const raw = await read("data/senators.json");
 const summaries = await read("data/profile-summaries.json");
@@ -86,7 +90,8 @@ for (const m of all)
   }
 const dataset = {
   meta: {
-    schemaVersion: 2,
+    schemaVersion: 3,
+    civicsReviewed: learning.reviewedAt,
     hearingReviewed: "2026-12-03",
     hearingCount: hearings.length,
     retrieved: raw.retrieved,
@@ -138,7 +143,12 @@ const dataset = {
   ),
   policies,
   hearings,
+  house,
+  government,
+  learning,
+  events,
 };
+validateCivics(dataset);
 validateHearings(hearings, all, new Set(committeeMap.keys()));
 if (all.length !== 100 || new Set(all.map((m) => m.id)).size !== 100)
   throw Error(
@@ -159,6 +169,9 @@ for (const file of [
   "style.css",
   "hearings.js",
   "hearing-model.js",
+  "civics.js",
+  "civics-model.js",
+  "civics.css",
 ])
   await cp("src/" + file, "dist/" + file);
 await writeFile("dist/data.json", JSON.stringify(dataset));

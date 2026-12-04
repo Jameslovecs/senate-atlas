@@ -1,6 +1,6 @@
 # Architecture
 
-Senate Atlas is a dependency-free static application. Node builds the site; the browser runs native JavaScript modules. There is no server-side application or database.
+Civic Atlas is a dependency-free static application. Node builds the site; the browser runs native JavaScript modules. There is no server-side application or database.
 
 ## Why static
 
@@ -16,10 +16,25 @@ The launch task is public-source research, filtering, comparison, and briefing e
 - `src/style.css`: responsive layouts, reduced-motion behavior, focus indicators, and briefing print styles.
 - `scripts/build.mjs`: validates identities, joins reviewed datasets, copies assets, and generates `dist/data.json`.
 
+## Civics extension
+
+`src/civics-model.js` provides combined chamber filters, a bilingual search index, progress validation, guide export, and data validation. `src/civics.js` renders the home, lessons, institutions, House/justice profiles, events, glossary, and search. `src/civics.css` extends the original directory style.
+
+Schema version 3 retains the original `members` array for the 100-member Senate snapshot, and adds `house`, `government`, `learning`, and `events`. This preserves existing hearing and comparison identities. House routes use `#house/ID`; senators retain `#profile/ID`. Global index IDs include the collection type.
+
 ## URLs
 
 The app uses hash routes so deep links work on a GitHub Pages project subpath without server rewrites:
 
+- `#home?lang=zh` (new default route is `home`)
+- `#learn/branches?lang=en`
+- `#institutions?branch=executive&department=treasury&lang=zh`
+- `#people?chamber=house&state=CA&district=11&lang=en`
+- `#house/P000197?lang=zh`
+- `#justice/roberts?lang=en`
+- `#event/loper-bright-2024?lang=zh`
+- `#glossary?term=veto&lang=en`
+- `#search?q=Treasury&lang=en`
 - `#directory?lang=en&q=Warren`
 - `#profile/W000817?lang=zh`
 - `#committee/SSBK?lang=en`
@@ -32,7 +47,7 @@ Directory filters and hearing/person selections are encoded in the URL. Saved-pr
 
 ## Persistence
 
-Browser local storage contains only language, bookmarked IDs, and comparison IDs. Unknown/stale IDs and malformed storage are ignored. Hearings require no free-form topic or notes. Downloads are generated locally from reviewed public records.
+Browser local storage contains language, bookmarked senator IDs, comparison IDs, and completed lesson IDs. Unknown/stale IDs and malformed storage are ignored. Hearings require no free-form topic or notes. Downloads are generated locally from reviewed public records.
 
 ## Security controls
 

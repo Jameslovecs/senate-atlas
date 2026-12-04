@@ -51,7 +51,7 @@ export function parseHash(hash) {
   const [path, query = ""] = hash.replace(/^#/, "").split("?");
   const p = new URLSearchParams(query);
   return {
-    path: path || "directory",
+    path: path || "home",
     params: Object.fromEntries(p),
     lang: p.get("lang") === "zh" ? "zh" : p.get("lang") === "en" ? "en" : null,
   };
@@ -149,7 +149,7 @@ export function briefingMarkdown({
     `- Committee assignments: https://www.senate.gov/general/committee_assignments/assignments.htm`,
     `- Biography edition: ${meta.bioEdition} — https://www.govinfo.gov/content/pkg/CDIR-${meta.bioEdition}/pdf/CDIR-${meta.bioEdition}.pdf`,
     `- ${zh ? "未覆盖的立场不代表中立。历史职位不代表现任职位。" : "Missing policy coverage does not imply neutrality. Historical positions are not current offices."}`,
-    `- Senate Atlas: https://jameslovecs.github.io/senate-atlas/`,
+    `- Civic Atlas: https://jameslovecs.github.io/senate-atlas/`,
   );
   return lines.join("\n");
 }

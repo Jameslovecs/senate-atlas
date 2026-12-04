@@ -64,3 +64,18 @@ The embedded test browser opened a blocking system print flow; it was dismissed 
 - Native print/PDF output remains a manual browser-specific check; the complete brief has dedicated print styles.
 
 The initial-load URL-change regression is covered by a controlled pending-fetch test. Hash changes wait for the dataset; the final initial render uses the latest URL.
+
+## Civic Atlas expansion — December 4, 2026
+
+- 26 automated tests pass, including new House/government/learning/event evidence validation.
+- All 439 House profiles and every new route render in both languages without missing values.
+- House tests distinguish 433 occupied voting seats, two vacancies, and six nonvoting members. A regression prevents Kevin Hern's predecessor record from replacing Mark Tedford in OK-01.
+- Combined chamber, state, party, district, Chinese-name, and nonvoting filters are covered.
+- Cross-site search returns department deep links and distinct collection identities.
+- Quiz answer validation, corrupt local storage, progress restoration, full-guide export, and unsafe-query escaping are covered.
+- Browser: wrong-answer feedback, correct-answer completion, automatic next lesson, and progress retained after reload.
+- Browser: downloaded the English guide; searched CA-11, opened Nancy Pelosi's House profile, and switched to Chinese.
+- Browser: selected an appointment scenario; opened executive departments; searched for 财政部 and followed the result to an expanded Treasury panel; verified all nine Court profiles in the explorer.
+- Browser: desktop homepage and 390 × 844 Chinese layouts; no page-level horizontal overflow or browser errors in the checked flow.
+
+The site remains free and has no runtime dependencies. Print/PDF output remains browser-specific; Markdown exports are the verified downloadable format. New House policy-evidence coverage is intentionally incomplete, and current-event updates remain editorial rather than automatic.

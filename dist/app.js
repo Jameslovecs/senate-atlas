@@ -10,6 +10,8 @@ import {
   sortMembers,
 } from "./model.js";
 import { renderHearingRoom } from "./hearings.js";
+import { renderCivicView, civicLabels, civicTitle } from "./civics.js";
+import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js";
 import {
   selectHearing,
   hearingBriefMarkdown,
@@ -43,11 +45,13 @@ const icon = (k) =>
   `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[k] || icons.file}</svg>`;
 let data,
   lang = "en",
-  view = "directory",
+  view = "home",
   params = {},
   saved = [],
   compared = [],
   limit = 12,
+  completed = [],
+  answers = {},
   toastTimer;
 const storage = {
   read(k, f) {
@@ -88,21 +92,11 @@ function toast(text) {
   toastTimer = setTimeout(() => $("#toast").classList.remove("visible"), 3500);
 }
 function header() {
-  return `<header class="site-header"><div class="header-inner"><a class="brand" href="${url("directory")}" aria-label="Senate Atlas"><span class="logo-mark">Sa.</span><span>Senate Atlas<small>${t("brandTag")}</small></span></a><nav aria-label="${lang === "zh" ? "主导航" : "Main navigation"}">${[
-    ["directory", "directory"],
-    ["committees", "committees"],
-    ["briefing", "briefing"],
-  ]
-    .map(
-      ([v, k]) =>
-        `<a ${view === v || view.startsWith(v.slice(0, -1) + "/") ? 'aria-current="page"' : ""} href="${url(v)}">${t(k)}</a>`,
-    )
-    .join(
-      "",
-    )}</nav><div class="header-tools"><a class="saved-nav" href="${url("saved")}" ${view === "saved" ? 'aria-current="page"' : ""}>${icon("bookmark")}<span>${t("saved")}</span><b data-saved-count>${saved.length}</b></a><button class="language-toggle" data-action="language" aria-label="${t("language")}">${icon("globe")}<span>${lang === "en" ? "中文" : "EN"}</span></button></div></div></header>`;
+  const active = view === "briefing" || view.startsWith("event/") ? "events" : /^(directory|profile\/|house\/|saved|compare)/.test(view) ? "people" : /^(justice\/|committee)/.test(view) ? "institutions" : view.split("/")[0];
+  return `<header class="site-header civic-header"><div class="header-inner"><a class="brand" href="${url("home")}" aria-label="Civic Atlas"><span class="logo-mark">Ca.</span><span>${lang === "zh" ? "美国政治指南" : "Civic Atlas"}<small>${lang === "zh" ? "CIVIC ATLAS · 从制度到热点" : "THE U.S. POLITICS GUIDE"}</small></span></a><nav aria-label="${lang === "zh" ? "主导航" : "Main navigation"}">${["home", "learn", "institutions", "people", "events", "search"].map((v) => `<a ${active === v ? 'aria-current="page"' : ""} href="${url(v)}">${civicLabels[lang][v]}</a>`).join("")}</nav><div class="header-tools"><button class="language-toggle" data-action="language" aria-label="${t("language")}">${icon("globe")}<span>${lang === "en" ? "中文" : "EN"}</span></button></div></div></header>`;
 }
 function footer() {
-  return `<footer class="site-footer"><div><a class="footer-brand" href="${url("directory")}">Senate Atlas</a><p>${t("builtFor")}</p><p class="fine">${t("footer")}</p></div><div class="footer-links"><a href="${url("about")}">${t("about")}</a><a href="https://github.com/Jameslovecs/senate-atlas" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/Jameslovecs/senate-atlas/issues/new" target="_blank" rel="noopener">${t("reportIssue")}</a><span class="fine">${t("noAccount")}</span></div></footer>`;
+  return `<footer class="site-footer"><div><a class="footer-brand" href="${url("home")}">Civic Atlas <span>美国政治指南</span></a><p>${lang === "zh" ? "从制度到人物，从人物到热点。独立、双语、有来源。" : "From institutions to people to the news. Independent, bilingual, and sourced."}</p><p class="fine">${lang === "zh" ? "原 Senate Atlas。资料按标明日期保存；并非实时新闻流。" : "Formerly Senate Atlas. Sources are dated snapshots, not a live news feed."}</p></div><div class="footer-links"><a href="${url("glossary")}">${civicLabels[lang].glossary}</a><a href="${url("about")}">${civicLabels[lang].about}</a><a href="${url("saved")}">${lang === "zh" ? "收藏的参议员" : "Saved senators"}</a><a href="https://github.com/Jameslovecs/senate-atlas" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/Jameslovecs/senate-atlas/issues/new" target="_blank" rel="noopener">${t("reportIssue")}</a><span class="fine">${t("noAccount")}</span></div></footer>`;
 }
 function hero() {
   const counts = { D: 0, R: 0, I: 0 };
@@ -306,8 +300,10 @@ function render() {
   document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
   $(".skip-link").textContent = t("skip");
   storage.write("lang", lang);
-  let content;
-  if (view === "directory" || view === "saved" || view.startsWith("committee/"))
+  let content = renderCivicView({ data, lang, view, params, completed, answers });
+  const civic = content !== null;
+  if (civic) { /* Civic routes are rendered by the guide module. */ }
+  else if (view === "directory" || view === "saved" || view.startsWith("committee/"))
     content = directoryView();
   else if (view.startsWith("profile/"))
     content = profileView(view.split("/")[1]);
@@ -318,13 +314,15 @@ function render() {
   else content = emptyPage(t("unknownProfile"));
   $("#app").innerHTML =
     header() +
-    `<main id="main" tabindex="-1" class="main-container">${content}</main>` +
+    `<main id="main" tabindex="-1" class="main-container ${civic ? "civic-main" : ""}">${content}</main>` +
     footer() +
     '<div id="compare-tray"></div>';
   updateResults();
   updateCompareTray();
   document.title =
-    (view.startsWith("profile/")
+    (civic
+      ? civicTitle(view, data, lang) + " — "
+      : view.startsWith("profile/")
       ? (member(view.split("/")[1])?.name || t("profile")) + " — "
       : view.startsWith("committee/")
         ? localized(committee(view.split("/")[1])?.name) + " — "
@@ -333,7 +331,7 @@ function render() {
           : view === "briefing"
             ? (localized(selectHearing(data.hearings, params)?.shortTitle) ||
                 t("briefing")) + " — "
-            : t(view) + " — ") + "Senate Atlas";
+            : t(view) + " — ") + "Civic Atlas";
 }
 function updateFilters() {
   params = {
@@ -466,12 +464,48 @@ document.addEventListener("click", async (e) => {
   } else if (action === "print-hearing") {
     document.body.classList.add("printing-hearing");
     window.print();
+  } else if (action === "quiz") {
+    const lesson = data.learning.lessons.find((s) => s.id === id);
+    if (!lesson?.quiz.options.some((o) => o.id === b.dataset.answer)) return;
+    answers[id] = b.dataset.answer;
+    render();
+    $("#quiz-feedback")?.focus({ preventScroll: true });
+  } else if (action === "complete-lesson") {
+    const index = data.learning.lessons.findIndex((s) => s.id === id);
+    const lesson = data.learning.lessons[index];
+    if (!lesson || (!completed.includes(id) && !checkAnswer(lesson, answers[id]))) return;
+    completed = [...new Set([...completed, id])];
+    storage.write("learning", completed);
+    location.hash = url(index < data.learning.lessons.length - 1 ? "learn/" + data.learning.lessons[index + 1].id : "learn");
+    toast(lang === "zh" ? "本课已完成，进度已保存。" : "Lesson complete. Progress saved.");
+  } else if (action === "reset-learning") {
+    completed = [];
+    answers = {};
+    storage.write("learning", []);
+    render();
+    toast(lang === "zh" ? "学习进度已重置。" : "Learning progress reset.");
+  } else if (action === "download-guide") {
+    download(guideMarkdown(data, lang), "civic-atlas-starter-guide-" + lang + ".md");
+    toast(lang === "zh" ? "入门指南已下载。" : "Starter guide downloaded.");
   }
+});
+function submitCivicForm(form) {
+  const values = Object.fromEntries(new FormData(form));
+  location.hash = url(form.dataset.civicForm, values);
+}
+document.addEventListener("submit", (e) => {
+  if (!e.target.matches("[data-civic-form]")) return;
+  e.preventDefault();
+  submitCivicForm(e.target);
 });
 document.addEventListener("input", (e) => {
   if (e.target.id === "search") updateFilters();
 });
 document.addEventListener("change", (e) => {
+  if (e.target.matches('[data-civic-form] select')) {
+    submitCivicForm(e.target.closest("form"));
+    return;
+  }
   if (
     [
       "filter-state",
@@ -497,6 +531,10 @@ window.addEventListener("hashchange", () => {
       target = $(".hearing-section-nav");
     else if (previous.hearing !== params.hearing) target = $(".hearing-detail");
   }
+  if (view === "institutions" && previousView === view && previous.scenario !== params.scenario) target = $(".scenario-detail");
+  else if (view === "institutions" && params.department) target = document.getElementById("department-" + params.department);
+  else if (view === "institutions" && params.person) target = document.getElementById("leader-" + params.person);
+  else if (view === "glossary" && params.term) target = document.getElementById("term-" + params.term);
   if (target) {
     target.setAttribute("tabindex", "-1");
     target.scrollIntoView({ block: "start", behavior: "instant" });
@@ -516,9 +554,10 @@ try {
   const known = new Set(data.members.map((m) => m.id));
   saved = validateStoredIds(storage.read("saved", []), known);
   compared = validateStoredIds(storage.read("compared", []), known).slice(0, 3);
+  completed = learningProgress(storage.read("learning", []), data.learning.lessons);
   render();
 } catch (error) {
   $("#app").innerHTML =
-    `<main class="loading"><div class="logo-mark">Sa.</div><h1>${t("errorTitle")}</h1><p>${t("errorBody")}</p><a class="button primary" href="${esc(location.pathname)}">${t("retry")}</a>${external("https://www.senate.gov/senators/", t("rosterSource"))}</main>`;
-  console.error("Senate Atlas could not load its data.");
+    `<main class="loading"><div class="logo-mark">Ca.</div><h1>${t("errorTitle")}</h1><p>${t("errorBody")}</p><a class="button primary" href="${esc(location.pathname)}">${t("retry")}</a>${external("https://www.senate.gov/senators/", t("rosterSource"))}</main>`;
+  console.error("Civic Atlas could not load its data.");
 }

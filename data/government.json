@@ -1,0 +1,876 @@
+{
+  "reviewedAt": "2026-12-04",
+  "sources": [
+    {
+      "id": "scotus-current",
+      "title": {
+        "en": "Supreme Court: Current Members",
+        "zh": "美国最高法院：现任大法官"
+      },
+      "url": "https://www.supremecourt.gov/about/biographies.aspx"
+    },
+    {
+      "id": "scotus-powers",
+      "title": {
+        "en": "Supreme Court: The Court and Constitutional Interpretation",
+        "zh": "美国最高法院：法院与宪法解释"
+      },
+      "url": "https://www.supremecourt.gov/about/constitutional.aspx"
+    },
+    {
+      "id": "scotus-procedure",
+      "title": {
+        "en": "Supreme Court: Court Procedures",
+        "zh": "美国最高法院：审理程序"
+      },
+      "url": "https://www.supremecourt.gov/about/procedures.aspx"
+    },
+    {
+      "id": "fjc-roberts",
+      "title": {
+        "en": "Federal Judicial Center: John G. Roberts, Jr.",
+        "zh": "联邦司法中心：John G. Roberts, Jr."
+      },
+      "url": "https://www.fjc.gov/history/judges/roberts-john-glover-jr"
+    },
+    {
+      "id": "fjc-thomas",
+      "title": {
+        "en": "Federal Judicial Center: Clarence Thomas",
+        "zh": "联邦司法中心：Clarence Thomas"
+      },
+      "url": "https://www.fjc.gov/history/judges/thomas-clarence"
+    },
+    {
+      "id": "fjc-alito",
+      "title": {
+        "en": "Federal Judicial Center: Samuel A. Alito, Jr.",
+        "zh": "联邦司法中心：Samuel A. Alito, Jr."
+      },
+      "url": "https://www.fjc.gov/history/judges/alito-samuel-jr"
+    },
+    {
+      "id": "fjc-sotomayor",
+      "title": {
+        "en": "Federal Judicial Center: Sonia Sotomayor",
+        "zh": "联邦司法中心：Sonia Sotomayor"
+      },
+      "url": "https://www.fjc.gov/history/judges/sotomayor-sonia"
+    },
+    {
+      "id": "fjc-kagan",
+      "title": {
+        "en": "Federal Judicial Center: Elena Kagan",
+        "zh": "联邦司法中心：Elena Kagan"
+      },
+      "url": "https://www.fjc.gov/history/judges/kagan-elena"
+    },
+    {
+      "id": "fjc-gorsuch",
+      "title": {
+        "en": "Federal Judicial Center: Neil M. Gorsuch",
+        "zh": "联邦司法中心：Neil M. Gorsuch"
+      },
+      "url": "https://www.fjc.gov/history/judges/gorsuch-neil-m"
+    },
+    {
+      "id": "fjc-kavanaugh",
+      "title": {
+        "en": "Federal Judicial Center: Brett M. Kavanaugh",
+        "zh": "联邦司法中心：Brett M. Kavanaugh"
+      },
+      "url": "https://www.fjc.gov/history/judges/kavanaugh-brett-m"
+    },
+    {
+      "id": "fjc-barrett",
+      "title": {
+        "en": "Federal Judicial Center: Amy Coney Barrett",
+        "zh": "联邦司法中心：Amy Coney Barrett"
+      },
+      "url": "https://www.fjc.gov/history/judges/barrett-amy-coney"
+    },
+    {
+      "id": "fjc-jackson",
+      "title": {
+        "en": "Federal Judicial Center: Ketanji Brown Jackson",
+        "zh": "联邦司法中心：Ketanji Brown Jackson"
+      },
+      "url": "https://www.fjc.gov/history/judges/jackson-ketanji-brown"
+    },
+    {
+      "id": "usa-branches",
+      "title": {
+        "en": "USAGov: Branches of the U.S. Government",
+        "zh": "美国政府指南：联邦政府三大分支"
+      },
+      "url": "https://www.usa.gov/branches-of-government"
+    },
+    {
+      "id": "wh-executive",
+      "title": {
+        "en": "White House: The Executive Branch",
+        "zh": "白宫：行政部门"
+      },
+      "url": "https://www.whitehouse.gov/government/executive-branch/"
+    },
+    {
+      "id": "wh-president",
+      "title": {
+        "en": "White House: President Donald J. Trump",
+        "zh": "白宫：总统唐纳德·特朗普"
+      },
+      "url": "https://www.whitehouse.gov/administration/donald-j-trump/"
+    },
+    {
+      "id": "wh-vice-president",
+      "title": {
+        "en": "White House: Vice President JD Vance",
+        "zh": "白宫：副总统 J.D. 万斯"
+      },
+      "url": "https://www.whitehouse.gov/administration/jd-vance/"
+    },
+    {
+      "id": "wh-cabinet",
+      "title": {
+        "en": "White House: The Cabinet",
+        "zh": "白宫：内阁现任成员"
+      },
+      "url": "https://www.whitehouse.gov/administration/cabinet/"
+    },
+    {
+      "id": "usc-departments",
+      "title": {
+        "en": "U.S. Code, Title 5, Section 101: Executive Departments",
+        "zh": "《美国法典》第5编第101条：行政部"
+      },
+      "url": "https://uscode.house.gov/us/usc/t5/partI-chapter1.html"
+    },
+    {
+      "id": "wh-defense-title",
+      "title": {
+        "en": "White House: Executive Order on the Secondary Department of War Title",
+        "zh": "白宫：授权使用“战争部”第二名称的行政命令"
+      },
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/09/restoring-the-united-states-department-of-war/"
+    },
+    {
+      "id": "doj-attorney-general",
+      "title": {
+        "en": "Justice Department: The Attorney General",
+        "zh": "司法部：现任司法部长"
+      },
+      "url": "https://www.justice.gov/ag"
+    },
+    {
+      "id": "dol-secretary",
+      "title": {
+        "en": "Labor Department: Secretary Keith Sonderling",
+        "zh": "劳工部：部长基思·桑德林"
+      },
+      "url": "https://www.dol.gov/agencies/osec/keith-sonderling"
+    },
+    {
+      "id": "census-identity",
+      "title": {
+        "en": "Census Bureau: Who We Are",
+        "zh": "人口普查局：机构归属"
+      },
+      "url": "https://www.census.gov/about/who.html"
+    },
+    {
+      "id": "census-work",
+      "title": {
+        "en": "Census Bureau: What We Do",
+        "zh": "人口普查局：工作内容"
+      },
+      "url": "https://www.census.gov/about/what.html"
+    },
+    {
+      "id": "hhs-about",
+      "title": {
+        "en": "HHS: About the Department",
+        "zh": "卫生与公众服务部：部门简介"
+      },
+      "url": "https://www.hhs.gov/about/index.html"
+    },
+    {
+      "id": "hhs-divisions",
+      "title": {
+        "en": "HHS: Divisions",
+        "zh": "卫生与公众服务部：下属机构"
+      },
+      "url": "https://www.hhs.gov/about/organization/divisions/index.html"
+    },
+    {
+      "id": "usa-state",
+      "title": {
+        "en": "USAGov: U.S. Department of State",
+        "zh": "美国政府指南：国务院"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-state"
+    },
+    {
+      "id": "usa-treasury",
+      "title": {
+        "en": "USAGov: U.S. Department of the Treasury",
+        "zh": "美国政府指南：财政部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-the-treasury"
+    },
+    {
+      "id": "usa-defense",
+      "title": {
+        "en": "USAGov: U.S. Department of Defense",
+        "zh": "美国政府指南：国防部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-defense"
+    },
+    {
+      "id": "usa-justice",
+      "title": {
+        "en": "USAGov: U.S. Department of Justice",
+        "zh": "美国政府指南：司法部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-justice"
+    },
+    {
+      "id": "usa-interior",
+      "title": {
+        "en": "USAGov: U.S. Department of the Interior",
+        "zh": "美国政府指南：内政部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-the-interior"
+    },
+    {
+      "id": "usa-agriculture",
+      "title": {
+        "en": "USAGov: U.S. Department of Agriculture",
+        "zh": "美国政府指南：农业部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-agriculture"
+    },
+    {
+      "id": "usa-commerce",
+      "title": {
+        "en": "USAGov: U.S. Department of Commerce",
+        "zh": "美国政府指南：商务部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-commerce"
+    },
+    {
+      "id": "usa-labor",
+      "title": {
+        "en": "USAGov: U.S. Department of Labor",
+        "zh": "美国政府指南：劳工部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-labor"
+    },
+    {
+      "id": "usa-health-human-services",
+      "title": {
+        "en": "USAGov: U.S. Department of Health and Human Services",
+        "zh": "美国政府指南：卫生与公众服务部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-health-and-human-services"
+    },
+    {
+      "id": "usa-housing-urban-development",
+      "title": {
+        "en": "USAGov: U.S. Department of Housing and Urban Development",
+        "zh": "美国政府指南：住房与城市发展部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-housing-and-urban-development"
+    },
+    {
+      "id": "usa-transportation",
+      "title": {
+        "en": "USAGov: U.S. Department of Transportation",
+        "zh": "美国政府指南：交通运输部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-transportation"
+    },
+    {
+      "id": "usa-energy",
+      "title": {
+        "en": "USAGov: U.S. Department of Energy",
+        "zh": "美国政府指南：能源部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-energy"
+    },
+    {
+      "id": "usa-education",
+      "title": {
+        "en": "USAGov: U.S. Department of Education",
+        "zh": "美国政府指南：教育部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-education"
+    },
+    {
+      "id": "usa-veterans-affairs",
+      "title": {
+        "en": "USAGov: U.S. Department of Veterans Affairs",
+        "zh": "美国政府指南：退伍军人事务部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-veterans-affairs"
+    },
+    {
+      "id": "usa-homeland-security",
+      "title": {
+        "en": "USAGov: U.S. Department of Homeland Security",
+        "zh": "美国政府指南：国土安全部"
+      },
+      "url": "https://www.usa.gov/agencies/u-s-department-of-homeland-security"
+    }
+  ],
+  "justices": [
+    {
+      "id": "roberts",
+      "name": "John G. Roberts, Jr.",
+      "role": {
+        "en": "Chief Justice of the United States",
+        "zh": "美国首席大法官"
+      },
+      "appointedBy": "George W. Bush",
+      "tookSeat": "2005-09-29",
+      "summary": {
+        "en": "Roberts earned his undergraduate and law degrees at Harvard. Before joining the Supreme Court, he worked in private practice, the White House and the Justice Department, including as principal deputy solicitor general, and served on the federal appeals court for the D.C. Circuit.",
+        "zh": "罗伯茨在哈佛取得本科学位和法学学位。加入最高法院前，他曾在律师事务所、白宫和司法部工作，担任首席副诉讼总长，并曾任哥伦比亚特区巡回联邦上诉法院法官。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-roberts"
+      ]
+    },
+    {
+      "id": "thomas",
+      "name": "Clarence Thomas",
+      "role": {
+        "en": "Associate Justice",
+        "zh": "最高法院大法官"
+      },
+      "appointedBy": "George H. W. Bush",
+      "tookSeat": "1991-10-23",
+      "summary": {
+        "en": "Thomas graduated from the College of the Holy Cross and Yale Law School. His earlier work included state government, corporate law and a Senate staff role. He chaired the Equal Employment Opportunity Commission and served on the federal appeals court for the D.C. Circuit.",
+        "zh": "托马斯毕业于圣十字学院和耶鲁法学院，早年曾在州政府、企业法律部门和参议员办公室工作。他曾任平等就业机会委员会主席，之后担任哥伦比亚特区巡回联邦上诉法院法官。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-thomas"
+      ]
+    },
+    {
+      "id": "alito",
+      "name": "Samuel A. Alito, Jr.",
+      "role": {
+        "en": "Associate Justice",
+        "zh": "最高法院大法官"
+      },
+      "appointedBy": "George W. Bush",
+      "tookSeat": "2006-01-31",
+      "summary": {
+        "en": "Alito graduated from Princeton and Yale Law School. He worked as a federal prosecutor and Justice Department lawyer, including as U.S. attorney for New Jersey, before serving on the federal appeals court for the Third Circuit.",
+        "zh": "阿利托毕业于普林斯顿大学和耶鲁法学院。他曾任联邦检察官及司法部律师，并担任新泽西联邦检察官，之后出任第三巡回联邦上诉法院法官。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-alito"
+      ]
+    },
+    {
+      "id": "sotomayor",
+      "name": "Sonia Sotomayor",
+      "role": {
+        "en": "Associate Justice",
+        "zh": "最高法院大法官"
+      },
+      "appointedBy": "Barack Obama",
+      "tookSeat": "2009-08-08",
+      "summary": {
+        "en": "Sotomayor graduated from Princeton and Yale Law School. She was a prosecutor in New York County and a lawyer in private practice before becoming a federal district judge in New York and then a judge on the Second Circuit appeals court.",
+        "zh": "索托马约尔毕业于普林斯顿大学和耶鲁法学院。她曾在纽约县担任检察官，并在律师事务所执业，之后先后担任纽约的联邦地区法院法官和第二巡回联邦上诉法院法官。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-sotomayor"
+      ]
+    },
+    {
+      "id": "kagan",
+      "name": "Elena Kagan",
+      "role": {
+        "en": "Associate Justice",
+        "zh": "最高法院大法官"
+      },
+      "appointedBy": "Barack Obama",
+      "tookSeat": "2010-08-07",
+      "summary": {
+        "en": "Kagan studied at Princeton, Oxford and Harvard Law School. She taught law at the University of Chicago and Harvard, worked in the Clinton White House, and became dean of Harvard Law School. She served as U.S. solicitor general before joining the Court.",
+        "zh": "卡根曾就读于普林斯顿、牛津和哈佛法学院。她在芝加哥大学和哈佛教授法律，曾在克林顿政府的白宫工作，并担任哈佛法学院院长。加入最高法院前，她任美国诉讼总长。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-kagan"
+      ]
+    },
+    {
+      "id": "gorsuch",
+      "name": "Neil M. Gorsuch",
+      "role": {
+        "en": "Associate Justice",
+        "zh": "最高法院大法官"
+      },
+      "appointedBy": "Donald J. Trump",
+      "tookSeat": "2017-04-10",
+      "summary": {
+        "en": "Gorsuch earned degrees from Columbia, Harvard Law School and Oxford. He worked in private legal practice and the Justice Department, and served on the federal appeals court for the Tenth Circuit before joining the Supreme Court.",
+        "zh": "戈萨奇在哥伦比亚大学、哈佛法学院和牛津大学取得学位。他曾在律师事务所及司法部工作，加入最高法院前担任第十巡回联邦上诉法院法官。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-gorsuch"
+      ]
+    },
+    {
+      "id": "kavanaugh",
+      "name": "Brett M. Kavanaugh",
+      "role": {
+        "en": "Associate Justice",
+        "zh": "最高法院大法官"
+      },
+      "appointedBy": "Donald J. Trump",
+      "tookSeat": "2018-10-06",
+      "summary": {
+        "en": "Kavanaugh earned his undergraduate and law degrees at Yale. He worked in private practice, the independent counsel’s office and the George W. Bush White House. He served on the federal appeals court for the D.C. Circuit before joining the Supreme Court.",
+        "zh": "卡瓦诺在耶鲁取得本科学位和法学学位。他曾在律师事务所、独立检察官办公室和乔治·W·布什政府的白宫工作，加入最高法院前担任哥伦比亚特区巡回联邦上诉法院法官。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-kavanaugh"
+      ]
+    },
+    {
+      "id": "barrett",
+      "name": "Amy Coney Barrett",
+      "role": {
+        "en": "Associate Justice",
+        "zh": "最高法院大法官"
+      },
+      "appointedBy": "Donald J. Trump",
+      "tookSeat": "2020-10-27",
+      "summary": {
+        "en": "Barrett graduated from Rhodes College and Notre Dame Law School. After judicial clerkships and private practice, she taught law at George Washington University and Notre Dame. She served on the federal appeals court for the Seventh Circuit before joining the Supreme Court.",
+        "zh": "巴雷特毕业于罗德学院和圣母大学法学院。她曾担任法官助理、在律师事务所执业，并在乔治华盛顿大学及圣母大学教授法律；加入最高法院前担任第七巡回联邦上诉法院法官。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-barrett"
+      ]
+    },
+    {
+      "id": "jackson",
+      "name": "Ketanji Brown Jackson",
+      "role": {
+        "en": "Associate Justice",
+        "zh": "最高法院大法官"
+      },
+      "appointedBy": "Joseph R. Biden",
+      "tookSeat": "2022-06-30",
+      "summary": {
+        "en": "Jackson earned her undergraduate and law degrees at Harvard. She worked in private practice and as a federal public defender, and served as vice chair of the U.S. Sentencing Commission. She later became a federal district judge and a D.C. Circuit appeals judge.",
+        "zh": "杰克逊在哈佛取得本科学位和法学学位。她曾在律师事务所执业、担任联邦公设辩护律师及美国量刑委员会副主席，之后先后出任联邦地区法院法官和哥伦比亚特区巡回联邦上诉法院法官。"
+      },
+      "sourceIds": [
+        "scotus-current",
+        "fjc-jackson"
+      ]
+    }
+  ],
+  "executiveLeaders": [
+    {
+      "id": "president",
+      "name": "Donald J. Trump",
+      "role": {
+        "en": "President of the United States",
+        "zh": "美国总统"
+      },
+      "summary": {
+        "en": "The president leads the executive branch, carries out federal laws and serves as commander in chief. The president can sign or veto legislation and nominates federal judges and department leaders, whose appointments generally require Senate approval.",
+        "zh": "总统领导行政部门，执行联邦法律，并担任军队统帅。总统可以签署或否决国会通过的法案，提名联邦法官和各部负责人；这些任命通常需要参议院确认。"
+      },
+      "sourceIds": [
+        "wh-president",
+        "usa-branches",
+        "wh-executive"
+      ]
+    },
+    {
+      "id": "vice-president",
+      "name": "JD Vance",
+      "role": {
+        "en": "Vice President of the United States",
+        "zh": "美国副总统"
+      },
+      "summary": {
+        "en": "The vice president supports the president and is first in line to succeed to the presidency. The office also presides over the Senate and can cast a vote when senators are equally divided.",
+        "zh": "副总统协助总统履职，是总统职位的第一顺位继任者。副总统同时担任参议院议长，在参议员表决票数相等时可以投出决定性的一票。"
+      },
+      "sourceIds": [
+        "wh-vice-president",
+        "usa-branches",
+        "wh-executive"
+      ]
+    }
+  ],
+  "departments": [
+    {
+      "id": "state",
+      "name": {
+        "en": "Department of State",
+        "zh": "国务院"
+      },
+      "mission": {
+        "en": "Leads U.S. diplomacy and foreign relations, negotiates international agreements, and provides passport and consular services.",
+        "zh": "负责美国外交和对外关系，参与国际协议谈判，并提供护照及领事服务。"
+      },
+      "example": {
+        "en": "A U.S. citizen applies for or renews a passport.",
+        "zh": "美国公民申请或更新护照。"
+      },
+      "website": "https://www.state.gov/",
+      "leaderName": "Marco Rubio",
+      "sourceIds": [
+        "usa-state",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "treasury",
+      "name": {
+        "en": "Department of the Treasury",
+        "zh": "财政部"
+      },
+      "mission": {
+        "en": "Manages federal finances, including tax collection, government payments, currency and public debt.",
+        "zh": "管理联邦财政，包括征税、政府付款、货币发行和公共债务。"
+      },
+      "example": {
+        "en": "A taxpayer files a federal income tax return with the IRS, a Treasury bureau.",
+        "zh": "纳税人向财政部下属的国税局（IRS）提交联邦所得税申报表。"
+      },
+      "website": "https://home.treasury.gov/",
+      "leaderName": "Scott Bessent",
+      "sourceIds": [
+        "usa-treasury",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "defense",
+      "name": {
+        "en": "Department of Defense",
+        "zh": "国防部"
+      },
+      "mission": {
+        "en": "Organizes and supports the military forces used to deter war and protect national security.",
+        "zh": "组织并保障军事力量，用于威慑战争和维护国家安全。"
+      },
+      "example": {
+        "en": "The department trains and equips military personnel for national defense.",
+        "zh": "该部为军人提供训练和装备，以执行国防任务。"
+      },
+      "website": "https://www.defense.gov/",
+      "leaderName": "Pete Hegseth",
+      "sourceIds": [
+        "usa-defense",
+        "wh-cabinet",
+        "usc-departments",
+        "wh-defense-title"
+      ]
+    },
+    {
+      "id": "justice",
+      "name": {
+        "en": "Department of Justice",
+        "zh": "司法部"
+      },
+      "mission": {
+        "en": "Enforces federal law and conducts federal prosecutions through its lawyers and law-enforcement agencies.",
+        "zh": "通过检察官、律师和执法机构执行联邦法律，开展联邦案件起诉工作。"
+      },
+      "example": {
+        "en": "A federal prosecutor brings a fraud case before a court; the court decides the case.",
+        "zh": "联邦检察官将欺诈案件提交法院，由法院作出裁决。"
+      },
+      "website": "https://www.justice.gov/",
+      "leaderName": "Todd Blanche",
+      "sourceIds": [
+        "usa-justice",
+        "wh-cabinet",
+        "doj-attorney-general"
+      ]
+    },
+    {
+      "id": "interior",
+      "name": {
+        "en": "Department of the Interior",
+        "zh": "内政部"
+      },
+      "mission": {
+        "en": "Manages public lands, national parks, wildlife and natural resources, and carries out federal responsibilities toward tribal nations.",
+        "zh": "管理公共土地、国家公园、野生生物及自然资源，并履行联邦政府对原住民部落的相关责任。"
+      },
+      "example": {
+        "en": "A family visits a national park managed through the department.",
+        "zh": "一家人游览由该部所属机构管理的国家公园。"
+      },
+      "website": "https://www.doi.gov/",
+      "leaderName": "Doug Burgum",
+      "sourceIds": [
+        "usa-interior",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "agriculture",
+      "name": {
+        "en": "Department of Agriculture",
+        "zh": "农业部"
+      },
+      "mission": {
+        "en": "Supports agriculture, rural development, food assistance and parts of the federal food-safety system.",
+        "zh": "支持农业、农村发展和食品援助，并承担联邦食品安全体系中的部分职责。"
+      },
+      "example": {
+        "en": "A household looks up how to apply for SNAP food assistance.",
+        "zh": "一个家庭查询如何申请 SNAP 食品援助。"
+      },
+      "website": "https://www.usda.gov/",
+      "leaderName": "Brooke Rollins",
+      "sourceIds": [
+        "usa-agriculture",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "commerce",
+      "name": {
+        "en": "Department of Commerce",
+        "zh": "商务部"
+      },
+      "mission": {
+        "en": "Supports business activity, jobs and economic growth. Its Census Bureau publishes population and economic statistics.",
+        "zh": "支持商业活动、就业和经济增长；其下属人口普查局发布人口与经济统计数据。"
+      },
+      "example": {
+        "en": "A local planner uses Census data when considering where a community needs a new school.",
+        "zh": "地方规划人员利用人口普查数据，研究社区在哪里需要新建学校。"
+      },
+      "website": "https://www.commerce.gov/",
+      "leaderName": "Howard Lutnick",
+      "sourceIds": [
+        "usa-commerce",
+        "wh-cabinet",
+        "census-identity",
+        "census-work"
+      ]
+    },
+    {
+      "id": "labor",
+      "name": {
+        "en": "Department of Labor",
+        "zh": "劳工部"
+      },
+      "mission": {
+        "en": "Administers federal protections involving wages, working conditions and workplace safety, and supports workforce programs.",
+        "zh": "执行有关工资、劳动条件及工作场所安全的联邦保障规定，并支持劳动力发展项目。"
+      },
+      "example": {
+        "en": "A worker seeks information about unpaid overtime or reports a workplace safety concern.",
+        "zh": "劳动者咨询未支付加班费的问题，或反映工作场所的安全隐患。"
+      },
+      "website": "https://www.dol.gov/",
+      "leaderName": "Keith Sonderling",
+      "sourceIds": [
+        "usa-labor",
+        "wh-cabinet",
+        "dol-secretary"
+      ]
+    },
+    {
+      "id": "health-human-services",
+      "name": {
+        "en": "Department of Health and Human Services",
+        "zh": "卫生与公众服务部"
+      },
+      "mission": {
+        "en": "Works on public health, medical research, health coverage and human services through its component agencies.",
+        "zh": "通过下属机构开展公共卫生、医学研究、医疗保障和社会服务工作。"
+      },
+      "example": {
+        "en": "An eligible older adult uses Medicare coverage, administered through HHS’s Centers for Medicare & Medicaid Services.",
+        "zh": "符合条件的老年人使用 Medicare 医疗保险；该项目由该部下属的医疗保险与医疗补助服务中心管理。"
+      },
+      "website": "https://www.hhs.gov/",
+      "leaderName": "Robert F. Kennedy, Jr.",
+      "sourceIds": [
+        "usa-health-human-services",
+        "wh-cabinet",
+        "hhs-about",
+        "hhs-divisions"
+      ]
+    },
+    {
+      "id": "housing-urban-development",
+      "name": {
+        "en": "Department of Housing and Urban Development",
+        "zh": "住房与城市发展部"
+      },
+      "mission": {
+        "en": "Supports housing and community development and works to ensure fair access to housing.",
+        "zh": "支持住房与社区发展，并保障公平获得住房的机会。"
+      },
+      "example": {
+        "en": "A renter finds a housing counselor or reports possible housing discrimination.",
+        "zh": "租客寻找住房咨询服务，或举报可能存在的住房歧视。"
+      },
+      "website": "https://www.hud.gov/",
+      "leaderName": "Scott Turner",
+      "sourceIds": [
+        "usa-housing-urban-development",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "transportation",
+      "name": {
+        "en": "Department of Transportation",
+        "zh": "交通运输部"
+      },
+      "mission": {
+        "en": "Coordinates federal transportation programs and sets safety rules for major forms of transportation.",
+        "zh": "协调联邦交通运输项目，并为主要交通运输方式制定安全规则。"
+      },
+      "example": {
+        "en": "A driver reports a possible vehicle safety defect to the department’s highway-safety agency.",
+        "zh": "驾驶员向该部下属的公路交通安全机构报告可能存在的车辆安全缺陷。"
+      },
+      "website": "https://www.transportation.gov/",
+      "leaderName": "Sean Duffy",
+      "sourceIds": [
+        "usa-transportation",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "energy",
+      "name": {
+        "en": "Department of Energy",
+        "zh": "能源部"
+      },
+      "mission": {
+        "en": "Develops energy policy, supports scientific research and manages federal nuclear infrastructure.",
+        "zh": "制定能源政策、支持科学研究，并管理联邦核设施体系。"
+      },
+      "example": {
+        "en": "A research team receives department support to study a new energy technology.",
+        "zh": "一个研究团队获得该部支持，研究新的能源技术。"
+      },
+      "website": "https://www.energy.gov/",
+      "leaderName": "Chris Wright",
+      "sourceIds": [
+        "usa-energy",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "education",
+      "name": {
+        "en": "Department of Education",
+        "zh": "教育部"
+      },
+      "mission": {
+        "en": "Supports educational achievement and equal access to education through federal programs and resources.",
+        "zh": "通过联邦项目和资源支持教育质量提升及平等受教育机会。"
+      },
+      "example": {
+        "en": "A student looks up federal student-aid information through StudentAid.gov.",
+        "zh": "学生通过 StudentAid.gov 查询联邦学生资助信息。"
+      },
+      "website": "https://www.ed.gov/",
+      "leaderName": "Linda McMahon",
+      "sourceIds": [
+        "usa-education",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "veterans-affairs",
+      "name": {
+        "en": "Department of Veterans Affairs",
+        "zh": "退伍军人事务部"
+      },
+      "mission": {
+        "en": "Provides eligible veterans and families with health care and benefits, including education, disability compensation and home-loan support.",
+        "zh": "为符合条件的退伍军人及家属提供医疗服务和福利，包括教育、伤残补偿及住房贷款支持。"
+      },
+      "example": {
+        "en": "An eligible veteran receives care at a VA medical facility.",
+        "zh": "符合条件的退伍军人在退伍军人事务部的医疗机构就诊。"
+      },
+      "website": "https://www.va.gov/",
+      "leaderName": "Doug Collins",
+      "sourceIds": [
+        "usa-veterans-affairs",
+        "wh-cabinet"
+      ]
+    },
+    {
+      "id": "homeland-security",
+      "name": {
+        "en": "Department of Homeland Security",
+        "zh": "国土安全部"
+      },
+      "mission": {
+        "en": "Works on border and immigration enforcement, disaster response, counterterrorism and cybersecurity.",
+        "zh": "负责边境及移民执法、灾害应对、反恐和网络安全等工作。"
+      },
+      "example": {
+        "en": "A traveler entering the United States goes through inspection by border officers.",
+        "zh": "旅客进入美国时接受边境工作人员检查。"
+      },
+      "website": "https://www.dhs.gov/",
+      "leaderName": "Markwayne Mullin",
+      "sourceIds": [
+        "usa-homeland-security",
+        "wh-cabinet"
+      ]
+    }
+  ],
+  "courtOverview": {
+    "en": "The Supreme Court is the highest court for questions of federal law and the Constitution. It usually reviews lower-court decisions, interprets the law and can rule that a law is unconstitutional. Its nine justices are nominated by the president and confirmed by the Senate.",
+    "zh": "最高法院是处理联邦法律和宪法问题的最高法院。它通常复审下级法院的裁决，解释法律，并可以裁定法律违宪。九位大法官均由总统提名、参议院确认。"
+  },
+  "executiveOverview": {
+    "en": "The executive branch implements and enforces federal laws. The president leads it with support from the vice president, 15 executive departments and other agencies. The Cabinet advises the president; its membership can include officials beyond the 15 department heads.",
+    "zh": "行政部门负责落实和执行联邦法律。总统领导这一分支，副总统、15个行政部及其他机构协助开展工作。内阁为总统提供建议；内阁成员并不限于这15个部的负责人。"
+  },
+  "limitations": [
+    {
+      "en": "Officeholders were checked against official pages on December 4, 2026. This is a dated snapshot, not a live personnel feed.",
+      "zh": "现任人员依据2026年12月4日查阅的官方网页核实。本页是该日期的资料快照，并非实时人事名单。"
+    },
+    {
+      "en": "“Took seat” records the start of Supreme Court service or the judicial oath, rather than the nomination or Senate confirmation date.",
+      "zh": "“就任日期”采用开始最高法院任职或宣誓的日期，而非获提名或参议院确认的日期。"
+    },
+    {
+      "en": "Department names follow 5 U.S.C. § 101. A 2025 executive order authorized “Department of War” as a secondary title for the Department of Defense; the order preserves statutory references to Defense. It is one department, not an additional sixteenth department.",
+      "zh": "行政部名称依据《美国法典》第5编第101条。2025年的行政命令授权国防部使用“战争部”作为第二名称，同时保留法律中的“国防部”称谓。这仍是同一个部，并非新增第16个部。"
+    },
+    {
+      "en": "The examples illustrate common responsibilities. They do not describe every program or determine a person’s eligibility for a service.",
+      "zh": "示例用于说明常见职责，并未涵盖全部项目，也不代表对个人服务资格的认定。"
+    }
+  ]
+}

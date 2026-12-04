@@ -1,34 +1,31 @@
-# Senate Atlas
+# Civic Atlas · 美国政治指南
 
-**Know who's asking.** A free, bilingual guide to the people behind U.S. Senate hearings.
+**Make sense of American politics.** A free, bilingual guide connecting institutions, people, and the news. Formerly Senate Atlas; existing profile and hearing links still work.
 
 **Live product:** https://jameslovecs.github.io/senate-atlas/  
-**中文入口:** https://jameslovecs.github.io/senate-atlas/#directory?lang=zh
-
-Search all 100 senators, understand their backgrounds, explore committee assignments, compare profiles, and select real hearings, explore people and relationships, and download source-linked briefings. No account, API key, or paid service is required.
+**Chinese entry:** https://jameslovecs.github.io/senate-atlas/#home?lang=zh
 
 ## What works
 
-- **English and Chinese:** full interface translation, bilingual editorial summaries, and bilingual policy records. Official biography excerpts remain in their original English.
-- **Directory:** search names, schools, professional backgrounds, and Chinese summaries. Filter by state, party, committee, or reviewed policy coverage; sort by name or state.
-- **Profiles:** education, career, military service where supplied, election history, committee roles, official sources, and policy evidence where reviewed.
-- **Comparison:** compare two or three senators. Comparison URLs are shareable.
-- **Bookmarks:** saved profiles persist in your browser without creating an account.
-- **Committee browser:** explore 27 committee/group records from the official assignment table, including the Banking Committee's sourced jurisdiction explanation.
-- **Hearing library:** choose one of four verified events, including the December 3, 2026 Jensen Huang hearing. Read the one-minute brief, attributed positions, and clearly labeled editorial preparation questions. No prompt or topic input required.
-- **People and relationships:** inspect 23 event/person roles, sourced committee and company connections, and linked senator profiles. Historical leadership roles do not imply attendance.
-- **Export and sharing:** download the complete selected-event briefing in English or Chinese, print through your browser, copy a permanent event link, or open an editable X post.
-- **Transparency:** dates, sources, known missing information, a congressional glossary, and a downloadable JSON dataset.
+- **30-minute starter guide:** six five-minute lessons, knowledge checks with explanations, browser-saved progress, and a downloadable full guide in English or Chinese.
+- **Three-branch explorer:** Congress, the presidency, and federal courts, with six interactive decision scenarios covering legislation, executive orders, litigation, shutdowns, appointments, and impeachment.
+- **Congress directory:** 100 senators and 439 current House members. Search names, Chinese summaries, state/territory, party, chamber, voting role, and House district. The House snapshot distinguishes 433 occupied voting seats, two vacancies, and six additional nonvoting members.
+- **People and institutions:** nine Supreme Court justices, President and Vice President, and 15 executive departments with verified current leaders, responsibilities, everyday examples, and official sources.
+- **Event context:** four hearing briefings and two historical worked examples: the GENIUS Act's enactment and the Loper Bright decision. Every event has an explicit date and primary sources.
+- **Hearing room:** select an actual hearing, explore participants and documented relationships, read an executive briefing, download Markdown, print, copy a permalink, or open an editable X post. No prompt input is required.
+- **Site search and glossary:** bilingual search across people, departments, lessons, events, and 12 glossary terms. Most names retain their official English spelling; selected Chinese aliases are supported.
+- **Existing Senate tools:** compare two or three senators, save profiles, browse committees, and read dated policy evidence where reviewed.
 
-## Try the core flow
+English is the default for a new browser. The language switch and `lang=zh` links select Chinese; the choice persists locally. Navigation, summaries, government guides, lessons, and event explanations are bilingual. Historical Congressional Directory excerpts remain clearly labeled English originals.
 
-1. Open [the directory](https://jameslovecs.github.io/senate-atlas/).
-2. Search **Warren** and open her profile. Read the dated policy records and follow a primary source.
-3. Save her profile; add her and **Tim Scott** to a comparison.
-4. Open **Hearings** and choose **Jensen Huang & AI chip exports**. Read why Banking covers export controls.
-5. Choose **People & relationships**, then select a senator to read their event role and background.
-6. Download the briefing or open **Share on X**. Switch to **中文** for Chinese briefings and exports.
-7. Select another real hearing to compare its participants and policy context.
+## Try it
+
+1. Open **Start here**, read lesson one, answer the quiz, and mark it complete. Reload to check your progress.
+2. Open **Three branches**, choose a branch, then choose a scenario such as a Supreme Court appointment.
+3. Open **People** and search `CA-11`, `Pelosi`, or `佩洛西`. Open the resulting House profile.
+4. Search the site for `Treasury` or `财政部` and open the department result.
+5. Open **Events**, select the Huang hearing or a historical explainer, and follow its primary sources.
+6. Switch to Chinese and share the resulting URL. No registration is required.
 
 ## Run locally
 
@@ -41,67 +38,77 @@ npm run build
 npm run dev
 ```
 
-Open the printed address, normally `http://localhost:8765`. Set `PORT=9000 npm run dev` to use a different port. The local server binds only to loopback.
+Open the printed URL, normally `http://localhost:8765`. The server binds only to loopback. To use another port: `PORT=9000 npm run dev`.
 
-After changing source or data, run `npm run build` and reload the browser. The local server serves `dist/`; it does not rebuild automatically.
+After editing source or data, rebuild and reload; the development server serves `dist/` without hot reload.
 
 ```sh
-npm run check                  # JavaScript syntax + meaningful data/product tests
-npm run build                  # Generate deployable static assets
-node scripts/verify-build.mjs  # Validate the built asset set and portrait references
+npm run check
+npm run build
+node scripts/verify-build.mjs
 ```
 
-## Free deployment
+## Free deployment and ownership
 
-The public site uses **GitHub Pages**, with its HTTPS subdomain. The repository's GitHub Actions workflow tests and builds on pull requests, and deploys successful pushes to `main`.
+The public repository is owned by **Jameslovecs**. GitHub Actions runs validation and deploys successful pushes to `main` to **GitHub Pages**, using the free HTTPS subdomain.
 
-For your own fork:
+To deploy a fork:
 
-1. Make the repository public on GitHub.
-2. Enable **Settings → Pages → Build and deployment → GitHub Actions**.
-3. Push to `main` or run **Test and deploy** from Actions.
-4. Update the product/source URLs in `src/index.html`, `src/app.js`, `src/model.js`, and `src/hearing-model.js` if publishing under another owner or repository name.
+1. Make the repository public.
+2. Set **Settings → Pages → Build and deployment → GitHub Actions**.
+3. Update canonical links, issue links, and export attribution for your owner/repository. Search `Jameslovecs`, `jameslovecs`, and `senate-atlas` in `src/`, `public/`, and docs.
+4. Push to `main` or run **Test and deploy** in Actions.
 
-Actions use the built-in short-lived `GITHUB_TOKEN`; you do not need to add a personal token or any repository secrets. Workflow dependencies are pinned to commit SHAs. The website is also compatible with any static host by uploading `dist/`.
+No personal access token or repository secret is required. Workflow actions are pinned to commit SHAs. The site also works on any static host by uploading `dist/`. The optional `.openai/hosting.json` records the original Sites mirror's project identifier; it is not a credential.
 
-The retained `.openai/hosting.json` is optional metadata for the original Sites mirror. It is not a credential and is not required by GitHub Pages.
+## Coverage and maintenance
 
-## Data and maintenance
+Reviewed **December 4, 2026**:
 
-This release uses a **December 3, 2026 directory snapshot** and the **February 20, 2026 Congressional Directory** biography edition. It contains 100 member records, 99 matched biographies, 12 reviewed policy records covering six senators, and four bilingual hearing briefings with 23 source records.
+| Collection | Coverage | Source date |
+| --- | --- | --- |
+| Senate | 100 profiles; 99 matched biographies | Roster retrieved December 3, 2026 |
+| House | 439 profiles; 429 matched biographies | Clerk published November 30; retrieved December 4, 2026 |
+| Biographies | Historical official English excerpts | Congressional Directory, February 20, 2026 |
+| Government | 9 justices, President/VP, 15 departments | Official pages checked December 4, 2026 |
+| Learning | 6 lessons, 6 scenarios, 12 terms | Reviewed December 4, 2026 |
+| Events | 4 hearings; 2 historical explainers | Individual event dates displayed |
+| Policy evidence | 12 records covering 6 senators | Original publication dates displayed |
 
-This is a reviewed snapshot, **not an automatically updating political intelligence feed**. A policy statement's original date is shown; its current legislative status is not implied. An office's statement is not independent proof of its claims.
+This is a reviewed snapshot, not an automatic political intelligence or live news feed. House policy positions have **not** been individually reviewed. Party affiliation, a committee assignment, and a justice's appointing president do not substitute for policy evidence. Missing coverage does not imply neutrality.
 
-- Darline Graham: no matching verified biography in the supplied edition; no predecessor biography or portrait is substituted.
-- Kevin Hern: no verified committee assignment in the collected table. The biography contains prior House service and does not assert a Senate transition date.
-- Other senators' missing policy records mean **not yet covered**, not neutral or inactive.
-- Some portraits are historical. Source biographies may contain PDF extraction artifacts.
+Ten House members lack a matched full biography. Darline Graham's Senate biography remains unverified. Missing committee assignments are explicitly labeled. Historical biographies and portraits do not establish a current office.
 
-For adding hearing events, see [hearing editorial workflow](docs/HEARINGS.md). X sharing requires the visitor to review and publish their own post; the website has no social-account credentials.
+Refreshes write review candidates, never silently replace published data:
 
-See [data maintenance](docs/DATA.md), [architecture](docs/ARCHITECTURE.md), [deployment](docs/DEPLOYMENT.md), and [verification](docs/VERIFICATION.md).
+```sh
+python3 scripts/refresh-data.py
+python3 scripts/refresh-house.py --retrieved YYYY-MM-DD
+```
+
+Python 3.10+ is required for refresh scripts. House refresh accepts optional extracted Congressional Directory text; without it, reviewed biographies are preserved only for unchanged identities. See [data maintenance](docs/DATA.md) and [the civics editorial workflow](docs/CIVICS.md).
 
 ## Project layout
 
 ```text
-src/                 Application, styles, translations, pure product logic
-public/              Portraits, icons, social card, web manifest
-data/                Reviewed roster, bilingual summaries, policy evidence
-scripts/             Dependency-free build/server; review-only data refresh
-tests/               Identity, filtering, i18n, share-link, and export checks
-docs/                Setup, data, deployment, and validation notes
+src/                 Native JS modules, rendering, styles, translations
+public/              Existing Senate portraits, icons, social card, manifest
+data/                Reviewed snapshots and sourced bilingual content
+scripts/             Dependency-free build/server and review-only refresh
+tests/              Product, evidence, identity, export, and regression tests
+docs/                Setup, data, editorial, deployment, verification notes
 dist/                Built static site
-.github/workflows/   Continuous checks and GitHub Pages deployment
+.github/workflows/   Validation and GitHub Pages deployment
 ```
+
+See [architecture](docs/ARCHITECTURE.md), [deployment](docs/DEPLOYMENT.md), [hearing workflow](docs/HEARINGS.md), and [verification](docs/VERIFICATION.md).
 
 ## Privacy and cost
 
-The app has no analytics scripts, advertising, external AI calls, backend database, or login. It stores bookmarks, comparison selections, and language preference in browser local storage. Hosting providers may keep standard request logs.
+No account, advertising, analytics script, external AI call, backend database, or paid service is required. Language, learning progress, saved senators, and comparisons stay in browser local storage. Hosting providers may retain ordinary request logs. The site holds no X credentials and never publishes automatically; its sharing control opens an editable X composer.
 
-No paid services were enabled for this release. A custom domain is optional and is not required to use or host the product.
+No paid services were enabled. A purchased domain is optional.
 
-## Contribute or correct a record
+## Corrections
 
-Open an [issue](https://github.com/Jameslovecs/senate-atlas/issues) with the affected profile, the specific correction, a primary-source URL, and the source date. For code/data contributions, see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-MIT for original code and editorial work; see [NOTICE.md](NOTICE.md) for source and portrait attribution. This project is not affiliated with the U.S. Senate.
+Open an [issue](https://github.com/Jameslovecs/senate-atlas/issues) with the affected page, the exact fact, a primary source, and its date. See [CONTRIBUTING.md](CONTRIBUTING.md) and [NOTICE.md](NOTICE.md). Original code and editorial work are MIT licensed. This independent project is not affiliated with the U.S. government or a political party.

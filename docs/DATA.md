@@ -85,3 +85,9 @@ This is a schema example, not a factual policy record. Add the record only after
 - A proposal is not necessarily enacted law.
 - An English biography can be older than the membership snapshot.
 - Chinese summaries are editorial translations, not official government translations.
+
+## House, courts, administration, and beginner guide
+
+The December 4, 2026 expansion adds four reviewed collections described in [CIVICS.md](CIVICS.md). The House Clerk source was published November 30 and retrieved December 4: 433 occupied voting seats, two vacancies, and six nonvoting members. Of 439 identities, 429 have matched historical biographies. Kevin Hern appears only as a predecessor in House XML; current OK-01 member Mark Tedford is preserved. No predecessor biography is substituted.
+
+Government profiles and all 15 department leaders were verified from official pages on December 4. The judiciary data contains appointment history, not ideological predictions. Learning scenarios are explicitly hypothetical. Event explainers carry historical dates and do not imply current status for every later rule or case.

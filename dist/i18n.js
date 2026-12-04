@@ -157,7 +157,7 @@ export const messages = {
     sourceLimits: "Sources & limitations",
     methodTitle: "Context earns trust through sources.",
     methodBody:
-      "Senate Atlas is an independent, open-source guide. It helps you understand public figures using public records, without assigning hidden motives or political scores.",
+      "Civic Atlas is an independent, open-source guide. It helps you understand public figures using public records, without assigning hidden motives or political scores.",
     method1Title: "Know what each source can tell you.",
     method1Body:
       "The Senate directory supplies membership and party. Committee assignments describe duties. Biographies describe career history. Individual policy records point to dated public statements or legislation.",
@@ -210,7 +210,7 @@ export const messages = {
     currentData: "Current snapshot",
     issueDate: "Statement date",
     reference: "Reference",
-    printTitle: "Senate Atlas — committee brief",
+    printTitle: "Civic Atlas — committee brief",
   },
   zh: {
     hasPolicies: "有已审核政策记录",
@@ -356,7 +356,7 @@ export const messages = {
     sourceLimits: "来源与限制",
     methodTitle: "可信的背景，需要可追溯的来源。",
     methodBody:
-      "Senate Atlas 是独立、开源的人物指南。我们通过公开记录帮助理解公共人物，不赋予其隐含动机或政治评分。",
+      "Civic Atlas 是独立、开源的人物指南。我们通过公开记录帮助理解公共人物，不赋予其隐含动机或政治评分。",
     method1Title: "明确每类来源能说明什么。",
     method1Body:
       "参议院名录提供成员与党派信息，委员会分工说明职责，官方传记描述职业经历，政策条目则链接到带日期的公开声明或立法资料。",
@@ -404,7 +404,7 @@ export const messages = {
     currentData: "当前快照",
     issueDate: "声明日期",
     reference: "参考资料",
-    printTitle: "Senate Atlas — 委员会背景简报",
+    printTitle: "Civic Atlas — 委员会背景简报",
   },
 };
 export const partyKey = { D: "democrats", R: "republicans", I: "independents" };

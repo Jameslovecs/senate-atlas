@@ -9,4 +9,8 @@ The MIT license covers original application code and editorial summaries. Source
 - Policy records: each entry in `data/policy-evidence.json` contains its primary-source URL, title, publication date, bilingual paraphrase, and interpretation caveat.
 - Banking jurisdiction: [Senate Banking Committee](https://www.banking.senate.gov/about/jurisdiction).
 
-Senate Atlas is independent and is not affiliated with or endorsed by the United States Senate, any senator, any party, GitHub, or OpenAI.
+Civic Atlas (formerly Senate Atlas) is independent and is not affiliated with or endorsed by the United States Senate, any senator, any party, GitHub, or OpenAI.
+
+- House roster and committees: [Office of the Clerk](https://clerk.house.gov/xml/lists/MemberData.xml); websites from the [official House directory](https://www.house.gov/representatives).
+- Government and civics materials: official Supreme Court, Federal Judicial Center, White House, USA.gov, National Archives, congressional, statutory, and departmental pages individually linked in `data/government.json` and `data/learning-guide.json`.
+- Historical event evidence: GovInfo public-law records, House Clerk votes, and the Supreme Court opinion linked in `data/politics-events.json`.

@@ -1,0 +1,1340 @@
+{
+  "reviewedAt": "2026-12-04",
+  "sources": [
+    {
+      "id": "branches",
+      "title": {
+        "en": "Branches of the U.S. government",
+        "zh": "美国政府的三大分支"
+      },
+      "url": "https://www.usa.gov/branches-of-government"
+    },
+    {
+      "id": "house",
+      "title": {
+        "en": "The House Explained",
+        "zh": "认识众议院"
+      },
+      "url": "https://www.house.gov/the-house-explained"
+    },
+    {
+      "id": "senate-constitution",
+      "title": {
+        "en": "About the Senate and the Constitution",
+        "zh": "参议院与宪法"
+      },
+      "url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution.htm"
+    },
+    {
+      "id": "laws",
+      "title": {
+        "en": "How laws are made",
+        "zh": "法律如何制定"
+      },
+      "url": "https://www.usa.gov/how-laws-are-made"
+    },
+    {
+      "id": "house-process",
+      "title": {
+        "en": "The Legislative Process",
+        "zh": "众议院立法程序"
+      },
+      "url": "https://www.house.gov/the-house-explained/the-legislative-process"
+    },
+    {
+      "id": "voting",
+      "title": {
+        "en": "About Voting",
+        "zh": "认识参议院表决"
+      },
+      "url": "https://www.senate.gov/about/powers-procedures/voting.htm"
+    },
+    {
+      "id": "cloture",
+      "title": {
+        "en": "About Filibusters and Cloture",
+        "zh": "拖延议事与终结辩论"
+      },
+      "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm"
+    },
+    {
+      "id": "nominations",
+      "title": {
+        "en": "About Nominations",
+        "zh": "认识总统提名"
+      },
+      "url": "https://www.senate.gov/about/powers-procedures/nominations.htm"
+    },
+    {
+      "id": "impeachment",
+      "title": {
+        "en": "About Impeachment",
+        "zh": "认识弹劾"
+      },
+      "url": "https://www.senate.gov/about/powers-procedures/impeachment.htm"
+    },
+    {
+      "id": "oversight",
+      "title": {
+        "en": "About Investigations",
+        "zh": "认识国会调查"
+      },
+      "url": "https://www.senate.gov/about/powers-procedures/investigations.htm"
+    },
+    {
+      "id": "budget",
+      "title": {
+        "en": "The federal budget process",
+        "zh": "联邦预算程序"
+      },
+      "url": "https://www.usa.gov/federal-budget-process"
+    },
+    {
+      "id": "shutdown",
+      "title": {
+        "en": "Funding Gaps and Shutdowns in the Federal Government",
+        "zh": "联邦拨款中断与政府停摆"
+      },
+      "url": "https://history.house.gov/Institution/Shutdown/Government-Shutdowns/"
+    },
+    {
+      "id": "orders",
+      "title": {
+        "en": "Executive Orders: An Introduction — Congressional Research Service",
+        "zh": "行政命令入门——国会研究处"
+      },
+      "url": "https://www.congress.gov/crs_external_products/R/PDF/R46738/R46738.3.pdf"
+    },
+    {
+      "id": "rulemaking",
+      "title": {
+        "en": "5 U.S.C. § 553: Rule making",
+        "zh": "《美国法典》第5编第553条：规则制定"
+      },
+      "url": "https://uscode.house.gov/us/usc/t5/s553/"
+    },
+    {
+      "id": "courts",
+      "title": {
+        "en": "Court Role and Structure",
+        "zh": "法院的职责与结构"
+      },
+      "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure"
+    },
+    {
+      "id": "federal-state",
+      "title": {
+        "en": "Comparing Federal & State Courts",
+        "zh": "联邦法院与州法院比较"
+      },
+      "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/comparing-federal-state-courts"
+    },
+    {
+      "id": "appeals",
+      "title": {
+        "en": "About the U.S. Courts of Appeals",
+        "zh": "认识联邦上诉法院"
+      },
+      "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-courts-appeals"
+    },
+    {
+      "id": "supreme-faq",
+      "title": {
+        "en": "Supreme Court: FAQs — General Information",
+        "zh": "最高法院常见问题：基本信息"
+      },
+      "url": "https://www.supremecourt.gov/about/faq_general.aspx"
+    },
+    {
+      "id": "court-glossary",
+      "title": {
+        "en": "Glossary of Legal Terms",
+        "zh": "法院法律术语表"
+      },
+      "url": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "constitution",
+      "title": {
+        "en": "Constitution Annotated: 2024 Supplement",
+        "zh": "美国宪法注释：2024年增补本"
+      },
+      "url": "https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "branches",
+      "title": {
+        "en": "Three branches, one constitutional system",
+        "zh": "三权如何分工与制衡"
+      },
+      "dek": {
+        "en": "Identify who is acting before deciding what a political headline means.",
+        "zh": "先认清谁在行动，再判断一条政治新闻意味着什么。"
+      },
+      "minutes": 5,
+      "sections": [
+        {
+          "title": {
+            "en": "Start with the institution",
+            "zh": "先认机构"
+          },
+          "body": {
+            "en": "The federal government has three branches. Congress, made up of the House and Senate, legislates. The executive branch, led by the president, administers and enforces laws. Federal courts decide cases and interpret law, including the Constitution. A political party is not a fourth branch. When a headline says Washington acted, identify the actual institution: a senator, an agency, and a judge have different powers.",
+            "zh": "联邦政府分为三个分支。由众议院和参议院组成的国会负责立法；总统领导的行政分支执行法律、管理政府事务；联邦法院审理案件并解释法律，包括宪法。政党不是第四个政府分支。看到“华盛顿采取行动”的新闻，先查清具体是谁：参议员、行政机构和法官拥有的权限不同。"
+          }
+        },
+        {
+          "title": {
+            "en": "Follow one imagined problem",
+            "zh": "用一个假设问题串起来"
+          },
+          "body": {
+            "en": "Imagine a debate about clearer battery safety labels. Congress could consider a law defining requirements and agency authority. An executive agency could implement that law through rules and enforcement. If an affected business brought a suitable legal challenge, a court could examine whether the agency stayed within the law. This is a teaching example, not a report of an actual bill or lawsuit.",
+            "zh": "假设社会在讨论如何让电池安全标签更清楚。国会可以审议法律，规定要求及行政机构权限；行政机构可以制定配套规则并执法；如果受影响的企业提出符合条件的诉讼，法院可以审查机构是否依法行动。这是教学示例，并非真实法案或案件报道。"
+          }
+        },
+        {
+          "title": {
+            "en": "Checks require separate decisions",
+            "zh": "制衡需要分别作出决定"
+          },
+          "body": {
+            "en": "Powers overlap enough to create checks. The president can veto a bill; Congress can override a regular veto with the required supermajorities. The president nominates Supreme Court justices, but the Senate decides whether to consent. Courts can review legal questions in cases within their authority. These are different decisions at different stages, not three institutions taking the same vote on every government action.",
+            "zh": "各分支的权限有交叉，因此形成制衡。总统可否决法案，国会可按规定的特别多数推翻通常的否决；总统提名最高法院大法官，但是否同意由参议院决定；法院则在有权受理的案件中审查法律问题。它们在不同阶段作出不同决定，并非每项政府行动都要由三个分支重复表决。"
+          }
+        },
+        {
+          "title": {
+            "en": "Federal is not the whole map",
+            "zh": "联邦并不是整张地图"
+          },
+          "body": {
+            "en": "There is also a separate question: which level of government is involved? States have their own governments and courts, and local governments handle local responsibilities. A state court is not simply a field office of the federal judiciary. For a story about a school, road, or permit, first locate the responsible government and rule. Then ask which branch can make, implement, or review that decision.",
+            "zh": "还要分清政府层级。各州有自己的政府与法院，地方政府也承担地方事务。州法院不是联邦法院的派出机构。阅读学校、道路或许可证相关报道时，先找到负责的政府及适用规则，再问哪个分支能够制定、执行或审查这项决定。"
+          }
+        }
+      ],
+      "misconception": {
+        "en": "The president is not the boss of Congress or the courts. Each branch has its own constitutional role.",
+        "zh": "总统并非国会和法院的上级；每个分支都有自己的宪法职责。"
+      },
+      "quiz": {
+        "question": {
+          "en": "A president asks Congress to create a new national program. What does that announcement establish?",
+          "zh": "总统要求国会设立一个全国性新项目。这项宣布能够证明什么？"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The requested law has already passed.",
+              "zh": "所要求的法律已经通过。"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The president has proposed a policy; the legislative steps still matter.",
+              "zh": "总统提出了政策主张；立法程序仍然重要。"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Supreme Court must vote on the request next.",
+              "zh": "最高法院接下来必须就此表决。"
+            }
+          }
+        ],
+        "correct": "b",
+        "explanation": {
+          "en": "A presidential request is not an enacted statute. Congress must take the necessary legislative steps; courts do not automatically review every proposal.",
+          "zh": "总统的要求不等于法律已经制定。国会仍需完成必要的立法步骤，法院也不会自动审查每项提案。"
+        }
+      },
+      "branchLinks": [
+        "congress",
+        "executive",
+        "court"
+      ],
+      "sourceIds": [
+        "branches",
+        "laws",
+        "voting",
+        "supreme-faq",
+        "courts",
+        "federal-state"
+      ]
+    },
+    {
+      "id": "house-senate",
+      "title": {
+        "en": "House and Senate: two different kinds of representation",
+        "zh": "众议院与参议院代表什么"
+      },
+      "dek": {
+        "en": "Both chambers matter, but they represent people differently and have some different jobs.",
+        "zh": "两院都重要，但代表方式及部分职责有所不同。"
+      },
+      "minutes": 5,
+      "sections": [
+        {
+          "title": {
+            "en": "The House: districts and population",
+            "zh": "众议院：选区与人口"
+          },
+          "body": {
+            "en": "The House has 435 statutory voting seats, distributed among states according to population. Representatives generally serve two-year terms and represent congressional districts. A vacancy can make the number of serving voting members lower than 435. There are also six nonvoting members: five delegates and Puerto Rico's resident commissioner. They participate in House work but cannot vote when the full House acts as the House of Representatives.",
+            "zh": "众议院法定有435个具有全院表决权的席位，按人口分配给各州。众议员通常任期两年，代表各自选区；席位空缺时，在任有表决权议员人数可能少于435。此外还有六名无全院表决权成员：五名代表及波多黎各驻院专员。他们参与众议院工作，但不能在众议院以全院形式进行的表决中投票。"
+          }
+        },
+        {
+          "title": {
+            "en": "The Senate: equal representation for states",
+            "zh": "参议院：各州平等代表"
+          },
+          "body": {
+            "en": "Each state has two Senate seats, making 100 across the 50 states. Senators serve six-year terms, with roughly one-third of seats regularly facing election every two years. A large state and a small state therefore have equal Senate representation, even though their House delegations may differ greatly. The Senate is not the House's supervisor: both are chambers of Congress with independent constitutional responsibilities.",
+            "zh": "每州有两个参议院席位，50州合计100席。参议员任期六年，通常每两年约三分之一席位改选。因此，大州与小州在参议院的代表人数相同，尽管其众议员人数可能相差很大。参议院不是众议院的上级；两者都是国会的一院，分别承担宪法职责。"
+          }
+        },
+        {
+          "title": {
+            "en": "Shared legislation, different special powers",
+            "zh": "共同立法，部分专属职权不同"
+          },
+          "body": {
+            "en": "Ordinary federal legislation needs agreement from both chambers on identical text. Revenue-raising bills begin in the House, though the Senate can propose amendments. The Senate considers specified presidential nominations, including Supreme Court nominees; the House does not confirm them. In impeachment, the House brings the charges and the Senate conducts the trial. Calling someone a member of Congress could mean a member of either chamber.",
+            "zh": "普通联邦立法需要两院同意完全相同的文本。征税等增加财政收入的法案由众议院发起，参议院可提出修正。参议院审议法律规定的总统提名，包括最高法院人选；众议院不负责确认这些人选。在弹劾程序中，众议院提出指控，参议院负责审判。“国会议员”可以指任一院的成员。"
+          }
+        },
+        {
+          "title": {
+            "en": "Committees are a stage, not the finish line",
+            "zh": "委员会是一个阶段"
+          },
+          "body": {
+            "en": "Much work begins in committees specializing in subjects such as finance or transportation. Members examine proposals, hear witnesses, and oversee government activity. A committee advancing a bill does not mean the full chamber has passed it. Likewise, a dramatic hearing is not a court verdict. To understand a committee story, identify its chamber, its subject, and whether it is investigating, drafting legislation, or voting.",
+            "zh": "大量工作先由专门研究财政、交通等议题的委员会开展。议员审查提案、听取证词并监督政府。委员会推动法案进入下一阶段，不等于全院已经通过。场面激烈的听证会也不是法院判决。阅读委员会新闻，应确认它属于哪一院、负责什么议题，以及正在调查、起草法律还是表决。"
+          }
+        }
+      ],
+      "misconception": {
+        "en": "435 describes the statutory voting seats, not a guaranteed headcount today; the six additional members have different floor-voting rights.",
+        "zh": "435是法定有全院表决权席位数，并非任何一天都恰有435名在任者；另六名成员的全院投票权限不同。"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which statement correctly compares the chambers?",
+          "zh": "哪项对两院的比较是正确的？"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Every state has the same number of House seats.",
+              "zh": "每州众议院席位数都相同。"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Senators approve House members' votes.",
+              "zh": "参议员负责批准众议员的投票。"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Each state has two Senate seats; House seats reflect population.",
+              "zh": "每州有两个参议院席位；众议院席位按人口分配。"
+            }
+          }
+        ],
+        "correct": "c",
+        "explanation": {
+          "en": "The two chambers use different bases of representation. Their agreement is necessary for ordinary legislation; neither is simply the other's manager.",
+          "zh": "两院采用不同的代表方式。普通立法需要两院达成一致，并非一院简单管理另一院。"
+        }
+      },
+      "branchLinks": [
+        "congress"
+      ],
+      "sourceIds": [
+        "house",
+        "senate-constitution",
+        "laws",
+        "nominations",
+        "impeachment",
+        "oversight"
+      ]
+    },
+    {
+      "id": "bill-law",
+      "title": {
+        "en": "From proposal to law",
+        "zh": "从提案到法律"
+      },
+      "dek": {
+        "en": "Track the stage, the text, and the date instead of treating every announcement as a new rule.",
+        "zh": "跟踪程序阶段、具体文本和日期，避免把每次宣布都当成新规定。"
+      },
+      "minutes": 5,
+      "sections": [
+        {
+          "title": {
+            "en": "An idea needs a legislative vehicle",
+            "zh": "主意要变成正式议案"
+          },
+          "body": {
+            "en": "A bill is a proposed law or proposed change to a law. A member introduces it in the House or Senate, and it is usually referred to a relevant committee. Introduction puts a proposal into the process; it does not guarantee a hearing, a vote, or passage. Imagine a proposed repair-label requirement for appliances: a sponsor's announcement alone changes no customer's legal obligations.",
+            "zh": "法案是拟制定的法律，或对既有法律的修改建议。议员在众议院或参议院提出后，通常交由相关委员会审议。提出法案只意味着进入程序，并不保证会举行听证、安排表决或最终通过。假设有人提议要求家电附上维修标签，仅有提案议员的宣布，不会改变消费者的法律义务。"
+          }
+        },
+        {
+          "title": {
+            "en": "Committees examine and change proposals",
+            "zh": "委员会审查和修改"
+          },
+          "body": {
+            "en": "Committee members can study a bill, hear testimony, and change its wording before deciding whether to advance it. A hearing gathers information; it is not itself enactment. A vote to send a bill onward is another intermediate step. In the appliance example, a committee might debate which products are covered or when businesses must comply. Check the actual version, because the proposal can change substantially.",
+            "zh": "委员会可研究法案、听取证词并修改措辞，再决定是否推动其进入下一阶段。听证用于收集信息，本身不产生法律；决定将法案送交后续审议，也只是中间步骤。以家电标签为例，委员会可能讨论覆盖哪些产品、企业何时必须遵守。应查阅具体版本，因为提案内容可能发生明显变化。"
+          }
+        },
+        {
+          "title": {
+            "en": "Two chambers must agree on the same words",
+            "zh": "两院须同意同一文本"
+          },
+          "body": {
+            "en": "Passing one chamber is not enough. The other chamber may agree, amend the proposal, or take no further action. Differences must be resolved so both approve identical text before it goes to the president. This can involve exchanges of amendments or a conference process. Therefore, House passes bill and Congress sends bill to president describe different milestones, even when headlines use the same popular bill name.",
+            "zh": "只通过一院还不够。另一院可能赞成、提出修改，也可能不再推进。两院须解决分歧、同意完全相同的文本，才能送交总统；协调方式可包括交换修正案或两院协商程序。因此，“众议院通过法案”和“国会将法案送交总统”是不同进度，即使新闻使用同一个法案简称。"
+          }
+        },
+        {
+          "title": {
+            "en": "Enactment and implementation are different",
+            "zh": "立法完成与实际执行不同"
+          },
+          "body": {
+            "en": "The president can sign the bill or return it with a veto. Congress can overcome a regular veto through the required two-thirds votes in both chambers. Becoming law still does not mean every provision operates immediately. A hypothetical labeling law could specify a later effective date and require an agency to issue detailed rules. Ask separately: has it become law, when does it apply, and what implementation remains?",
+            "zh": "总统可以签署法案，也可否决并退回。国会可通过两院分别达到规定的三分之二多数，推翻通常的否决。成为法律不等于每一条规定立即实施。假设中的标签法可能设定较晚的生效日期，并要求行政机构制定细则。应分别问：是否已成为法律、何时适用、还需要哪些执行步骤？"
+          }
+        }
+      ],
+      "misconception": {
+        "en": "Introduced, approved by a committee, passed by one chamber, and enacted are different statuses.",
+        "zh": "“已提出”“委员会通过”“一院通过”“已成为法律”是不同状态。"
+      },
+      "quiz": {
+        "question": {
+          "en": "The House passes version A and the Senate passes a different version B. What is still needed before presentation to the president?",
+          "zh": "众议院通过A版，参议院通过不同的B版。送交总统前还需要什么？"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Both chambers must agree to identical text.",
+              "zh": "两院必须同意完全相同的文本。"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The president may simply choose either version.",
+              "zh": "总统可直接任选一个版本。"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Supreme Court must merge the versions.",
+              "zh": "最高法院必须合并两个版本。"
+            }
+          }
+        ],
+        "correct": "a",
+        "explanation": {
+          "en": "Agreement on a topic is not enough: both chambers must approve the same legislative text.",
+          "zh": "对议题方向有共识还不够：两院必须通过同一立法文本。"
+        }
+      },
+      "branchLinks": [
+        "congress",
+        "executive"
+      ],
+      "sourceIds": [
+        "laws",
+        "house-process",
+        "voting",
+        "rulemaking"
+      ]
+    },
+    {
+      "id": "executive-agencies",
+      "title": {
+        "en": "The president, agencies, and implementation",
+        "zh": "总统、行政机构与政策执行"
+      },
+      "dek": {
+        "en": "A presidential announcement is one step. Authority, procedures, money, and implementation shape what follows.",
+        "zh": "总统宣布政策只是一步。法律授权、程序、经费与具体执行共同决定后续结果。"
+      },
+      "minutes": 5,
+      "sections": [
+        {
+          "title": {
+            "en": "Leadership and daily administration",
+            "zh": "政治领导与日常行政"
+          },
+          "body": {
+            "en": "The executive branch includes the president, vice president, Cabinet, and federal agencies. Agencies administer programs and put laws into practice through many individual decisions. Think of a hypothetical law requiring clearer appliance labels: Congress could set the obligation, while the responsible agency develops detailed requirements and administers them. A president's broad policy goal does not itself answer every technical or procedural question.",
+            "zh": "行政分支包括总统、副总统、内阁以及联邦机构。行政机构管理公共项目，并通过许多具体决定落实法律。以一部假设的家电标签法为例：国会可以规定必须提供更清晰的标签，负责的机构再制定细则并执行。总统提出总体政策目标，并不等于所有技术问题与程序问题已经解决。"
+          }
+        },
+        {
+          "title": {
+            "en": "What an executive order can do",
+            "zh": "行政命令能做什么"
+          },
+          "body": {
+            "en": "An executive order is a written presidential directive, often telling executive officials how to act. Its authority must come from the Constitution or a statute; the label does not create unlimited power. Read what the order actually directs and which law it invokes. Congress can change relevant statutes, and courts can review legal challenges in suitable cases. An order's existence alone does not settle whether every provision is lawful.",
+            "zh": "行政命令是总统发布的书面指令，常用于指导行政官员如何行动。其权力必须来自宪法或法律；“行政命令”这个名称不会赋予无限权力。阅读时应看它具体要求什么、援引哪项授权。国会可以修改相关法律，法院也可以在适当案件中审查法律争议。命令已经发布，并不意味着其中每项规定的合法性都已得到裁判。"
+          }
+        },
+        {
+          "title": {
+            "en": "From a proposed rule to an operative rule",
+            "zh": "从拟议规则到生效规则"
+          },
+          "body": {
+            "en": "Agencies may issue regulations within authority delegated by law. Many rulemaking processes involve a published proposal, an opportunity for public comments, and a final rule explaining its basis. Exceptions exist, so this sequence is not universal. A proposal seeking comments is not the final requirement. Even after publication of a final rule, check its effective date and any later court order affecting its operation.",
+            "zh": "行政机构可以在法律授予的权限内制定规章。许多规则制定程序包括公布草案、征求公众意见，以及发布说明依据的最终规则。但法律存在例外，并非所有规则都采用同一流程。正在征求意见的草案不等于最终要求。即使最终规则已经公布，也要核对生效日期，以及之后是否有法院命令影响其实施。"
+          }
+        },
+        {
+          "title": {
+            "en": "Authority also needs resources and scrutiny",
+            "zh": "执行也需要经费并接受监督"
+          },
+          "body": {
+            "en": "The president's budget request is a proposal, not permission to spend every requested dollar. Congress provides appropriations through law. Congress also uses hearings and investigations to examine agency conduct; courts resolve legal disputes within their jurisdiction. For the imagined labeling policy, ask four practical questions: who has authority, what document is final, when does it operate, and which institution can check it?",
+            "zh": "总统提交的预算请求是一项提案，并不自动允许政府花费其中列出的每一笔钱。国会通过法律提供拨款。国会也会利用听证与调查审视机构行为；法院则在管辖权范围内解决法律争议。面对假设的标签政策，可以问四个实际问题：谁有权决定、哪份文件是最终版本、何时实施、哪个机构能够制约它？"
+          }
+        }
+      ],
+      "misconception": {
+        "en": "An executive order is not a general power to rewrite any law or bypass every required procedure.",
+        "zh": "行政命令并不赋予总统任意改写法律或跳过所有必要程序的权力。"
+      },
+      "quiz": {
+        "question": {
+          "en": "An agency publishes a proposed rule and invites comments. What is the safest conclusion?",
+          "zh": "某机构公布拟议规则并征求意见。最稳妥的判断是什么？"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The proposal already applies to everyone.",
+              "zh": "草案已经对所有人适用。"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Congress has just passed a new statute.",
+              "zh": "国会刚刚通过了一部新法律。"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The agency is seeking input; check for a final rule and its effective date.",
+              "zh": "机构正在征求意见；还需核对最终规则与生效日期。"
+            }
+          }
+        ],
+        "correct": "c",
+        "explanation": {
+          "en": "A proposed rule is a stage of rulemaking. The final text, applicable procedures, and effective date still matter.",
+          "zh": "拟议规则属于规则制定过程中的一个阶段。最终文本、适用程序与生效日期仍然重要。"
+        }
+      },
+      "branchLinks": [
+        "executive",
+        "congress",
+        "court"
+      ],
+      "sourceIds": [
+        "branches",
+        "orders",
+        "rulemaking",
+        "budget",
+        "constitution",
+        "oversight",
+        "courts"
+      ]
+    },
+    {
+      "id": "courts",
+      "title": {
+        "en": "Courts decide cases, not every political question",
+        "zh": "法院审理案件，并非裁决所有政治问题"
+      },
+      "dek": {
+        "en": "Identify the court, the legal question, and the stage of the case before interpreting a headline.",
+        "zh": "理解司法新闻前，先辨认法院、法律争点与案件所处阶段。"
+      },
+      "minutes": 5,
+      "sections": [
+        {
+          "title": {
+            "en": "A dispute must reach the right court",
+            "zh": "争议必须进入有权审理的法院"
+          },
+          "body": {
+            "en": "Courts decide legal cases within their jurisdiction, meaning their legal authority to hear a dispute. They do not automatically review every new policy. A complaint tells you what a party alleges and asks the court to do; it is not proof that the allegations are true. Start with the document's author, the claimed legal problem, and the remedy being requested.",
+            "zh": "法院在其管辖权范围内审理法律案件，也就是必须有权处理相关争议。新政策不会自动逐项送交法院审批。起诉文件告诉你一方提出了什么指控、请求法院采取什么措施；它本身并不能证明指控属实。阅读时，先看谁提交文件、主张存在什么法律问题、希望法院给予什么救济。"
+          }
+        },
+        {
+          "title": {
+            "en": "There is more than one court system",
+            "zh": "法院不是一条单一路线"
+          },
+          "body": {
+            "en": "Federal and state courts operate in parallel systems with different responsibilities. In the federal system, district courts ordinarily conduct trials, and courts of appeals review claimed legal or procedural errors. An appeal ordinarily is not a fresh trial with a new jury and new witnesses. The Supreme Court can review certain federal and state court decisions, but review is selective; most disputes never receive a Supreme Court hearing.",
+            "zh": "联邦法院与州法院是并行的体系，承担不同职责。在联邦体系中，地区法院通常负责审判，上诉法院审查当事人主张的法律或程序错误。上诉通常不是重新召集陪审团、传唤新证人的一次全新审判。最高法院可以审查某些联邦和州法院裁判，但受理具有选择性；大多数争议不会进入最高法院审理。"
+          }
+        },
+        {
+          "title": {
+            "en": "Read the order, then the timeline",
+            "zh": "先看命令内容，再看时间线"
+          },
+          "body": {
+            "en": "Imagine an agency rule challenged in court. A preliminary injunction may temporarily restrain action while litigation continues. That differs from a final judgment resolving the case. Check exactly what the order covers, who it applies to, and whether a later court has changed its effect. A headline saying a policy was blocked may describe an intermediate step rather than the final outcome.",
+            "zh": "假设有人起诉挑战一项机构规则。初步禁令可能在诉讼继续进行期间暂时限制某种行动，这与解决案件的最终判决不同。要核对命令具体限制什么、适用于谁，以及后来是否有其他裁判改变其效力。新闻标题中的“政策被叫停”，可能只描述一个中间阶段，而非最终结果。"
+          }
+        },
+        {
+          "title": {
+            "en": "Appointment does not mean presidential control",
+            "zh": "任命关系不等于总统指挥裁判"
+          },
+          "body": {
+            "en": "The president nominates Supreme Court justices, the Senate decides whether to consent, and appointment follows confirmation. The House does not confirm justices. These judges serve during good behavior rather than a fixed election term; they may retire or resign. A justice's nominating president is relevant institutional context, but it does not establish how that justice will decide a particular case. Read the actual opinion and its reasoning.",
+            "zh": "总统提名最高法院大法官，参议院决定是否同意，确认之后才有正式任命。众议院不负责确认大法官。大法官在行为良好期间任职，而非按固定选举任期轮换；他们可以退休或辞职。由哪位总统提名，是理解制度背景的信息，但不能据此断定大法官会如何裁决某个具体案件。应阅读实际意见及其法律理由。"
+          }
+        }
+      ],
+      "misconception": {
+        "en": "A lawsuit, a temporary court order, and a final judgment are different things. Supreme Court review is not automatic.",
+        "zh": "提起诉讼、法院临时命令和最终判决是不同的事。最高法院审查也不是自动发生的。"
+      },
+      "quiz": {
+        "question": {
+          "en": "A party asks the Supreme Court to review an appeals court decision. What follows automatically?",
+          "zh": "一方请求最高法院审查上诉法院裁判。哪项结果会自动发生？"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nothing in this request guarantees the Supreme Court will hear the case.",
+              "zh": "提出请求并不保证最高法院会受理。"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Supreme Court must hold a new trial.",
+              "zh": "最高法院必须重新进行事实审判。"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The party has already won.",
+              "zh": "提出请求的一方已经胜诉。"
+            }
+          }
+        ],
+        "correct": "a",
+        "explanation": {
+          "en": "A request for review is not a decision to take the case, and neither is a ruling on who wins.",
+          "zh": "申请审查不等于法院决定受理；这两者也都不等于已经判定胜负。"
+        }
+      },
+      "branchLinks": [
+        "court",
+        "executive",
+        "congress"
+      ],
+      "sourceIds": [
+        "courts",
+        "federal-state",
+        "appeals",
+        "supreme-faq",
+        "court-glossary",
+        "nominations"
+      ]
+    },
+    {
+      "id": "reading-news",
+      "title": {
+        "en": "Read political news as a sequence of decisions",
+        "zh": "把政治新闻读成一连串制度决定"
+      },
+      "dek": {
+        "en": "Use a short checklist to separate an actor's claim from an official action and its legal effect.",
+        "zh": "用一份简短清单，区分当事人的说法、正式行动与法律效果。"
+      },
+      "minutes": 5,
+      "sections": [
+        {
+          "title": {
+            "en": "Find the actor and the verb",
+            "zh": "先找行动主体和动词"
+          },
+          "body": {
+            "en": "Translate a headline into a precise sentence: who did what, through which institution? A senator introduced a bill; a committee approved it; one chamber passed it; or the president signed a law. These verbs describe different stages. If a headline simply says Washington acted, find the underlying bill, vote record, rule, or court order before deciding what changed.",
+            "zh": "把标题改写成一句准确的话：谁，通过哪个机构，做了什么？可能是某位参议员提出法案、委员会批准法案、一个议院通过法案，或总统签署法律。这些动词指向不同阶段。如果标题只说“华盛顿采取行动”，应找到背后的法案、表决记录、规则或法院命令，再判断究竟发生了什么变化。"
+          }
+        },
+        {
+          "title": {
+            "en": "Ask what the vote actually decided",
+            "zh": "看清这次表决决定了什么"
+          },
+          "body": {
+            "en": "A vote may concern an amendment, a procedural motion, or final passage. In the Senate, cloture limits debate so the chamber can move toward a decision. For most legislation, invoking cloture generally requires three-fifths of senators duly chosen and sworn, usually 60 when there are 100. This is different from final passage, which usually requires a simple majority. Exceptions and other voting thresholds exist; identify the precise question.",
+            "zh": "表决的对象可能是修正案、程序性动议，也可能是最终通过法案。在参议院，终结辩论程序限制辩论，使议院能够推进决定。对大多数立法事项，启动这一程序通常需要正式当选并宣誓就职的参议员五分之三支持；有100人时通常为60票。这与通常只需简单多数的最终通过表决不同。此外还存在例外与其他门槛，所以要先确认表决的具体问题。"
+          }
+        },
+        {
+          "title": {
+            "en": "Check date, scope, and what remains",
+            "zh": "核对时间、适用范围与后续步骤"
+          },
+          "body": {
+            "en": "Ask whether the document is a proposal, an operative action, or an intermediate decision. A final rule may have a later effective date. A preliminary injunction may apply during an ongoing case. An old announcement may have been superseded. Write one sentence describing the immediate effect and one describing the next unresolved step; this stops a dramatic headline from becoming an exaggerated conclusion.",
+            "zh": "要问文件属于提案、已经生效的行动，还是中间阶段的决定。最终规则可能要到更晚的日期才生效；初步禁令可能只在案件审理期间适用；旧公告也可能已被新决定取代。试着用一句话写明眼前效果，再用一句话写明尚未解决的下一步，这有助于避免把醒目的标题读成过度结论。"
+          }
+        },
+        {
+          "title": {
+            "en": "Separate evidence from interpretation",
+            "zh": "区分证据与解释"
+          },
+          "body": {
+            "en": "An official press release is good evidence of what that office says or supports. It does not independently prove every claimed benefit or accusation. A hearing question is not a judicial finding. Compare the statement with the underlying text and recorded action. For example, if an office says it delivered reform, check whether its bill became law. Clearly label your own analysis and questions as interpretation.",
+            "zh": "官方新闻稿可以证明该办公室说了什么、支持什么，但不能独立证实其中所有关于政策收益或指控的说法。听证会中的提问不是司法认定。应将声明与原始文本、实际记录的行动对照。例如，某办公室宣称“推动改革落地”，可以继续核对其法案是否已经成为法律。自己的分析和疑问也应明确标为解释，而非既定事实。"
+          }
+        }
+      ],
+      "misconception": {
+        "en": "A favorable headline, a procedural victory, or a sponsor's announcement does not by itself mean a policy is law.",
+        "zh": "有利的新闻标题、程序表决获胜或提案人的公告，本身都不意味着政策已经成为法律。"
+      },
+      "quiz": {
+        "question": {
+          "en": "A headline says the Senate invoked cloture on a bill. What can you conclude?",
+          "zh": "标题称参议院对某法案启动了终结辩论程序。可以据此得出什么结论？"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The president has signed it into law.",
+              "zh": "总统已经签署使其成为法律。"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A procedural step advanced; check for final passage and the remaining stages.",
+              "zh": "程序取得进展；还需核对最终通过及其余步骤。"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Supreme Court has approved the bill.",
+              "zh": "最高法院已经批准该法案。"
+            }
+          }
+        ],
+        "correct": "b",
+        "explanation": {
+          "en": "Cloture and final passage answer different questions. A bill still needs the remaining constitutional steps to become law.",
+          "zh": "终结辩论与最终通过是不同的表决。法案仍需完成其余宪法规定的步骤，才能成为法律。"
+        }
+      },
+      "branchLinks": [
+        "congress",
+        "executive",
+        "court"
+      ],
+      "sourceIds": [
+        "voting",
+        "cloture",
+        "laws",
+        "rulemaking",
+        "court-glossary",
+        "oversight"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "congress",
+      "term": {
+        "en": "Congress",
+        "zh": "国会"
+      },
+      "definition": {
+        "en": "The federal legislature, made up of the House of Representatives and the Senate. Ordinary federal legislation needs both chambers.",
+        "zh": "联邦立法机构，由众议院和参议院组成。普通联邦立法需要两院共同参与。"
+      },
+      "sourceIds": [
+        "branches",
+        "laws"
+      ]
+    },
+    {
+      "id": "committee",
+      "term": {
+        "en": "Committee",
+        "zh": "委员会"
+      },
+      "definition": {
+        "en": "A smaller congressional group assigned particular subjects. It examines legislation and conducts oversight; committee approval is not enactment.",
+        "zh": "国会内按议题分工的较小工作机构，负责审议立法并开展监督。委员会批准法案不等于法律已经制定。"
+      },
+      "sourceIds": [
+        "house",
+        "house-process",
+        "oversight"
+      ]
+    },
+    {
+      "id": "bill",
+      "term": {
+        "en": "Bill",
+        "zh": "法案"
+      },
+      "definition": {
+        "en": "A legislative proposal. Introduction, committee approval, chamber passage, and enactment are distinct stages; many bills never become law.",
+        "zh": "立法提案。提出、委员会批准、议院通过和成为法律是不同阶段；许多法案最终不会成为法律。"
+      },
+      "sourceIds": [
+        "laws",
+        "house-process"
+      ]
+    },
+    {
+      "id": "cloture",
+      "term": {
+        "en": "Cloture",
+        "zh": "终结辩论"
+      },
+      "definition": {
+        "en": "A Senate procedure that limits debate. The threshold depends on the matter and applicable rules; cloture is not final passage.",
+        "zh": "参议院用于限制辩论的程序。票数门槛取决于事项和适用规则；终结辩论不等于最终通过法案。"
+      },
+      "sourceIds": [
+        "cloture",
+        "voting"
+      ]
+    },
+    {
+      "id": "veto",
+      "term": {
+        "en": "Veto",
+        "zh": "否决"
+      },
+      "definition": {
+        "en": "The president's rejection of a bill. Congress can override a regular veto with a two-thirds vote in each chamber.",
+        "zh": "总统拒绝批准法案。对于通常的退回式否决，国会可以由两院分别以三分之二票数推翻否决。"
+      },
+      "sourceIds": [
+        "laws",
+        "voting"
+      ]
+    },
+    {
+      "id": "executive-order",
+      "term": {
+        "en": "Executive order",
+        "zh": "行政命令"
+      },
+      "definition": {
+        "en": "A written presidential directive whose authority must rest on the Constitution or statute. It is subject to legal limits.",
+        "zh": "总统发布的书面指令，其权力依据必须来自宪法或法律，并受到法律限制。"
+      },
+      "sourceIds": [
+        "orders"
+      ]
+    },
+    {
+      "id": "regulation",
+      "term": {
+        "en": "Regulation",
+        "zh": "行政规章"
+      },
+      "definition": {
+        "en": "An agency rule made under legal authority. Check whether a document is proposed or final and when it becomes effective.",
+        "zh": "行政机构依据法律授权制定的规则。应核对文件是草案还是最终版本，以及何时生效。"
+      },
+      "sourceIds": [
+        "rulemaking"
+      ]
+    },
+    {
+      "id": "appropriation",
+      "term": {
+        "en": "Appropriation",
+        "zh": "拨款"
+      },
+      "definition": {
+        "en": "Legal authority to use public funds for specified purposes. A president's budget request is a proposal, not an appropriation.",
+        "zh": "依法为特定用途使用公共资金的授权。总统提出预算请求，不等于已经获得拨款。"
+      },
+      "sourceIds": [
+        "constitution",
+        "budget"
+      ]
+    },
+    {
+      "id": "continuing-resolution",
+      "term": {
+        "en": "Continuing resolution (CR)",
+        "zh": "持续拨款决议"
+      },
+      "definition": {
+        "en": "A law that temporarily continues funding when regular appropriations are unfinished. Its duration and terms depend on its text.",
+        "zh": "在常规拨款尚未完成时临时延续经费的法律。具体期限与条件取决于文本。"
+      },
+      "sourceIds": [
+        "shutdown"
+      ]
+    },
+    {
+      "id": "judicial-review",
+      "term": {
+        "en": "Judicial review",
+        "zh": "司法审查"
+      },
+      "definition": {
+        "en": "Courts examine the legality or constitutionality of government action in cases they can hear; this is not automatic policy approval.",
+        "zh": "法院在有权审理的案件中审查政府行为是否合法或合宪；这不是对政策自动进行审批。"
+      },
+      "sourceIds": [
+        "branches",
+        "courts"
+      ]
+    },
+    {
+      "id": "injunction",
+      "term": {
+        "en": "Injunction",
+        "zh": "禁令"
+      },
+      "definition": {
+        "en": "A court order requiring or restraining action. A preliminary injunction operates during litigation and is different from a final judgment.",
+        "zh": "法院要求采取或停止某种行动的命令。初步禁令在诉讼期间发挥作用，与最终判决不同。"
+      },
+      "sourceIds": [
+        "court-glossary"
+      ]
+    },
+    {
+      "id": "impeachment",
+      "term": {
+        "en": "Impeachment",
+        "zh": "弹劾"
+      },
+      "definition": {
+        "en": "Formal charges approved by the House against an impeachable federal official. The Senate holds the trial; impeachment alone does not remove.",
+        "zh": "众议院针对可被弹劾的联邦官员通过正式指控。审判由参议院进行；弹劾本身不会使官员被免职。"
+      },
+      "sourceIds": [
+        "impeachment"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "bill",
+      "title": {
+        "en": "A proposed consumer rule becomes a law",
+        "zh": "一项消费者保护提案如何成为法律"
+      },
+      "trigger": {
+        "en": "Hypothetical: a lawmaker proposes clearer labels on household appliances.",
+        "zh": "假设：一名议员提议要求家用电器使用更清晰的标签。"
+      },
+      "steps": [
+        {
+          "branch": "congress",
+          "title": {
+            "en": "Introduce and examine",
+            "zh": "提出与审议"
+          },
+          "body": {
+            "en": "A member introduces a bill. The relevant committee may examine evidence, amend the text, and decide whether to advance it.",
+            "zh": "议员提出法案。相关委员会可以审查证据、修改文本，并决定是否推进。"
+          }
+        },
+        {
+          "branch": "congress",
+          "title": {
+            "en": "Agree on one text",
+            "zh": "两院就同一文本达成一致"
+          },
+          "body": {
+            "en": "The House and Senate must pass identical text. Passage in just one chamber, or different versions in each, is not enough.",
+            "zh": "众议院与参议院必须通过完全相同的文本。只有一院通过，或两院各自通过不同版本，都还不够。"
+          }
+        },
+        {
+          "branch": "executive",
+          "title": {
+            "en": "Act on the enrolled bill",
+            "zh": "总统处理两院通过的法案"
+          },
+          "body": {
+            "en": "The president can sign it or issue a regular veto. Congress may override that veto with two-thirds in each chamber.",
+            "zh": "总统可以签署，也可以行使通常的退回式否决权。国会可由两院分别以三分之二票数推翻这一否决。"
+          }
+        },
+        {
+          "branch": "executive",
+          "title": {
+            "en": "Implement the law",
+            "zh": "落实法律"
+          },
+          "body": {
+            "en": "If enacted, the law's effective date and delegated agency tasks determine what happens next. Businesses may not face every requirement immediately.",
+            "zh": "法案成为法律后，生效日期与授予机构的任务决定后续安排。并非所有要求都会立即适用于企业。"
+          }
+        }
+      ],
+      "caution": {
+        "en": "This is an illustration, not a real bill. Committee action and eventual passage are not guaranteed; presidential inaction has separate constitutional rules.",
+        "zh": "这是示例，并非真实法案。委员会采取行动、法案最终通过，都没有保证；总统不采取行动时另有宪法规则。"
+      },
+      "sourceIds": [
+        "laws",
+        "house-process",
+        "voting",
+        "rulemaking"
+      ]
+    },
+    {
+      "id": "executive-order",
+      "title": {
+        "en": "The president issues an executive order",
+        "zh": "总统发布行政命令"
+      },
+      "trigger": {
+        "en": "Hypothetical: an order directs agencies to change how they administer a program.",
+        "zh": "假设：一项命令要求机构改变某个项目的管理方式。"
+      },
+      "steps": [
+        {
+          "branch": "executive",
+          "title": {
+            "en": "Identify the authority and instruction",
+            "zh": "辨认授权与具体指令"
+          },
+          "body": {
+            "en": "Read the order's actual directions and cited constitutional or statutory authority. Implementation may require additional agency decisions or procedures.",
+            "zh": "阅读命令的具体要求及其援引的宪法或法律授权。执行时可能还需要机构作出后续决定或履行程序。"
+          }
+        },
+        {
+          "branch": "congress",
+          "title": {
+            "en": "Use legislative and funding powers",
+            "zh": "运用立法与拨款权"
+          },
+          "body": {
+            "en": "Congress can examine the action through oversight and may enact legislation affecting the program or its funding, subject to the lawmaking process.",
+            "zh": "国会可以通过监督审视行政行动，也可以按立法程序制定影响项目或经费的法律。"
+          }
+        },
+        {
+          "branch": "court",
+          "title": {
+            "en": "Resolve a proper legal challenge",
+            "zh": "处理符合审理条件的法律争议"
+          },
+          "body": {
+            "en": "A court with jurisdiction may review a challenge and issue an operative order. The result depends on the law, facts, and procedural stage.",
+            "zh": "有管辖权的法院可以审查挑战并发布有效命令。结果取决于法律、事实以及程序阶段。"
+          }
+        }
+      ],
+      "caution": {
+        "en": "An executive order is neither unlimited authority nor automatically invalid. Filing a lawsuit alone does not establish that implementation has stopped.",
+        "zh": "行政命令既不意味着权力无限，也不意味着当然无效。仅仅有人起诉，不能证明命令已经停止实施。"
+      },
+      "sourceIds": [
+        "orders",
+        "oversight",
+        "budget",
+        "courts",
+        "court-glossary"
+      ]
+    },
+    {
+      "id": "court-case",
+      "title": {
+        "en": "A policy is challenged in court",
+        "zh": "一项政策在法院受到挑战"
+      },
+      "trigger": {
+        "en": "Hypothetical: a business claims an agency exceeded its legal authority.",
+        "zh": "假设：一家企业主张某机构超越法律授权。"
+      },
+      "steps": [
+        {
+          "branch": "court",
+          "title": {
+            "en": "Separate the claim from a finding",
+            "zh": "区分主张与司法认定"
+          },
+          "body": {
+            "en": "The court must have authority to hear the dispute. A party's complaint sets out allegations and requested relief, not established facts.",
+            "zh": "法院必须有权审理该争议。当事人的起诉文件陈述指控与救济请求，而不是已经确定的事实。"
+          }
+        },
+        {
+          "branch": "court",
+          "title": {
+            "en": "Track temporary and final decisions",
+            "zh": "跟踪临时决定与最终裁判"
+          },
+          "body": {
+            "en": "An interim order may affect the policy while the case continues. Read its scope and distinguish it from the eventual judgment.",
+            "zh": "中间阶段的命令可能在诉讼继续时影响政策实施。要看其适用范围，并与最终判决区分。"
+          }
+        },
+        {
+          "branch": "court",
+          "title": {
+            "en": "Follow review without assuming the outcome",
+            "zh": "跟进上诉，不预设结果"
+          },
+          "body": {
+            "en": "An appeals court ordinarily reviews alleged legal or procedural errors. A request for Supreme Court review does not guarantee that Court will hear the case.",
+            "zh": "上诉法院通常审查主张的法律或程序错误。向最高法院申请审查，并不保证其会受理案件。"
+          }
+        }
+      ],
+      "caution": {
+        "en": "Court systems and routes vary with the dispute. This example is a reading guide, not instructions for bringing a case.",
+        "zh": "具体法院体系与诉讼路径因争议而异。此示例用于理解新闻，不是提起诉讼的操作指引。"
+      },
+      "sourceIds": [
+        "courts",
+        "federal-state",
+        "appeals",
+        "supreme-faq",
+        "court-glossary"
+      ]
+    },
+    {
+      "id": "shutdown",
+      "title": {
+        "en": "Funding expires and a shutdown begins",
+        "zh": "拨款到期后出现政府停摆"
+      },
+      "trigger": {
+        "en": "Hypothetical: funding for some federal operations expires before a replacement is enacted.",
+        "zh": "假设：部分联邦运作的经费到期，而新的拨款法律尚未制定。"
+      },
+      "steps": [
+        {
+          "branch": "congress",
+          "title": {
+            "en": "Identify the funding gap",
+            "zh": "确认经费缺口"
+          },
+          "body": {
+            "en": "Determine which appropriations expired and whether a continuing resolution covers them. A disagreement over a proposal is not itself a shutdown.",
+            "zh": "确认哪些拨款已经到期，以及是否有持续拨款决议提供经费。仅仅对提案存在分歧，并不等于已经停摆。"
+          }
+        },
+        {
+          "branch": "executive",
+          "title": {
+            "en": "Adjust affected operations",
+            "zh": "调整受影响的运作"
+          },
+          "body": {
+            "en": "Affected agencies curtail operations under applicable rules. Activities with available funding or legal exceptions can continue; the entire federal government does not necessarily close.",
+            "zh": "受影响的机构依据适用规则缩减运作。仍有经费或属于法律例外的活动可以继续；并不一定是整个联邦政府全部关闭。"
+          }
+        },
+        {
+          "branch": "congress",
+          "title": {
+            "en": "Pass a funding measure",
+            "zh": "通过拨款措施"
+          },
+          "body": {
+            "en": "Congress can pass regular appropriations or temporary funding through a continuing resolution. Both chambers must agree on the measure.",
+            "zh": "国会可以通过常规拨款，也可以通过持续拨款决议提供临时经费。两院必须就措施达成一致。"
+          }
+        },
+        {
+          "branch": "executive",
+          "title": {
+            "en": "Complete enactment and resume operations",
+            "zh": "完成立法并恢复运作"
+          },
+          "body": {
+            "en": "Once funding is enacted through the constitutional process, affected agencies can resume funded activities. Operational recovery may take time.",
+            "zh": "拨款按宪法程序成为法律后，相关机构可以恢复获得经费支持的活动。具体运作恢复可能需要时间。"
+          }
+        }
+      ],
+      "caution": {
+        "en": "The scope depends on the actual funding laws and exceptions. This scenario does not claim that a shutdown is happening now.",
+        "zh": "停摆范围取决于实际拨款法律和例外规定。此情景并不表示当前正在发生停摆。"
+      },
+      "sourceIds": [
+        "budget",
+        "shutdown",
+        "constitution",
+        "laws"
+      ]
+    },
+    {
+      "id": "appointments",
+      "title": {
+        "en": "A Supreme Court seat needs a justice",
+        "zh": "最高法院出现待补职位"
+      },
+      "trigger": {
+        "en": "Hypothetical: a Supreme Court vacancy leads the president to choose a nominee.",
+        "zh": "假设：最高法院出现空缺，总统选定一名提名人选。"
+      },
+      "steps": [
+        {
+          "branch": "executive",
+          "title": {
+            "en": "Nominate a candidate",
+            "zh": "提名候选人"
+          },
+          "body": {
+            "en": "The president submits a nomination. Publicly announcing a preferred candidate does not place that person on the Court.",
+            "zh": "总统提交提名。公开宣布心仪人选，并不会使该人立即成为大法官。"
+          }
+        },
+        {
+          "branch": "congress",
+          "title": {
+            "en": "Seek Senate consent",
+            "zh": "取得参议院同意"
+          },
+          "body": {
+            "en": "The Senate considers the nomination and decides whether to confirm it, ordinarily by a simple majority. The House has no confirmation vote.",
+            "zh": "参议院审议提名并决定是否确认，通常以简单多数决定。众议院不参加确认表决。"
+          }
+        },
+        {
+          "branch": "executive",
+          "title": {
+            "en": "Complete appointment",
+            "zh": "完成任命"
+          },
+          "body": {
+            "en": "Following Senate consent, the president makes the formal appointment. Nomination and confirmation are separate from that appointment.",
+            "zh": "参议院同意后，总统作出正式任命。提名、确认与任命是不同的环节。"
+          }
+        },
+        {
+          "branch": "court",
+          "title": {
+            "en": "Exercise the judicial role",
+            "zh": "履行司法职责"
+          },
+          "body": {
+            "en": "A justice serves during good behavior and decides cases as a member of the Court. A nominating president does not direct the justice's rulings.",
+            "zh": "大法官在行为良好期间任职，作为法院成员审理案件。提名其任职的总统不能指挥其如何裁判。"
+          }
+        }
+      ],
+      "caution": {
+        "en": "This describes the ordinary Supreme Court appointment route. Do not assume all government jobs require Senate confirmation.",
+        "zh": "这里说明的是最高法院的通常任命路径。并非所有政府职位都需要参议院确认。"
+      },
+      "sourceIds": [
+        "supreme-faq",
+        "nominations",
+        "branches"
+      ]
+    },
+    {
+      "id": "impeachment",
+      "title": {
+        "en": "Congress considers impeaching a president",
+        "zh": "国会考虑弹劾总统"
+      },
+      "trigger": {
+        "en": "Hypothetical: the House considers formal allegations against a serving president.",
+        "zh": "假设：众议院审议针对在任总统的正式指控。"
+      },
+      "steps": [
+        {
+          "branch": "congress",
+          "title": {
+            "en": "The House decides whether to impeach",
+            "zh": "众议院决定是否弹劾"
+          },
+          "body": {
+            "en": "The House has the sole power of impeachment. A simple majority can approve articles of impeachment, formally charging the president.",
+            "zh": "众议院独享弹劾权，可以以简单多数通过弹劾条款，正式指控总统。"
+          }
+        },
+        {
+          "branch": "congress",
+          "title": {
+            "en": "The Senate conducts the trial",
+            "zh": "参议院进行审判"
+          },
+          "body": {
+            "en": "The Senate has the sole power to try impeachments. When the president is tried, the chief justice presides, but senators decide the verdict.",
+            "zh": "参议院独享弹劾审判权。审判总统时由首席大法官主持，但裁决由参议员作出。"
+          }
+        },
+        {
+          "branch": "congress",
+          "title": {
+            "en": "Apply the conviction threshold",
+            "zh": "适用定罪门槛"
+          },
+          "body": {
+            "en": "Conviction requires two-thirds of senators present. If 100 are present, at least 67 must vote to convict. Conviction removes a serving official from office.",
+            "zh": "定罪需要出席参议员的三分之二支持。如果100人出席，至少需要67票赞成定罪。在任官员被定罪后将被免职。"
+          }
+        }
+      ],
+      "caution": {
+        "en": "Impeachment is a charge, not a conviction or automatic removal. This constitutional process is distinct from a criminal trial, and the Supreme Court does not deliver the impeachment verdict.",
+        "zh": "弹劾是正式指控，不等于定罪或自动免职。这一宪法程序与刑事审判不同；弹劾裁决不是由最高法院作出。"
+      },
+      "sourceIds": [
+        "impeachment"
+      ]
+    }
+  ]
+}
