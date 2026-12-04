@@ -29,7 +29,7 @@
       "id": "fjc-roberts",
       "title": {
         "en": "Federal Judicial Center: John G. Roberts, Jr.",
-        "zh": "联邦司法中心：John G. Roberts, Jr."
+        "zh": "联邦司法中心：罗伯茨的生平"
       },
       "url": "https://www.fjc.gov/history/judges/roberts-john-glover-jr"
     },
@@ -37,7 +37,7 @@
       "id": "fjc-thomas",
       "title": {
         "en": "Federal Judicial Center: Clarence Thomas",
-        "zh": "联邦司法中心：Clarence Thomas"
+        "zh": "联邦司法中心：托马斯的生平"
       },
       "url": "https://www.fjc.gov/history/judges/thomas-clarence"
     },
@@ -45,7 +45,7 @@
       "id": "fjc-alito",
       "title": {
         "en": "Federal Judicial Center: Samuel A. Alito, Jr.",
-        "zh": "联邦司法中心：Samuel A. Alito, Jr."
+        "zh": "联邦司法中心：阿利托的生平"
       },
       "url": "https://www.fjc.gov/history/judges/alito-samuel-jr"
     },
@@ -53,7 +53,7 @@
       "id": "fjc-sotomayor",
       "title": {
         "en": "Federal Judicial Center: Sonia Sotomayor",
-        "zh": "联邦司法中心：Sonia Sotomayor"
+        "zh": "联邦司法中心：索托马约尔的生平"
       },
       "url": "https://www.fjc.gov/history/judges/sotomayor-sonia"
     },
@@ -61,7 +61,7 @@
       "id": "fjc-kagan",
       "title": {
         "en": "Federal Judicial Center: Elena Kagan",
-        "zh": "联邦司法中心：Elena Kagan"
+        "zh": "联邦司法中心：卡根的生平"
       },
       "url": "https://www.fjc.gov/history/judges/kagan-elena"
     },
@@ -69,7 +69,7 @@
       "id": "fjc-gorsuch",
       "title": {
         "en": "Federal Judicial Center: Neil M. Gorsuch",
-        "zh": "联邦司法中心：Neil M. Gorsuch"
+        "zh": "联邦司法中心：戈萨奇的生平"
       },
       "url": "https://www.fjc.gov/history/judges/gorsuch-neil-m"
     },
@@ -77,7 +77,7 @@
       "id": "fjc-kavanaugh",
       "title": {
         "en": "Federal Judicial Center: Brett M. Kavanaugh",
-        "zh": "联邦司法中心：Brett M. Kavanaugh"
+        "zh": "联邦司法中心：卡瓦诺的生平"
       },
       "url": "https://www.fjc.gov/history/judges/kavanaugh-brett-m"
     },
@@ -85,7 +85,7 @@
       "id": "fjc-barrett",
       "title": {
         "en": "Federal Judicial Center: Amy Coney Barrett",
-        "zh": "联邦司法中心：Amy Coney Barrett"
+        "zh": "联邦司法中心：巴雷特的生平"
       },
       "url": "https://www.fjc.gov/history/judges/barrett-amy-coney"
     },
@@ -93,7 +93,7 @@
       "id": "fjc-jackson",
       "title": {
         "en": "Federal Judicial Center: Ketanji Brown Jackson",
-        "zh": "联邦司法中心：Ketanji Brown Jackson"
+        "zh": "联邦司法中心：杰克逊的生平"
       },
       "url": "https://www.fjc.gov/history/judges/jackson-ketanji-brown"
     },
@@ -149,7 +149,7 @@
       "id": "wh-defense-title",
       "title": {
         "en": "White House: Executive Order on the Secondary Department of War Title",
-        "zh": "白宫：授权使用“战争部”第二名称的行政命令"
+        "zh": "白宫：允许国防部另用“战争部”名称的行政命令"
       },
       "url": "https://www.whitehouse.gov/presidential-actions/2025/09/restoring-the-united-states-department-of-war/"
     },
@@ -334,7 +334,7 @@
       "tookSeat": "2005-09-29",
       "summary": {
         "en": "Roberts earned his undergraduate and law degrees at Harvard. Before joining the Supreme Court, he worked in private practice, the White House and the Justice Department, including as principal deputy solicitor general, and served on the federal appeals court for the D.C. Circuit.",
-        "zh": "罗伯茨在哈佛取得本科学位和法学学位。加入最高法院前，他曾在律师事务所、白宫和司法部工作，担任首席副诉讼总长，并曾任哥伦比亚特区巡回联邦上诉法院法官。"
+        "zh": "罗伯茨的本科和法学学位都来自哈佛。他曾在律师事务所、白宫和司法部工作，在司法部担任过首席副诉讼总长。进入最高法院前，他是哥伦比亚特区巡回联邦上诉法院的法官。"
       },
       "sourceIds": [
         "scotus-current",
@@ -352,7 +352,7 @@
       "tookSeat": "1991-10-23",
       "summary": {
         "en": "Thomas graduated from the College of the Holy Cross and Yale Law School. His earlier work included state government, corporate law and a Senate staff role. He chaired the Equal Employment Opportunity Commission and served on the federal appeals court for the D.C. Circuit.",
-        "zh": "托马斯毕业于圣十字学院和耶鲁法学院，早年曾在州政府、企业法律部门和参议员办公室工作。他曾任平等就业机会委员会主席，之后担任哥伦比亚特区巡回联邦上诉法院法官。"
+        "zh": "托马斯毕业于圣十字学院和耶鲁法学院。他早年在州政府、企业法律部门和参议员办公室工作，后来担任平等就业机会委员会主席。进入最高法院前，他是哥伦比亚特区巡回联邦上诉法院的法官。"
       },
       "sourceIds": [
         "scotus-current",
@@ -370,7 +370,7 @@
       "tookSeat": "2006-01-31",
       "summary": {
         "en": "Alito graduated from Princeton and Yale Law School. He worked as a federal prosecutor and Justice Department lawyer, including as U.S. attorney for New Jersey, before serving on the federal appeals court for the Third Circuit.",
-        "zh": "阿利托毕业于普林斯顿大学和耶鲁法学院。他曾任联邦检察官及司法部律师，并担任新泽西联邦检察官，之后出任第三巡回联邦上诉法院法官。"
+        "zh": "阿利托毕业于普林斯顿大学和耶鲁法学院。他做过联邦检察官和司法部律师，也担任过新泽西州联邦检察官。后来，他在第三巡回联邦上诉法院任法官。"
       },
       "sourceIds": [
         "scotus-current",
@@ -388,7 +388,7 @@
       "tookSeat": "2009-08-08",
       "summary": {
         "en": "Sotomayor graduated from Princeton and Yale Law School. She was a prosecutor in New York County and a lawyer in private practice before becoming a federal district judge in New York and then a judge on the Second Circuit appeals court.",
-        "zh": "索托马约尔毕业于普林斯顿大学和耶鲁法学院。她曾在纽约县担任检察官，并在律师事务所执业，之后先后担任纽约的联邦地区法院法官和第二巡回联邦上诉法院法官。"
+        "zh": "索托马约尔毕业于普林斯顿大学和耶鲁法学院。她先在纽约县做检察官，随后到律师事务所工作。后来，她先后在纽约的联邦地区法院和第二巡回联邦上诉法院任法官。"
       },
       "sourceIds": [
         "scotus-current",
@@ -406,7 +406,7 @@
       "tookSeat": "2010-08-07",
       "summary": {
         "en": "Kagan studied at Princeton, Oxford and Harvard Law School. She taught law at the University of Chicago and Harvard, worked in the Clinton White House, and became dean of Harvard Law School. She served as U.S. solicitor general before joining the Court.",
-        "zh": "卡根曾就读于普林斯顿、牛津和哈佛法学院。她在芝加哥大学和哈佛教授法律，曾在克林顿政府的白宫工作，并担任哈佛法学院院长。加入最高法院前，她任美国诉讼总长。"
+        "zh": "卡根曾在普林斯顿大学、牛津大学和哈佛法学院学习。她在芝加哥大学和哈佛教过法律，也在克林顿政府的白宫工作过。她后来担任哈佛法学院院长，进入最高法院前任美国诉讼总长。"
       },
       "sourceIds": [
         "scotus-current",
@@ -424,7 +424,7 @@
       "tookSeat": "2017-04-10",
       "summary": {
         "en": "Gorsuch earned degrees from Columbia, Harvard Law School and Oxford. He worked in private legal practice and the Justice Department, and served on the federal appeals court for the Tenth Circuit before joining the Supreme Court.",
-        "zh": "戈萨奇在哥伦比亚大学、哈佛法学院和牛津大学取得学位。他曾在律师事务所及司法部工作，加入最高法院前担任第十巡回联邦上诉法院法官。"
+        "zh": "戈萨奇在哥伦比亚大学、哈佛法学院和牛津大学取得学位。他曾在律师事务所和司法部工作，进入最高法院前是第十巡回联邦上诉法院的法官。"
       },
       "sourceIds": [
         "scotus-current",
@@ -442,7 +442,7 @@
       "tookSeat": "2018-10-06",
       "summary": {
         "en": "Kavanaugh earned his undergraduate and law degrees at Yale. He worked in private practice, the independent counsel’s office and the George W. Bush White House. He served on the federal appeals court for the D.C. Circuit before joining the Supreme Court.",
-        "zh": "卡瓦诺在耶鲁取得本科学位和法学学位。他曾在律师事务所、独立检察官办公室和乔治·W·布什政府的白宫工作，加入最高法院前担任哥伦比亚特区巡回联邦上诉法院法官。"
+        "zh": "卡瓦诺的本科和法学学位都来自耶鲁。他曾在律师事务所、独立检察官办公室和乔治·W·布什政府的白宫工作。进入最高法院前，他是哥伦比亚特区巡回联邦上诉法院的法官。"
       },
       "sourceIds": [
         "scotus-current",
@@ -460,7 +460,7 @@
       "tookSeat": "2020-10-27",
       "summary": {
         "en": "Barrett graduated from Rhodes College and Notre Dame Law School. After judicial clerkships and private practice, she taught law at George Washington University and Notre Dame. She served on the federal appeals court for the Seventh Circuit before joining the Supreme Court.",
-        "zh": "巴雷特毕业于罗德学院和圣母大学法学院。她曾担任法官助理、在律师事务所执业，并在乔治华盛顿大学及圣母大学教授法律；加入最高法院前担任第七巡回联邦上诉法院法官。"
+        "zh": "巴雷特毕业于罗德学院和圣母大学法学院。她做过法官助理和律师，后来在乔治华盛顿大学、圣母大学教授法律。进入最高法院前，她是第七巡回联邦上诉法院的法官。"
       },
       "sourceIds": [
         "scotus-current",
@@ -478,7 +478,7 @@
       "tookSeat": "2022-06-30",
       "summary": {
         "en": "Jackson earned her undergraduate and law degrees at Harvard. She worked in private practice and as a federal public defender, and served as vice chair of the U.S. Sentencing Commission. She later became a federal district judge and a D.C. Circuit appeals judge.",
-        "zh": "杰克逊在哈佛取得本科学位和法学学位。她曾在律师事务所执业、担任联邦公设辩护律师及美国量刑委员会副主席，之后先后出任联邦地区法院法官和哥伦比亚特区巡回联邦上诉法院法官。"
+        "zh": "杰克逊的本科和法学学位都来自哈佛。她做过律师事务所律师和联邦公设辩护律师，也担任过美国量刑委员会副主席。后来，她先后在联邦地区法院和哥伦比亚特区巡回联邦上诉法院任法官。"
       },
       "sourceIds": [
         "scotus-current",
@@ -496,7 +496,7 @@
       },
       "summary": {
         "en": "The president leads the executive branch, carries out federal laws and serves as commander in chief. The president can sign or veto legislation and nominates federal judges and department leaders, whose appointments generally require Senate approval.",
-        "zh": "总统领导行政部门，执行联邦法律，并担任军队统帅。总统可以签署或否决国会通过的法案，提名联邦法官和各部负责人；这些任命通常需要参议院确认。"
+        "zh": "总统领导行政部门，执行联邦法律，并担任军队统帅。国会通过法案后，总统可以签署，也可以否决。总统还提名联邦法官和各部负责人，这些任命通常需要参议院确认。"
       },
       "sourceIds": [
         "wh-president",
@@ -513,7 +513,7 @@
       },
       "summary": {
         "en": "The vice president supports the president and is first in line to succeed to the presidency. The office also presides over the Senate and can cast a vote when senators are equally divided.",
-        "zh": "副总统协助总统履职，是总统职位的第一顺位继任者。副总统同时担任参议院议长，在参议员表决票数相等时可以投出决定性的一票。"
+        "zh": "副总统协助总统工作。如果总统职位出现空缺，首先由副总统接任。副总统也担任参议院议长，在表决票数打平时，可以投出打破平局的一票。"
       },
       "sourceIds": [
         "wh-vice-president",
@@ -531,11 +531,11 @@
       },
       "mission": {
         "en": "Leads U.S. diplomacy and foreign relations, negotiates international agreements, and provides passport and consular services.",
-        "zh": "负责美国外交和对外关系，参与国际协议谈判，并提供护照及领事服务。"
+        "zh": "美国的国务院主要管外交：与其他国家交涉、谈判国际协议，也办理护照、为海外美国公民提供领事服务。"
       },
       "example": {
         "en": "A U.S. citizen applies for or renews a passport.",
-        "zh": "美国公民申请或更新护照。"
+        "zh": "美国公民向国务院申请护照，或更新旧护照。"
       },
       "website": "https://www.state.gov/",
       "leaderName": "Marco Rubio",
@@ -552,11 +552,11 @@
       },
       "mission": {
         "en": "Manages federal finances, including tax collection, government payments, currency and public debt.",
-        "zh": "管理联邦财政，包括征税、政府付款、货币发行和公共债务。"
+        "zh": "管理联邦政府的财政，处理收税、政府付款、货币和国债等事务。"
       },
       "example": {
         "en": "A taxpayer files a federal income tax return with the IRS, a Treasury bureau.",
-        "zh": "纳税人向财政部下属的国税局（IRS）提交联邦所得税申报表。"
+        "zh": "纳税人向财政部下属的国税局（IRS）申报联邦所得税。"
       },
       "website": "https://home.treasury.gov/",
       "leaderName": "Scott Bessent",
@@ -573,11 +573,11 @@
       },
       "mission": {
         "en": "Organizes and supports the military forces used to deter war and protect national security.",
-        "zh": "组织并保障军事力量，用于威慑战争和维护国家安全。"
+        "zh": "负责组织和支持军队，用军事力量防范战争，保护国家安全。"
       },
       "example": {
         "en": "The department trains and equips military personnel for national defense.",
-        "zh": "该部为军人提供训练和装备，以执行国防任务。"
+        "zh": "国防部为军人提供训练和装备，让他们能够执行国防任务。"
       },
       "website": "https://www.defense.gov/",
       "leaderName": "Pete Hegseth",
@@ -596,11 +596,11 @@
       },
       "mission": {
         "en": "Enforces federal law and conducts federal prosecutions through its lawyers and law-enforcement agencies.",
-        "zh": "通过检察官、律师和执法机构执行联邦法律，开展联邦案件起诉工作。"
+        "zh": "负责执行联邦法律、起诉联邦案件。具体工作由检察官、律师和下属执法机构完成。"
       },
       "example": {
         "en": "A federal prosecutor brings a fraud case before a court; the court decides the case.",
-        "zh": "联邦检察官将欺诈案件提交法院，由法院作出裁决。"
+        "zh": "联邦检察官起诉一起欺诈案，由法院决定如何判案。"
       },
       "website": "https://www.justice.gov/",
       "leaderName": "Todd Blanche",
@@ -618,11 +618,11 @@
       },
       "mission": {
         "en": "Manages public lands, national parks, wildlife and natural resources, and carries out federal responsibilities toward tribal nations.",
-        "zh": "管理公共土地、国家公园、野生生物及自然资源，并履行联邦政府对原住民部落的相关责任。"
+        "zh": "管理公共土地、国家公园、野生生物和自然资源，也承担联邦政府对原住民部落的相关义务。"
       },
       "example": {
         "en": "A family visits a national park managed through the department.",
-        "zh": "一家人游览由该部所属机构管理的国家公园。"
+        "zh": "一家人去国家公园游玩，公园由内政部所属机构管理。"
       },
       "website": "https://www.doi.gov/",
       "leaderName": "Doug Burgum",
@@ -639,11 +639,11 @@
       },
       "mission": {
         "en": "Supports agriculture, rural development, food assistance and parts of the federal food-safety system.",
-        "zh": "支持农业、农村发展和食品援助，并承担联邦食品安全体系中的部分职责。"
+        "zh": "支持农业和农村发展，提供食品援助，并负责部分食品安全工作。"
       },
       "example": {
         "en": "A household looks up how to apply for SNAP food assistance.",
-        "zh": "一个家庭查询如何申请 SNAP 食品援助。"
+        "zh": "一个家庭查询怎样申请 SNAP，也就是帮助购买食品的援助项目。"
       },
       "website": "https://www.usda.gov/",
       "leaderName": "Brooke Rollins",
@@ -660,11 +660,11 @@
       },
       "mission": {
         "en": "Supports business activity, jobs and economic growth. Its Census Bureau publishes population and economic statistics.",
-        "zh": "支持商业活动、就业和经济增长；其下属人口普查局发布人口与经济统计数据。"
+        "zh": "支持企业发展、增加就业和促进经济增长。下属人口普查局负责发布人口和经济数据。"
       },
       "example": {
         "en": "A local planner uses Census data when considering where a community needs a new school.",
-        "zh": "地方规划人员利用人口普查数据，研究社区在哪里需要新建学校。"
+        "zh": "地方规划人员查看人口普查数据，判断哪里需要新建学校。"
       },
       "website": "https://www.commerce.gov/",
       "leaderName": "Howard Lutnick",
@@ -683,11 +683,11 @@
       },
       "mission": {
         "en": "Administers federal protections involving wages, working conditions and workplace safety, and supports workforce programs.",
-        "zh": "执行有关工资、劳动条件及工作场所安全的联邦保障规定，并支持劳动力发展项目。"
+        "zh": "执行有关工资、劳动条件和工作场所安全的联邦规定，也支持就业和培训等项目。"
       },
       "example": {
         "en": "A worker seeks information about unpaid overtime or reports a workplace safety concern.",
-        "zh": "劳动者咨询未支付加班费的问题，或反映工作场所的安全隐患。"
+        "zh": "劳动者咨询没拿到加班费的问题，或者报告工作场所的安全隐患。"
       },
       "website": "https://www.dol.gov/",
       "leaderName": "Keith Sonderling",
@@ -709,7 +709,7 @@
       },
       "example": {
         "en": "An eligible older adult uses Medicare coverage, administered through HHS’s Centers for Medicare & Medicaid Services.",
-        "zh": "符合条件的老年人使用 Medicare 医疗保险；该项目由该部下属的医疗保险与医疗补助服务中心管理。"
+        "zh": "符合条件的老年人使用 Medicare 医疗保险。它由该部下属的医疗保险与医疗补助服务中心（CMS）管理。"
       },
       "website": "https://www.hhs.gov/",
       "leaderName": "Robert F. Kennedy, Jr.",
@@ -728,11 +728,11 @@
       },
       "mission": {
         "en": "Supports housing and community development and works to ensure fair access to housing.",
-        "zh": "支持住房与社区发展，并保障公平获得住房的机会。"
+        "zh": "支持住房和社区改善项目，并保障人们在获得住房时受到公平对待。"
       },
       "example": {
         "en": "A renter finds a housing counselor or reports possible housing discrimination.",
-        "zh": "租客寻找住房咨询服务，或举报可能存在的住房歧视。"
+        "zh": "租客寻找住房咨询服务，或举报可能遇到的住房歧视。"
       },
       "website": "https://www.hud.gov/",
       "leaderName": "Scott Turner",
@@ -749,11 +749,11 @@
       },
       "mission": {
         "en": "Coordinates federal transportation programs and sets safety rules for major forms of transportation.",
-        "zh": "协调联邦交通运输项目，并为主要交通运输方式制定安全规则。"
+        "zh": "协调联邦交通项目，为主要交通方式制定安全规定。"
       },
       "example": {
         "en": "A driver reports a possible vehicle safety defect to the department’s highway-safety agency.",
-        "zh": "驾驶员向该部下属的公路交通安全机构报告可能存在的车辆安全缺陷。"
+        "zh": "驾驶员怀疑车辆有安全缺陷，向交通运输部下属的公路交通安全机构报告。"
       },
       "website": "https://www.transportation.gov/",
       "leaderName": "Sean Duffy",
@@ -770,11 +770,11 @@
       },
       "mission": {
         "en": "Develops energy policy, supports scientific research and manages federal nuclear infrastructure.",
-        "zh": "制定能源政策、支持科学研究，并管理联邦核设施体系。"
+        "zh": "制定能源政策，资助科学研究，管理联邦核设施。"
       },
       "example": {
         "en": "A research team receives department support to study a new energy technology.",
-        "zh": "一个研究团队获得该部支持，研究新的能源技术。"
+        "zh": "研究团队获得能源部的支持，研究新的能源技术。"
       },
       "website": "https://www.energy.gov/",
       "leaderName": "Chris Wright",
@@ -791,11 +791,11 @@
       },
       "mission": {
         "en": "Supports educational achievement and equal access to education through federal programs and resources.",
-        "zh": "通过联邦项目和资源支持教育质量提升及平等受教育机会。"
+        "zh": "通过联邦教育项目和资源，帮助提高教育质量，让学生有平等受教育的机会。"
       },
       "example": {
         "en": "A student looks up federal student-aid information through StudentAid.gov.",
-        "zh": "学生通过 StudentAid.gov 查询联邦学生资助信息。"
+        "zh": "学生到 StudentAid.gov 查询联邦学生资助信息。"
       },
       "website": "https://www.ed.gov/",
       "leaderName": "Linda McMahon",
@@ -812,11 +812,11 @@
       },
       "mission": {
         "en": "Provides eligible veterans and families with health care and benefits, including education, disability compensation and home-loan support.",
-        "zh": "为符合条件的退伍军人及家属提供医疗服务和福利，包括教育、伤残补偿及住房贷款支持。"
+        "zh": "为符合条件的退伍军人及家属提供医疗和福利，例如教育资助、伤残补偿，以及住房贷款方面的帮助。"
       },
       "example": {
         "en": "An eligible veteran receives care at a VA medical facility.",
-        "zh": "符合条件的退伍军人在退伍军人事务部的医疗机构就诊。"
+        "zh": "符合条件的退伍军人到退伍军人事务部的医疗机构看病。"
       },
       "website": "https://www.va.gov/",
       "leaderName": "Doug Collins",
@@ -833,11 +833,11 @@
       },
       "mission": {
         "en": "Works on border and immigration enforcement, disaster response, counterterrorism and cybersecurity.",
-        "zh": "负责边境及移民执法、灾害应对、反恐和网络安全等工作。"
+        "zh": "负责边境检查和移民执法，应对灾害，防范恐怖袭击和网络安全威胁。"
       },
       "example": {
         "en": "A traveler entering the United States goes through inspection by border officers.",
-        "zh": "旅客进入美国时接受边境工作人员检查。"
+        "zh": "旅客进入美国时，接受边境工作人员检查。"
       },
       "website": "https://www.dhs.gov/",
       "leaderName": "Markwayne Mullin",
@@ -849,28 +849,28 @@
   ],
   "courtOverview": {
     "en": "The Supreme Court is the highest court for questions of federal law and the Constitution. It usually reviews lower-court decisions, interprets the law and can rule that a law is unconstitutional. Its nine justices are nominated by the president and confirmed by the Senate.",
-    "zh": "最高法院是处理联邦法律和宪法问题的最高法院。它通常复审下级法院的裁决，解释法律，并可以裁定法律违宪。九位大法官均由总统提名、参议院确认。"
+    "zh": "最高法院处理联邦法律和宪法问题，是美国最高一级的法院。它通常复审下级法院的裁决，解释法律，也可以判定某项法律违反宪法。九位大法官都由总统提名、参议院确认。"
   },
   "executiveOverview": {
     "en": "The executive branch implements and enforces federal laws. The president leads it with support from the vice president, 15 executive departments and other agencies. The Cabinet advises the president; its membership can include officials beyond the 15 department heads.",
-    "zh": "行政部门负责落实和执行联邦法律。总统领导这一分支，副总统、15个行政部及其他机构协助开展工作。内阁为总统提供建议；内阁成员并不限于这15个部的负责人。"
+    "zh": "行政部门负责执行联邦法律。总统领导这一部分政府，副总统、15个行政部和其他机构协助工作。内阁成员为总统提供建议，其中包括各部负责人，也可以包括其他官员。"
   },
   "limitations": [
     {
       "en": "Officeholders were checked against official pages on December 4, 2026. This is a dated snapshot, not a live personnel feed.",
-      "zh": "现任人员依据2026年12月4日查阅的官方网页核实。本页是该日期的资料快照，并非实时人事名单。"
+      "zh": "本页的现任人员名单，按2026年12月4日查阅的官方网页核实，之后的人事变化不会自动更新。"
     },
     {
       "en": "“Took seat” records the start of Supreme Court service or the judicial oath, rather than the nomination or Senate confirmation date.",
-      "zh": "“就任日期”采用开始最高法院任职或宣誓的日期，而非获提名或参议院确认的日期。"
+      "zh": "“就任日期”指开始在最高法院任职或宣誓的日期，不是总统提名或参议院确认的日期。"
     },
     {
       "en": "Department names follow 5 U.S.C. § 101. A 2025 executive order authorized “Department of War” as a secondary title for the Department of Defense; the order preserves statutory references to Defense. It is one department, not an additional sixteenth department.",
-      "zh": "行政部名称依据《美国法典》第5编第101条。2025年的行政命令授权国防部使用“战争部”作为第二名称，同时保留法律中的“国防部”称谓。这仍是同一个部，并非新增第16个部。"
+      "zh": "这里列出的15个行政部，名称依据《美国法典》第5编第101条。2025年的一项行政命令允许国防部另用“战争部”这个名称，但保留了法律中的“国防部”称谓。这是同一个部的两个名称，没有新增第16个部。"
     },
     {
       "en": "The examples illustrate common responsibilities. They do not describe every program or determine a person’s eligibility for a service.",
-      "zh": "示例用于说明常见职责，并未涵盖全部项目，也不代表对个人服务资格的认定。"
+      "zh": "这些例子只说明各部常做的部分工作，不是完整的项目清单，也不能用来判断某个人是否符合申请服务的条件。"
     }
   ]
 }

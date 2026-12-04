@@ -42,14 +42,25 @@ export function hearingBriefMarkdown(hearing, lang = "en") {
   const lines = [
     `# ${text(hearing.title)}`,
     "",
-    `${zh ? "听证日期" : "Hearing date"}: ${hearing.date} · ${hearing.time || ""}`,
+    `${zh ? "听证日期" : "Hearing date"}: ${hearing.date} · ${zh ? (hearing.time || "").replace("listed time", "官方列出时间") : hearing.time || ""}`,
     `${zh ? "审核日期" : "Reviewed"}: ${hearing.reviewedAt}`,
     "",
     text(hearing.summary),
     "",
-    `## ${zh ? "一分钟简报" : "The one-minute brief"}`,
-    "",
   ];
+  if (hearing.readerGuide) {
+    for (const [key, en, cn] of [
+      ["whatHappened", "What happened?", "发生了什么？"],
+      ["whyCare", "Why should I care?", "这和我有什么关系？"],
+      ["whatChanged", "What did the hearing change?", "开完听证会，就有新规定了吗？"],
+    ]) lines.push(`## ${zh ? cn : en}`, text(hearing.readerGuide[key]), "");
+    lines.push(sourceLinks(hearing.readerGuide.sourceIds), "");
+  }
+  if (hearing.terms?.length) {
+    lines.push(`## ${zh ? "这几个词是什么意思" : "A few terms, explained"}`, "");
+    for (const term of hearing.terms) lines.push(`- **${text(term.term)}**: ${text(term.meaning)}`, sourceLinks(term.sourceIds), "");
+  }
+  lines.push(`## ${zh ? "三个重点" : "The main points"}`, "");
   for (const item of hearing.takeaways)
     lines.push(
       `### ${text(item.title)}`,
@@ -67,6 +78,7 @@ export function hearingBriefMarkdown(hearing, lang = "en") {
   for (const p of hearing.participants)
     lines.push(
       `### ${p.name} — ${text(p.role)}`,
+      ...(p.intro ? [text(p.intro), sourceLinks(p.introSourceIds)] : []),
       text(p.detail),
       sourceLinks(p.sourceIds),
       ...(p.memberId
@@ -92,13 +104,14 @@ export function hearingBriefMarkdown(hearing, lang = "en") {
   for (const p of hearing.positions)
     lines.push(
       `### ${node(p.personId)}`,
+      ...(p.takeaway ? [`**${text(p.takeaway)}**`] : []),
       text(p.stance),
       `*${text(p.caveat)}*`,
       sourceLinks(p.sourceIds),
       "",
     );
   lines.push(
-    `## ${zh ? "高管准备清单 · 编辑分析" : "Executive preparation · editorial analysis"}`,
+    `## ${zh ? "延伸阅读问题 · 编辑分析" : "Questions for further reading · editorial analysis"}`,
     zh
       ? "以下是研究提示，不是已提出或预测的听证问题。"
       : "These are research prompts, not questions that were asked or predictions of future questions.",
@@ -154,7 +167,7 @@ export function validateHearings(hearings, members, committeeIds) {
       const u = new URL(s.url);
       if (
         u.protocol !== "https:" ||
-        !/(^|\.)(senate|govinfo)\.gov$/.test(u.hostname)
+        !/(^|\.)(senate|govinfo|federalreserve|nist)\.gov$/.test(u.hostname)
       )
         throw Error(
           "Hearing source must be an official HTTPS record: " + s.url,
@@ -168,6 +181,15 @@ export function validateHearings(hearings, members, committeeIds) {
       )
         throw Error("Missing source reference: " + h.id);
     };
+    for (const field of ["whatHappened", "whyCare", "whatChanged"])
+      bilingual(h.readerGuide?.[field], "reader guide " + field);
+    refs(h.readerGuide);
+    if (!h.terms?.length) throw Error("Missing hearing term explanations");
+    for (const term of h.terms) {
+      bilingual(term.term, "term");
+      bilingual(term.meaning, "term meaning");
+      refs(term);
+    }
     if (!h.sources.some((s) => s.type === "hearing"))
       throw Error("Missing official hearing page");
     if (!h.participants.some((p) => p.kind === "witness"))
@@ -182,8 +204,9 @@ export function validateHearings(hearings, members, committeeIds) {
         !members.some((m) => m.id === p.memberId && m.name === p.name)
       )
         throw Error("Person identity mismatch: " + p.name);
-      for (const field of ["role", "detail"]) bilingual(p[field], field);
+      for (const field of ["role", "detail", "intro"]) bilingual(p[field], field);
       refs(p);
+      refs({ sourceIds: p.introSourceIds });
     }
     refs({ sourceIds: h.summarySourceIds });
     for (const c of h.connections) {
@@ -201,6 +224,7 @@ export function validateHearings(hearings, members, committeeIds) {
       if (!h.participants.some((person) => person.id === p.personId))
         throw Error("Unknown position speaker");
       bilingual(p.stance, "stance");
+      bilingual(p.takeaway, "plain-language position");
       bilingual(p.caveat, "caveat");
       refs(p);
     }

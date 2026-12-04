@@ -11,7 +11,7 @@
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",
     "test": "node --test tests/*.test.mjs",
-    "check": "node --check src/app.js && node --check src/model.js && node --check src/i18n.js && node --check src/hearings.js && node --check src/hearing-model.js && node --check src/civics.js && node --check src/civics-model.js && npm test",
+    "check": "node --check src/app.js && node --check src/model.js && node --check src/i18n.js && node --check src/hearings.js && node --check src/hearing-model.js && node --check src/civics.js && node --check src/civics-model.js && node --check src/media.js && npm test",
     "preview": "node scripts/serve.mjs"
   },
   "license": "MIT"

@@ -1,15 +1,16 @@
 import { hearingText, selectHearing, xIntentUrl } from "./hearing-model.js";
 import { route } from "./model.js";
+import { personPhoto, placePhoto, portraitCredit } from "./media.js";
 
 export const hearingMessages = {
   en: {
-    eyebrow: "THE HEARING ROOM",
-    title: "See the hearing. Understand the stakes.",
+    eyebrow: "CONGRESSIONAL HEARINGS",
+    title: "What was this hearing about?",
     intro:
-      "Choose an event. Meet the people, follow their connections, and get a sourced briefing in minutes.",
+      "Choose a hearing. See what was discussed, who the speakers are, and what their statements mean. No background in U.S. politics needed.",
     library: "Choose a hearing",
     libraryNote:
-      "A curated library, reviewed on December 3, 2026. New events require editorial review.",
+      "Four hearings with linked official records. Each brief shows its review date.",
     latest: "Latest briefing",
     archive: "Earlier hearing",
     date: "Hearing date",
@@ -17,17 +18,17 @@ export const hearingMessages = {
     brief: "The briefing",
     people: "People & relationships",
     sourcebook: "Sources",
-    minute: "The one-minute brief",
+    minute: "The main points",
     why: "Why this committee?",
-    positions: "What participants said",
-    prep: "Prepare for the conversation",
+    positions: "Who they are. What they said.",
+    prep: "Want to go further? Follow these questions",
     analysis: "Editorial analysis",
     prepNote:
-      "Research prompts for executives and viewers. These are not questions asked at the hearing or predictions of future questions.",
+      "Optional questions to guide your own reading. We wrote these; they are not quotes from the hearing.",
     actors: "People to know",
     fullProfile: "Explore senator profile",
     role: "Role at this event",
-    background: "Background from the directory",
+    background: "Before this hearing",
     map: "Follow the relationships",
     mapIntro:
       "Select a person to see their role, background, and documented connections.",
@@ -64,14 +65,15 @@ export const hearingMessages = {
       statement: "Official statement",
       jurisdiction: "Committee jurisdiction",
       report: "Senator’s account",
+      reference: "Background explainer",
     },
   },
   zh: {
-    eyebrow: "听证事件室",
-    title: "看懂听证会，也看懂它的分量。",
-    intro: "选择一场听证会，认识关键人物、理清关系，几分钟读完有来源的简报。",
+    eyebrow: "国会听证会",
+    title: "这场听证会，到底在讨论什么？",
+    intro: "选一场听证会，先看在讨论什么，再认识发言的人，了解他们各自的主张。不懂美国政治，也可以从这里开始。",
     library: "选择听证会",
-    libraryNote: "精选事件库，资料审核于2026年12月3日。新增事件需经编辑核验。",
+    libraryNote: "当前收录四场听证会，每篇都附官方原文，并标明核对日期。",
     latest: "最新简报",
     archive: "历史听证",
     date: "听证日期",
@@ -79,31 +81,31 @@ export const hearingMessages = {
     brief: "听证简报",
     people: "人物与关系",
     sourcebook: "资料来源",
-    minute: "一分钟读懂",
-    why: "为什么由这个委员会听证？",
-    positions: "各方如何表述",
-    prep: "为讨论做好准备",
+    minute: "这场听证会的三个重点",
+    why: "为什么是这个委员会来问？",
+    positions: "他们是谁，又说了什么？",
+    prep: "还想多了解一点？接着看这几个问题",
     analysis: "编辑分析",
     prepNote:
-      "面向高管和观众的研究提示。并非听证中已提出的问题，也不是对未来提问的预测。",
+      "下面是我们整理的延伸阅读问题，帮你继续查资料；不是听证会上的原话。",
     actors: "认识关键人物",
     fullProfile: "查看参议员履历",
-    role: "本次事件中的职责",
-    background: "人物目录中的背景",
-    map: "理清人物关系",
-    mapIntro: "选择人物，查看其职责、背景及有来源的关系。",
+    role: "在这场听证会中做什么",
+    background: "以前做过什么",
+    map: "这些人分别来做什么？",
+    mapIntro: "点开一位人物，看看他为什么参与这场听证会、以前做过什么，以及和其他人的工作关系。",
     oversight: "主持听证的委员会",
     lawmakers: "参议员",
-    witnesses: "官方列明的证人",
+    witnesses: "到国会作说明的人（证人）",
     organizations: "代表的机构",
     relationNote:
-      "连线表示有记录的职责与公开行动，不表示私人联盟、隐含动机或观点一致。",
+      "这里展示的是公开记录中的工作关系和行动，不能据此判断私人关系或动机。",
     participationNote:
-      "证人来自官方听证页面；参议员只有在听证记录或相关声明支持其职责时才列出。这不是完整出席名单。",
+      "证人按官方页面列出；议员按与本场听证会有关的公开记录列出。出现在这里，不一定代表亲自到场；这不是完整出席名单。",
     records: "原始资料",
     source: "来源",
     record: "打开官方记录",
-    limits: "这份简报的范围与限制",
+    limits: "还有哪些情况需要注意",
     download: "下载简报",
     print: "打印 / 存为PDF",
     shareX: "分享到 X",
@@ -113,21 +115,22 @@ export const hearingMessages = {
     empty: "事件库中没有这场听证会。",
     back: "浏览听证事件库",
     noCommittee: "该委员会暂未收录已审核的听证会，可先浏览下列事件。",
-    currentRoster: "当前委员会人物目录",
+    currentRoster: "查看委员会成员",
     detail: "事件背景",
-    declared: "来自公开证词或声明；观点和主张归属于发言者。",
+    declared: "以下按公开书面证词和声明整理。某人提出指控或担忧，不等于相关情况已经查实。",
     sourceTypes: {
       hearing: "官方听证页面",
-      testimony: "预备证词",
+      testimony: "提前提交的书面证词",
       statement: "官方声明",
       jurisdiction: "委员会职责",
       report: "参议员办公室的记述",
+      reference: "术语解释来源",
     },
   },
 };
 
 export function renderHearingRoom(data, params, lang, helpers) {
-  const { esc, external, icon, portrait } = helpers;
+  const { esc, external, icon } = helpers;
   const m = hearingMessages[lang],
     text = (value) => hearingText(value, lang);
   const hearings = data.hearings || [],
@@ -169,26 +172,33 @@ export function renderHearingRoom(data, params, lang, helpers) {
           : "";
       })
       .join("")}</span>`;
-  const avatar = (p) => {
+  const w = (en, zh) => lang === "zh" ? zh : en;
+  const avatar = (p, cls = "") => personPhoto(data, getMember(p) || p, "hearing-portrait " + cls, lang);
+  const identity = (p) => { const member = getMember(p); return member?.party && member?.stateName ? `<span class="participant-identity">${w({ R: "Republican", D: "Democrat", I: "Independent" }[member.party], { R: "共和党", D: "民主党", I: "独立人士" }[member.party])} · ${esc(text(member.stateName))}</span>` : ""; };
+  const intro = (p) => `<p class="participant-intro">${esc(text(p.intro || p.role))} ${refs(p.introSourceIds || p.sourceIds)}</p>`;
+  const background = (p) => {
     const member = getMember(p);
-    return member
-      ? portrait(member)
-      : `<span class="hearing-avatar" aria-hidden="true">${esc(
-          p.name
-            .split(" ")
-            .map((n) => n[0])
-            .slice(0, 2)
-            .join(""),
-        )}</span>`;
+    if (!member?.summary) return "";
+    const sentences = lang === "zh"
+      ? text(member.summary).match(/[^。！？]+[。！？]/gu) || [text(member.summary)]
+      : text(member.summary).split(/(?<=[.!?])\s+(?=[A-Z])/u);
+    const first = sentences.find((s) => /Before|background includes|进入参议院前|履历包括/.test(s)) || sentences[0];
+    return `<p class="participant-background">${esc(first)} <a href="${route("profile/" + member.id, { lang })}">${w("Full biography", "完整履历")}</a></p>`;
   };
   const personButton = (p) =>
-    `<a class="hearing-person ${p.id === person?.id ? "selected" : ""}" href="${href({ section: "people", person: p.id })}" ${section === "people" && p.id === person?.id ? 'aria-current="true"' : ""}>${avatar(p)}<span><strong>${esc(p.name)}</strong><small>${esc(text(p.role))}</small></span>${icon("file")}</a>`;
+    `<a class="hearing-person ${p.id === person?.id ? "selected" : ""}" href="${href({ section: "people", person: p.id })}" ${section === "people" && p.id === person?.id ? 'aria-current="true"' : ""}>${avatar(p)}<span><strong>${esc(p.name)}</strong><small>${esc(text(p.role))}</small><span class="person-open-label">${w("See background & role", "查看背景与本场角色")}</span></span></a>`;
   const sourcebook = () =>
     `<section class="hearing-section sourcebook"><p class="eyebrow">${m.sourcebook}</p><h2>${m.records}</h2><ol class="hearing-source-list">${h.sources.map((s, i) => `<li><span class="source-number">${i + 1}</span><div><span class="record-type">${esc(m.sourceTypes[s.type] || m.source)}${s.publishedAt ? " · " + esc(s.publishedAt) : ""}</span><h3>${external(s.url, esc(text(s.title)), "hearing-record-link")}</h3><span class="source-host">${esc(new URL(s.url).hostname)}</span><span class="print-url">${esc(s.url)}</span></div></li>`).join("")}</ol><div class="hearing-limits"><h3>${m.limits}</h3><ul>${h.limitations.map((l) => `<li>${esc(text(l))}</li>`).join("")}</ul><p>${m.participationNote}</p></div></section>`;
-  const prep = () =>
-    `<section class="hearing-section preparation"><div class="section-label"><h2>${m.prep}</h2><span class="analysis-label">${m.analysis}</span></div><p class="section-description">${m.prepNote}</p><ol>${h.questions.map((q) => `<li><h3>${esc(text(q.text))}</h3><p>${esc(text(q.why))} ${refs(q.sourceIds)}</p></li>`).join("")}</ol></section>`;
-  const overview = () =>
-    `<section class="hearing-section"><div class="section-label"><h2>${m.minute}</h2><span class="reading-time">${h.briefKind === "analysis" ? m.analysis : lang === "zh" ? "书面证词摘要" : "Prepared testimony"}</span></div><div class="takeaway-grid">${h.takeaways.map((item) => `<article><h3>${esc(text(item.title))}</h3><p>${esc(text(item.body))} ${refs(item.sourceIds)}</p></article>`).join("")}</div><div class="hearing-remit"><span class="remit-icon">${icon("building")}</span><div><h3>${m.why}</h3><p>${esc(text(h.committeeContext.text))} ${refs(h.committeeContext.sourceIds)}</p></div></div></section><section class="hearing-section"><div class="section-label"><h2>${m.positions}</h2><span class="analysis-label">${lang === "zh" ? "有来源的表述" : "Sourced positions"}</span></div><p class="section-description">${m.declared}</p><div class="hearing-positions">${h.positions.map((p) => `<article><a class="position-person" href="${href({ section: "people", person: p.personId })}">${avatar(getPerson(p.personId))}<strong>${esc(name(p.personId))}</strong></a><p>${esc(text(p.stance))} ${refs(p.sourceIds)}</p><p class="position-caveat">${esc(text(p.caveat))}</p></article>`).join("")}</div></section>${prep()}<section class="hearing-section hearing-key-people"><div class="section-label"><h2>${m.actors}</h2><a class="text-link" href="${href({ section: "people" })}">${m.people}</a></div><div class="hearing-people-strip">${h.participants.map(personButton).join("")}</div><p class="section-description">${m.participationNote}</p></section>`;
+  const prep = (print = false) =>
+    `<details class="hearing-section preparation reader-questions" ${print ? "open" : ""}><summary>${m.prep}<span>${m.analysis}</span></summary><p class="section-description">${m.prepNote}</p><ol>${h.questions.map((q) => `<li><h3>${esc(text(q.text))}</h3><p>${esc(text(q.why))} ${refs(q.sourceIds)}</p></li>`).join("")}</ol></details>`;
+  const terms = (print = false) => h.terms?.length ? `<details class="hearing-terms" ${print ? "open" : ""}><summary>${w("A few terms, explained", "这几个词是什么意思？")}<span>${h.terms.map((t) => esc(text(t.term))).join(" · ")}</span></summary><dl>${h.terms.map((t) => `<div><dt>${esc(text(t.term))}</dt><dd>${esc(text(t.meaning))} ${refs(t.sourceIds)}</dd></div>`).join("")}</dl></details>` : "";
+  const readerContext = () => h.readerGuide ? `<div class="hearing-reader-context"><article><h3>${w("Why should I care?", "这和我有什么关系？")}</h3><p>${esc(text(h.readerGuide.whyCare))} ${refs(h.readerGuide.sourceIds)}</p></article><article><h3>${w("What did this hearing change?", "开完听证会，就有新规定了吗？")}</h3><p>${esc(text(h.readerGuide.whatChanged))} ${refs(h.readerGuide.sourceIds)}</p></article></div>` : "";
+  const positionCard = (position, print = false) => {
+    const p = getPerson(position.personId);
+    return `<article class="reader-position"><div class="position-person">${avatar(p)}<div><h3>${esc(p.name)}</h3>${identity(p)}<span>${esc(text(p.role))}</span></div></div>${intro(p)}${background(p)}<div class="position-takeaway"><span>${w("In plain language", "一句话看懂立场")}</span><p>${esc(text(position.takeaway || position.stance))} ${refs(position.sourceIds)}</p></div><details class="position-detail" ${print ? "open" : ""}><summary>${w("Read the statement and sources", "展开具体说法和出处")}</summary><p>${esc(text(position.stance))} ${refs(position.sourceIds)}</p></details><p class="position-caveat">${esc(text(position.caveat))}</p><a class="text-link person-open-label" href="${href({ section: "people", person: p.id })}">${w("See background & role at this hearing", "查看人物背景与本场角色")}</a></article>`;
+  };
+  const overview = (print = false) =>
+    `<section class="hearing-section reader-start">${readerContext()}${terms(print)}<div class="section-label"><h2>${m.minute}</h2><span class="reading-time">${h.briefKind === "analysis" ? m.analysis : w("Written testimony", "书面证词摘要")}</span></div><div class="takeaway-grid">${h.takeaways.map((item) => `<article><h3>${esc(text(item.title))}</h3><p>${esc(text(item.body))} ${refs(item.sourceIds)}</p></article>`).join("")}</div><details class="hearing-remit reader-remit" ${print ? "open" : ""}><summary>${m.why}</summary><p>${esc(text(h.committeeContext.text))} ${refs(h.committeeContext.sourceIds)}</p></details></section><section class="hearing-section"><div class="section-label"><h2>${m.positions}</h2></div><p class="section-description">${m.declared}</p><div class="hearing-positions">${h.positions.map((p) => positionCard(p, print)).join("")}</div></section><section class="hearing-section hearing-key-people"><div class="section-label"><h2>${m.actors}</h2><a class="text-link" href="${href({ section: "people" })}">${m.people}</a></div><div class="hearing-people-strip">${h.participants.map(personButton).join("")}</div><p class="section-description">${m.participationNote}</p></section>${prep(print)}`;
   const edge = (c) =>
     `<li><span class="relationship-names"><strong>${esc(name(c.from))}</strong><span class="relationship-verb">${esc(text(c.label))}</span><strong>${esc(name(c.to))}</strong></span>${refs(c.sourceIds)}</li>`;
   const people = (print = false) => {
@@ -206,7 +216,7 @@ export function renderHearingRoom(data, params, lang, helpers) {
       )}<div class="organization-nodes"><h3>${m.organizations}</h3>${h.organizations.map((org) => `<div>${esc(text(org.name))}</div>`).join("")}</div></div></div></div>${
       print
         ? `<div class="print-participants">${h.participants.map((p) => `<article><h3>${esc(p.name)} · ${esc(text(p.role))}</h3><p>${esc(text(p.detail))} ${refs(p.sourceIds)}</p></article>`).join("")}</div>`
-        : `<section class="person-dossier" aria-label="${esc(person.name)}"><div class="dossier-heading">${avatar(person)}<div><p class="eyebrow">${m.role}</p><h3>${esc(person.name)}</h3><span>${esc(text(person.role))}</span></div></div><p>${esc(text(person.detail))} ${refs(person.sourceIds)}</p>${member ? `<div class="dossier-background"><h4>${m.background}</h4><p>${esc(text(member.summary))}</p><a class="button outline small" href="${route("profile/" + member.id, { lang })}">${m.fullProfile}</a></div>` : ""}<ul class="relationship-edges">${h.connections
+        : `<section class="person-dossier" aria-label="${esc(person.name)}"><div class="dossier-heading">${avatar(person)}<div><p class="eyebrow">${m.role}</p><h3>${esc(person.name)}</h3><span>${esc(text(person.role))}</span></div></div>${intro(person)}<p>${esc(text(person.detail))} ${refs(person.sourceIds)}</p>${portraitCredit(data, person.id, lang)}${member ? `<div class="dossier-background"><h4>${m.background}</h4><p>${esc(text(member.summary))}</p><a class="button outline small" href="${route("profile/" + member.id, { lang })}">${m.fullProfile}</a></div>` : ""}<ul class="relationship-edges">${h.connections
             .filter((c) => c.from === person.id || c.to === person.id)
             .map(edge)
             .join("")}</ul></section>`
@@ -215,7 +225,7 @@ export function renderHearingRoom(data, params, lang, helpers) {
   const noCommittee =
     params.committee &&
     !hearings.some((event) => event.committeeId === params.committee);
-  return `<section class="page-intro hearing-intro"><div><p class="eyebrow">${m.eyebrow}</p><h1>${m.title}</h1><p class="lead">${m.intro}</p></div><div class="library-count"><strong>${hearings.length}</strong><span>${lang === "zh" ? "场已核验事件" : "reviewed events"}</span></div></section>${noCommittee ? `<p class="notice">${m.noCommittee}</p>` : ""}<div class="hearing-room"><aside class="hearing-library"><h2>${m.library}</h2><nav aria-label="${m.library}">${hearings.map((event) => `<a class="hearing-option ${event.id === h.id ? "active" : ""}" href="${route("briefing", { hearing: event.id, lang })}" ${event.id === h.id ? 'aria-current="page"' : ""}><span class="event-card-meta"><time datetime="${event.date}">${date(event.date)}</time>${event.featured ? `<span class="featured-label">${m.latest}</span>` : ""}</span><strong>${esc(text(event.shortTitle))}</strong><span class="event-committee">${esc(text(event.committeeName))}</span><span class="event-tags">${event.topics.map((topic) => `<span>${esc(text(topic))}</span>`).join("")}</span></a>`).join("")}</nav><p class="library-note">${m.libraryNote}</p></aside><article class="hearing-detail"><header class="event-header"><div class="event-kicker"><span>${h.featured ? m.latest : m.archive}</span><span>${m.reviewed}: ${h.reviewedAt}</span></div><h2>${esc(text(h.title))}</h2><div class="event-metadata"><time datetime="${h.date}">${date(h.date)}</time><span>${esc(h.time ? (lang === "zh" ? "10:00 AM · 官方列明时间" : h.time) : "")}</span><span>${esc(text(h.committeeName))}</span></div><p class="event-summary">${esc(text(h.summary))} ${refs(h.summarySourceIds)}</p><div class="event-record-link">${external(h.sources.find((s) => s.type === "hearing").url, m.official)}</div><div class="event-actions"><button class="button primary small" data-action="download-hearing">${icon("download")}${m.download}</button><button class="button outline small" data-action="print-hearing">${icon("file")}${m.print}</button>${external(xIntentUrl(h, lang), m.shareX, "button outline small")}<button class="button outline small" data-action="share">${icon("link")}${m.copy}</button></div><p class="share-explanation">${m.shareNote}</p></header><nav class="hearing-section-nav" aria-label="${m.detail}">${[
+  return `<section class="page-intro hearing-intro"><div><p class="eyebrow">${m.eyebrow}</p><h1>${m.title}</h1><p class="lead">${m.intro}</p></div>${placePhoto(data, "congress", lang, "hearing-place", true)}</section>${noCommittee ? `<p class="notice">${m.noCommittee}</p>` : ""}<div class="hearing-room"><aside class="hearing-library"><h2>${m.library}</h2><nav aria-label="${m.library}">${hearings.map((event) => `<a class="hearing-option ${event.id === h.id ? "active" : ""}" href="${route("briefing", { hearing: event.id, lang })}" ${event.id === h.id ? 'aria-current="page"' : ""}><span class="event-card-meta"><time datetime="${event.date}">${date(event.date)}</time>${event.featured ? `<span class="featured-label">${m.latest}</span>` : ""}</span><strong>${esc(text(event.shortTitle))}</strong><span class="event-committee">${esc(text(event.committeeName))}</span><span class="event-tags">${event.topics.map((topic) => `<span>${esc(text(topic))}</span>`).join("")}</span></a>`).join("")}</nav><p class="library-note">${m.libraryNote}</p></aside><article class="hearing-detail"><header class="event-header"><div class="event-kicker"><span>${h.featured ? m.latest : m.archive}</span><span>${m.reviewed}: ${h.reviewedAt}</span></div><div class="event-subject">${avatar(h.participants.find((p) => p.kind === "witness"))}<h2>${esc(text(h.shortTitle))}</h2></div><div class="event-metadata"><time datetime="${h.date}">${date(h.date)}</time><span>${esc(h.time ? (lang === "zh" ? h.time.replace("listed time", "官方列出时间") : h.time) : "")}</span><span>${esc(text(h.committeeName))}</span></div><p class="event-summary">${esc(text(h.readerGuide?.whatHappened || h.summary))} ${refs(h.readerGuide?.sourceIds || h.summarySourceIds)}</p><details class="official-title"><summary>${w("Official hearing title", "官方听证会标题")}</summary><p>${esc(text(h.title))}</p></details><div class="event-record-link">${external(h.sources.find((s) => s.type === "hearing").url, m.official)}</div><div class="event-actions"><button class="button primary small" data-action="download-hearing">${icon("download")}${m.download}</button><button class="button outline small" data-action="print-hearing">${icon("file")}${m.print}</button>${external(xIntentUrl(h, lang), m.shareX, "button outline small")}<button class="button outline small" data-action="share">${icon("link")}${m.copy}</button></div><p class="share-explanation">${m.shareNote}</p></header><nav class="hearing-section-nav" aria-label="${m.detail}">${[
     ["brief", m.brief],
     ["people", m.people],
     ["sources", m.sourcebook],
@@ -226,5 +236,5 @@ export function renderHearingRoom(data, params, lang, helpers) {
     )
     .join(
       "",
-    )}</nav><div class="hearing-screen-content">${section === "people" ? people() : section === "sources" ? sourcebook() : overview()}</div><div class="hearing-print-content">${overview()}${people(true)}${sourcebook()}</div></article></div>`;
+    )}</nav><div class="hearing-screen-content">${section === "people" ? people() : section === "sources" ? sourcebook() : overview()}</div><div class="hearing-print-content">${overview(true)}${people(true)}${sourcebook()}</div></article></div>`;
 }

@@ -11,8 +11,9 @@
 - **Three-branch explorer:** Congress, the presidency, and federal courts, with six interactive decision scenarios covering legislation, executive orders, litigation, shutdowns, appointments, and impeachment.
 - **Congress directory:** 100 senators and 439 current House members. Search names, Chinese summaries, state/territory, party, chamber, voting role, and House district. The House snapshot distinguishes 433 occupied voting seats, two vacancies, and six additional nonvoting members.
 - **People and institutions:** nine Supreme Court justices, President and Vice President, and 15 executive departments with verified current leaders, responsibilities, everyday examples, and official sources.
+- **Real photographs:** 426 House portraits, all nine justices, President/VP, Jensen Huang, and three building exteriors, alongside the existing Senate portraits. Every new photograph has a public source and license credit. Images load locally without third-party tracking.
 - **Event context:** four hearing briefings and two historical worked examples: the GENIUS Act's enactment and the Loper Bright decision. Every event has an explicit date and primary sources.
-- **Hearing room:** select an actual hearing, explore participants and documented relationships, read an executive briefing, download Markdown, print, copy a permalink, or open an editable X post. No prompt input is required.
+- **Hearing room:** select an actual hearing and immediately read what happened, why it matters, and what changed. Participant cards show portraits, short backgrounds, plain-language positions, and obvious biography links. Expand term definitions, source statements, and optional follow-up questions; download the same material as Markdown, print, or share a permalink. No prompt input is required.
 - **Site search and glossary:** bilingual search across people, departments, lessons, events, and 12 glossary terms. Most names retain their official English spelling; selected Chinese aliases are supported.
 - **Existing Senate tools:** compare two or three senators, save profiles, browse committees, and read dated policy evidence where reviewed.
 
@@ -79,6 +80,10 @@ This is a reviewed snapshot, not an automatic political intelligence or live new
 
 Ten House members lack a matched full biography. Darline Graham's Senate biography remains unverified. Missing committee assignments are explicitly labeled. Historical biographies and portraits do not establish a current office.
 
+Thirteen House portraits and twelve other hearing-witness portraits are unavailable in the reviewed photo set. The site uses labeled initials in those cases. The 441 added images occupy about 27 MB in the repository; pages load only the pictures they use, with lazy loading below the fold. See [photo sources](https://jameslovecs.github.io/senate-atlas/#photos) and [image license notices](NOTICE.md).
+
+Validate the photo registry with `python3 scripts/refresh-media.py --check`. The registry lists exact approved source images; follow the script's help to restore missing local files. Do not replace a missing portrait with a predecessor's photograph.
+
 Refreshes write review candidates, never silently replace published data:
 
 ```sh
@@ -92,7 +97,7 @@ Python 3.10+ is required for refresh scripts. House refresh accepts optional ext
 
 ```text
 src/                 Native JS modules, rendering, styles, translations
-public/              Existing Senate portraits, icons, social card, manifest
+public/              Credited people/place photographs, Senate portraits, icons
 data/                Reviewed snapshots and sourced bilingual content
 scripts/             Dependency-free build/server and review-only refresh
 tests/              Product, evidence, identity, export, and regression tests

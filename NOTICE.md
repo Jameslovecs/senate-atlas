@@ -14,3 +14,16 @@ Civic Atlas (formerly Senate Atlas) is independent and is not affiliated with or
 - House roster and committees: [Office of the Clerk](https://clerk.house.gov/xml/lists/MemberData.xml); websites from the [official House directory](https://www.house.gov/representatives).
 - Government and civics materials: official Supreme Court, Federal Judicial Center, White House, USA.gov, National Archives, congressional, statutory, and departmental pages individually linked in `data/government.json` and `data/learning-guide.json`.
 - Historical event evidence: GovInfo public-law records, House Clerk votes, and the Supreme Court opinion linked in `data/politics-events.json`.
+
+## Added photographs
+
+The 441 photographs in `public/media/` are **not covered by the application's MIT license**. Each image has its source page, original image URL, photographer/agency credit, license, license URL, identity, and bilingual caption in `data/media.json`. The public website exposes this registry at `#photos`.
+
+- 426 House portraits: exact Bioguide-ID images from `unitedstates/images`, attributed to the U.S. Government Publishing Office; public domain.
+- Nine justices and the President/Vice President: official government portraits; public domain, with per-image provenance.
+- Jensen Huang: Anders Eidesvik, CC BY 4.0. The image is from Stanford on April 30, 2026; it is not a photograph of the December hearing.
+- Capitol exterior: U.S. government source; public domain.
+- White House exterior: Daniel Schwen, CC BY-SA 3.0.
+- Supreme Court exterior: Mathieu Landretti, CC BY-SA 4.0.
+
+These are copies of source photographs/thumbnails. CSS crops only affect their on-screen presentation; the checked-in image bytes were not edited. Building photos are clearly labeled as exterior reference views, not scenes from a selected event. Follow each image's own license when redistributing it. Unavailable portraits remain explicit placeholders and never use a different person's photograph.

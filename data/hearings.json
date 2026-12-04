@@ -8,11 +8,11 @@
     "featured": true,
     "title": {
       "en": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
-      "zh": "维护美国人工智能优势：美国出口管制监督"
+      "zh": "保护美国的 AI 优势：检查芯片出口限制是否有效"
     },
     "shortTitle": {
-      "en": "Jensen Huang & AI chip exports",
-      "zh": "黄仁勋与 AI 芯片出口"
+      "en": "Jensen Huang on AI chip exports",
+      "zh": "黄仁勋谈 AI 芯片出口"
     },
     "committeeName": {
       "en": "Senate Banking Committee",
@@ -29,8 +29,8 @@
       }
     ],
     "summary": {
-      "en": "Why is a chip CEO in front of the Banking Committee? This hearing puts NVIDIA’s global AI strategy alongside congressional scrutiny of export safeguards and company accountability.",
-      "zh": "芯片公司的 CEO 为什么出现在银行委员会？这场听证会将英伟达的全球 AI 战略，与国会对出口保障措施及公司问责的审查联系起来。"
+      "en": "Senators questioned how NVIDIA keeps advanced chips from reaching restricted buyers. Huang's written testimony set out the company's sales strategy and steps it says it takes to follow export rules.",
+      "zh": "参议员关心的是：美国限制出售的先进芯片，会不会绕道卖给受限制的买家？黄仁勋的书面证词说明了英伟达的销售主张，以及公司声称正在采取的防范措施。"
     },
     "summarySourceIds": [
       "event",
@@ -39,8 +39,8 @@
     ],
     "committeeContext": {
       "text": {
-        "en": "Banking’s remit extends beyond banks: it includes export controls. That is why the safeguards around advanced-chip sales fit this committee’s oversight work.",
-        "zh": "银行委员会的职责不止银行业，还包括出口管制。因此，先进芯片销售的保障措施也属于其监督范围。"
+        "en": "The Banking Committee also oversees export controls: rules on selling certain goods and technology abroad. That is why it examined NVIDIA's chip sales.",
+        "zh": "银行委员会不只管银行，也负责监督部分商品和技术的出口限制。因此，它会追问英伟达把芯片卖给谁、是否遵守这些限制。"
       },
       "sourceIds": [
         "jurisdiction",
@@ -51,12 +51,12 @@
     "takeaways": [
       {
         "title": {
-          "en": "Controls that can be checked",
-          "zh": "可核验的管制措施"
+          "en": "Can restricted buyers still get the chips?",
+          "zh": "受限制的买家还能拿到芯片吗？"
         },
         "body": {
-          "en": "Whether customer checks and monitoring can detect intermediary diversion and remote access to restricted chips.",
-          "zh": "客户审查与监测能否发现通过中间商转运受限芯片，以及远程访问受限芯片的行为。"
+          "en": "Scott raised reports of chips reaching buyers through third countries, and of people using chips in overseas data centers over the internet.",
+          "zh": "斯科特提到两类报道：芯片经第三国转手；使用者不拿到芯片，而是通过网络使用海外机房里的芯片。他要求查清这些做法是否绕过限制。"
         },
         "sourceIds": [
           "scott"
@@ -64,12 +64,12 @@
       },
       {
         "title": {
-          "en": "Market reach and security",
-          "zh": "市场覆盖与安全"
+          "en": "Should overseas sales face tighter limits?",
+          "zh": "海外销售要不要收得更紧？"
         },
         "body": {
-          "en": "Whether wider adoption of U.S. technology can be reconciled with limiting adversaries’ access.",
-          "zh": "扩大美国技术的全球应用，能否与限制对手获取技术相兼容。"
+          "en": "Cramer argued that sales revenue was not enough reason to send advanced technology to China.",
+          "zh": "克拉默认为，不能仅因为能赚取销售收入，就向中国提供先进技术。他主张严格限制。"
         },
         "sourceIds": [
           "cramer"
@@ -77,12 +77,12 @@
       },
       {
         "title": {
-          "en": "Accountable company oversight",
-          "zh": "公司监督的问责"
+          "en": "What do company records show?",
+          "zh": "公司的记录能说明什么？"
         },
         "body": {
-          "en": "What Congress can verify through licensing, customer-review, and board records rather than company assurances alone.",
-          "zh": "国会能够通过许可、客户审查及董事会记录核实哪些情况，而非仅依赖公司保证。"
+          "en": "Scott asked NVIDIA to preserve records, including material on customer checks and export licenses, so the committee could examine what happened.",
+          "zh": "斯科特要求英伟达保留客户审查、出口许可等记录，供委员会进一步查明情况。要求保存记录，本身不等于已经认定违法。"
         },
         "sourceIds": [
           "preservation"
@@ -96,14 +96,22 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness",
-          "zh": "列明的证人"
+          "zh": "官方名单所列证人"
         },
         "detail": {
-          "en": "NVIDIA’s president and chief executive officer in the hearing listing.",
-          "zh": "听证会页面列明的英伟达总裁兼首席执行官。"
+          "en": "The hearing page identifies him as NVIDIA's president and CEO.",
+          "zh": "听证会页面注明，他是英伟达总裁兼首席执行官。"
         },
         "sourceIds": [
           "event"
+        ],
+        "intro": {
+          "en": "NVIDIA's president and CEO, listed as the witness. His written testimony explains the company's position on chip exports.",
+          "zh": "英伟达总裁兼首席执行官，列在本场证人名单上。他的书面证词说明了公司对芯片出口的立场。"
+        },
+        "introSourceIds": [
+          "event",
+          "testimony"
         ]
       },
       {
@@ -116,10 +124,17 @@
           "zh": "委员会主席；开场发言"
         },
         "detail": {
-          "en": "Chair who framed oversight around national security.",
-          "zh": "以国家安全为监督重点的委员会主席。"
+          "en": "Scott's opening remarks focused on national security and chip-export rules.",
+          "zh": "斯科特的开场发言重点是国家安全和芯片出口限制。"
         },
         "sourceIds": [
+          "scott"
+        ],
+        "intro": {
+          "en": "The committee chair, who used his opening remarks to demand answers about chip exports and national security.",
+          "zh": "委员会主席。他在开场发言中要求查清芯片出口是否危及美国国家安全。"
+        },
+        "introSourceIds": [
           "scott"
         ]
       },
@@ -133,10 +148,17 @@
           "zh": "少数党首席委员；开场发言"
         },
         "detail": {
-          "en": "Ranking member urging stronger rules and enforcement.",
-          "zh": "呼吁强化规则及执法的少数党首席委员。"
+          "en": "Warren's opening statement called for stronger AI and export rules.",
+          "zh": "沃伦在开场发言中要求加强 AI 监管和出口限制。"
         },
         "sourceIds": [
+          "warren"
+        ],
+        "intro": {
+          "en": "The committee's lead minority-party member. Her opening statement called for tighter AI and chip-export rules.",
+          "zh": "少数党在委员会中的负责人。她在开场发言中主张加强 AI 监管和芯片出口限制。"
+        },
+        "introSourceIds": [
           "warren"
         ]
       },
@@ -147,13 +169,20 @@
         "memberId": "B001299",
         "role": {
           "en": "Senator; reported questioning",
-          "zh": "参议员；办公室报道其质询"
+          "zh": "参议员；其办公室发布了提问报道"
         },
         "detail": {
-          "en": "His office reports questioning Huang on chip-export restrictions.",
-          "zh": "其办公室报道，他就芯片出口限制质询黄仁勋。"
+          "en": "His office says he questioned Huang about chip-export restrictions.",
+          "zh": "其办公室称，他向黄仁勋追问了芯片出口限制。"
         },
         "sourceIds": [
+          "banks"
+        ],
+        "intro": {
+          "en": "A senator whose office reports that he questioned Huang about export restrictions and priority for U.S. chip buyers.",
+          "zh": "参议员。其办公室称，他向黄仁勋追问了出口限制，以及是否应优先满足美国芯片买家的问题。"
+        },
+        "introSourceIds": [
           "banks"
         ]
       },
@@ -164,13 +193,20 @@
         "memberId": "C001096",
         "role": {
           "en": "Senator; reported questioning",
-          "zh": "参议员；办公室报道其质询"
+          "zh": "参议员；其办公室发布了提问报道"
         },
         "detail": {
-          "en": "His office reports questioning Huang on technology sales and security.",
-          "zh": "其办公室报道，他就技术销售与安全问题质询黄仁勋。"
+          "en": "His office says he questioned Huang about overseas technology sales and national security.",
+          "zh": "其办公室称，他向黄仁勋追问了海外技术销售与国家安全问题。"
         },
         "sourceIds": [
+          "cramer"
+        ],
+        "intro": {
+          "en": "A senator whose office reports that he questioned Huang about the security risks of selling advanced technology to China.",
+          "zh": "参议员。其办公室称，他向黄仁勋追问了向中国出售先进技术的安全风险。"
+        },
+        "introSourceIds": [
           "cramer"
         ]
       }
@@ -212,7 +248,7 @@
         "to": "B001299",
         "label": {
           "en": "Member; reported questioning",
-          "zh": "委员；有质询报道"
+          "zh": "委员；其办公室报道了提问"
         },
         "sourceIds": [
           "event",
@@ -224,7 +260,7 @@
         "to": "C001096",
         "label": {
           "en": "Member; reported questioning",
-          "zh": "委员；有质询报道"
+          "zh": "委员；其办公室报道了提问"
         },
         "sourceIds": [
           "event",
@@ -236,7 +272,7 @@
         "to": "jensen-huang",
         "label": {
           "en": "Listed witness",
-          "zh": "列明的证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "event"
@@ -280,7 +316,7 @@
         "to": "nvidia",
         "label": {
           "en": "Questioned export policy and lobbying",
-          "zh": "质疑出口政策及游说"
+          "zh": "追问出口主张及游说活动"
         },
         "sourceIds": [
           "banks"
@@ -291,7 +327,7 @@
         "to": "nvidia",
         "label": {
           "en": "Questioned export-security tradeoffs",
-          "zh": "质询出口与安全的取舍"
+          "zh": "追问芯片出口的安全风险"
         },
         "sourceIds": [
           "cramer"
@@ -302,83 +338,103 @@
       {
         "personId": "jensen-huang",
         "stance": {
-          "en": "Huang backed global use of U.S. technology, U.S. priority access to advanced chips, and open models. He described new compliance leadership, board oversight, and anti-diversion technology. He said he believed NVIDIA had not supplied restricted chips to customers it expected to divert them to China.",
-          "zh": "黄仁勋支持美国技术的全球应用、美国优先获取先进芯片，以及开放模型。他介绍了新增合规领导岗位、董事会监督及防转运技术。他表示，相信英伟达未向其认为会把受限芯片转运至中国的客户供货。"
+          "en": "Huang supported selling U.S. technology around the world while giving U.S. buyers priority for advanced chips. He also backed open AI models. He described new staff, board oversight, and technology meant to prevent chips from being rerouted. He said he believed NVIDIA had not sold restricted chips to customers it expected to send them on to China.",
+          "zh": "黄仁勋支持把美国技术卖到全球，同时优先满足美国买家对先进芯片的需求，也支持向外界开放 AI 模型。他介绍了公司新增的负责遵守出口规定的主管、董事会监督和防止芯片被转卖的技术。他表示，据他了解，英伟达没有向公司认为会把受限芯片转运到中国的客户供货。"
         },
         "caveat": {
-          "en": "Prepared testimony records his position and company assertions; it does not independently establish compliance or what was said orally.",
-          "zh": "书面证词记录其立场及公司主张，并不独立证明公司合规，也不证明现场口头发言内容。"
+          "en": "These are claims in his written testimony, not an independent check of NVIDIA's conduct or a transcript of his spoken answers.",
+          "zh": "这是他在书面证词中的说法，不能单凭这些话确认英伟达是否守法，也不能当作现场回答的逐字记录。"
         },
         "sourceIds": [
           "testimony"
-        ]
+        ],
+        "takeaway": {
+          "en": "Huang argued for overseas sales and said NVIDIA was taking steps to follow export rules.",
+          "zh": "黄仁勋支持海外销售，并称英伟达正在采取措施遵守出口规定。"
+        }
       },
       {
         "personId": "S001184",
         "stance": {
-          "en": "Scott put national security before profit and pledged scrutiny of reported chip diversion, third-country intermediaries, and remote access that might evade export controls.",
-          "zh": "斯科特强调国家安全优先于利润，并承诺审查有关芯片转运、第三国中间商，以及可能规避出口管制的远程访问的报道。"
+          "en": "Scott said national security should come before profit. He wanted to investigate reports of chips passing through third countries to restricted buyers, and of people using chips in foreign data centers over the internet to get around export limits.",
+          "zh": "斯科特说，国家安全应放在利润之前。他要追查的报道包括：芯片是否经第三国转手，落入受限制的买家手中；有人是否通过网络使用海外机房里的芯片，绕过出口限制。"
         },
         "caveat": {
-          "en": "The statement identifies concerns for inquiry, not adjudicated violations.",
-          "zh": "该声明指出有待调查的关切，并非对违法行为的裁定。"
+          "en": "He was calling for an investigation. His statement does not establish that a particular company broke the law.",
+          "zh": "他是在要求调查。这份发言本身不能证明某家公司已经违法。"
         },
         "sourceIds": [
           "scott"
-        ]
+        ],
+        "takeaway": {
+          "en": "Scott wanted to know how restricted buyers could still get or use advanced chips.",
+          "zh": "斯科特要查清：受限制的买家为何仍可能拿到或用上先进芯片。"
+        }
       },
       {
         "personId": "W000817",
         "stance": {
-          "en": "Warren urged stronger AI rules and chip-export restrictions. She alleged NVIDIA misled the public about diversion and criticized Commerce Department enforcement.",
-          "zh": "沃伦呼吁强化人工智能规则及芯片出口限制。她指称英伟达在转运问题上误导公众，并批评商务部的执法。"
+          "en": "Warren wanted stricter AI rules and chip-export limits. She accused NVIDIA of misleading the public about chips being rerouted to restricted buyers, and criticized the Commerce Department's enforcement.",
+          "zh": "沃伦主张加强 AI 监管和芯片出口限制。她指控英伟达在芯片被转卖给受限制买家的问题上误导公众，也批评商务部没有做好执法。"
         },
         "caveat": {
-          "en": "Allegations are attributed to Warren; this brief does not establish deception, unlawful exports, or agency misconduct.",
-          "zh": "上述指控归属于沃伦；本简报不认定欺骗、非法出口或政府机构失当行为成立。"
+          "en": "These are Warren's accusations. The cited statement does not establish that NVIDIA deceived the public, exported illegally, or that officials committed misconduct.",
+          "zh": "这些是沃伦提出的指控。仅凭这份声明，不能认定英伟达欺骗公众、非法出口，或官员存在失职行为。"
         },
         "sourceIds": [
           "warren"
-        ]
+        ],
+        "takeaway": {
+          "en": "Warren called for tougher rules and accused both NVIDIA and its regulator of falling short.",
+          "zh": "沃伦要求收紧规则，并指责英伟达和监管机构没有尽到责任。"
+        }
       },
       {
         "personId": "B001299",
         "stance": {
-          "en": "Banks advocated U.S.-customer priority under his proposed GAIN AI Act and challenged NVIDIA’s opposition to chip-export restrictions.",
-          "zh": "班克斯主张通过其提出的《GAIN AI 法案》优先满足美国客户，并质疑英伟达反对芯片出口限制的立场。"
+          "en": "Banks said U.S. buyers should get priority for advanced chips under his proposed GAIN AI Act. He also challenged NVIDIA's opposition to export restrictions.",
+          "zh": "班克斯主张通过他提出的《GAIN AI 法案》，让美国买家优先获得先进芯片。他也质疑英伟达为何反对芯片出口限制。"
         },
         "caveat": {
-          "en": "An office account of questioning; the proposed bill is not presented as enacted law.",
-          "zh": "此为议员办公室对质询的报道；所提法案不被表述为已生效法律。"
+          "en": "This account comes from his office. The GAIN AI Act is described here as a proposal, not as an enacted law.",
+          "zh": "这段内容来自他的办公室报道。这里提到的《GAIN AI 法案》是提案，不能据此当成已经通过的法律。"
         },
         "sourceIds": [
           "banks"
-        ]
+        ],
+        "takeaway": {
+          "en": "Banks wanted U.S. buyers to come first and questioned NVIDIA's push against export limits.",
+          "zh": "班克斯主张美国买家优先，并追问英伟达为何反对出口限制。"
+        }
       },
       {
         "personId": "C001096",
         "stance": {
-          "en": "Cramer called for stringent chip-export controls and rejected sales revenue as sufficient justification for sending advanced technology to China.",
-          "zh": "克拉默呼吁严格的芯片出口管制，并反对以销售收入作为向中国提供先进技术的充分理由。"
+          "en": "Cramer supported strict chip-export limits. He said earning sales revenue was not enough reason to send advanced technology to China.",
+          "zh": "克拉默支持严格限制芯片出口。他认为，能获得销售收入，并不足以成为向中国提供先进技术的理由。"
         },
         "caveat": {
-          "en": "An attributed policy argument, not an independently verified assessment of economic or military effects.",
-          "zh": "此为有明确归属的政策论点，并非对经济或军事效果的独立验证。"
+          "en": "This is Cramer's policy argument, not proof of the economic or military effects of a particular sale.",
+          "zh": "这是克拉默的政策主张，不能据此断定某笔销售实际带来了什么经济或军事影响。"
         },
         "sourceIds": [
           "cramer"
-        ]
+        ],
+        "takeaway": {
+          "en": "Cramer said revenue from China sales should not outweigh security concerns.",
+          "zh": "克拉默认为，对华销售收入不应压过安全方面的担忧。"
+        }
       }
     ],
     "questions": [
       {
         "text": {
-          "en": "Which end-user checks, monitoring results, and escalation records would demonstrate effective safeguards against diversion and remote access?",
-          "zh": "哪些最终用户审查、监测结果和上报记录，能够证明防止转运及远程访问的保障措施有效？"
+          "en": "Watch for: do later records show where the chips went and who used them?",
+          "zh": "可以继续关注：后续记录能否说明，芯片最终去了哪里、由谁使用？"
         },
         "why": {
-          "en": "Use records to explain how the policy works in practice, including exceptions and escalation.",
-          "zh": "用记录说明政策如何执行，包括例外情况与上报机制。"
+          "en": "That would help distinguish the reports Scott raised from what an investigation can establish.",
+          "zh": "这有助于分清斯科特提到的报道，与调查能够证实的事实。"
         },
         "sourceIds": [
           "scott",
@@ -387,12 +443,12 @@
       },
       {
         "text": {
-          "en": "What measurable security and U.S. supply conditions should govern any foreign sale of advanced chips?",
-          "zh": "向海外销售先进芯片，应满足哪些可衡量的安全条件及美国国内供应条件？"
+          "en": "Watch for: does the U.S.-buyer-first proposal become a law or a specific sales rule?",
+          "zh": "可以继续关注：美国买家优先的主张，会不会变成法律或具体销售规定？"
         },
         "why": {
-          "en": "Separate a commercial case for sales from the safeguards that would make the case defensible.",
-          "zh": "将销售的商业理由与支撑该理由所需的保障措施分别说明。"
+          "en": "Banks proposed a priority rule; a proposal at a hearing does not itself change what companies must do.",
+          "zh": "班克斯提出了优先供货主张，但在听证会上提出主张，不会自动改变公司的法定义务。"
         },
         "sourceIds": [
           "banks",
@@ -401,16 +457,17 @@
       },
       {
         "text": {
-          "en": "What evidence should directors and regulators receive to independently test company compliance claims?",
-          "zh": "董事和监管机构应获得哪些证据，以独立检验公司的合规声明？"
+          "en": "Watch for: do documents support or contradict NVIDIA's account?",
+          "zh": "可以继续关注：文件是否支持英伟达的说法，还是显示出矛盾？"
         },
         "why": {
-          "en": "Identify what can be independently checked, who owns the evidence, and what remains unresolved.",
-          "zh": "明确哪些内容可独立核验、证据由谁负责，以及哪些问题尚未解决。"
+          "en": "Company explanations, senators' accusations, and verified findings are different kinds of information.",
+          "zh": "公司解释、议员指控和查证后的结论，是三种不同的信息。"
         },
         "sourceIds": [
           "preservation",
-          "warren"
+          "warren",
+          "testimony"
         ]
       }
     ],
@@ -495,34 +552,98 @@
     ],
     "limitations": [
       {
-        "en": "Documented roles only, not a complete attendance roll. Committee membership alone does not establish attendance.",
-        "zh": "仅列有文件佐证的角色，并非完整出席名单。委员会成员身份本身不能证明出席。"
+        "en": "Names and roles come from the cited records. This is not a full attendance list; committee membership alone does not show that someone attended.",
+        "zh": "人物和职务均来自所列资料。这不是完整签到名单；仅凭委员身份，不能断定某人到场。"
       },
       {
-        "en": "Official statements establish who made a claim; they do not independently prove the underlying allegation. Prepared testimony may differ from oral testimony.",
-        "zh": "官方声明可以证明言论的归属，但不独立证明相关指控属实。书面证词可能与口头证词不同。"
+        "en": "An official statement shows who made a claim, not whether the claim is true. Written testimony may differ from spoken answers.",
+        "zh": "官方声明能说明是谁说了什么，不能单凭声明确认说法属实。书面证词也可能与现场回答不同。"
       },
       {
-        "en": "The three stakes and preparation questions are editorial analysis, not quotations, predictions, or reported questions.",
-        "zh": "三项关键议题及准备问题属于编辑分析，并非引语、预测或已提问内容的报道。"
+        "en": "The takeaways and follow-up prompts are the editor's reading guide. They are not hearing quotes, recorded questions, or predictions.",
+        "zh": "要点和后续关注提示是编辑整理的阅读帮助，不是听证会引语、现场提问记录或预测。"
       },
       {
-        "en": "This is a dated hearing brief, not a current legal-status or company-compliance determination.",
-        "zh": "这是一份针对特定日期听证会的简报，并非对现行法律状态或公司合规情况的认定。"
+        "en": "This brief describes the hearing on the stated date. It does not determine today's law or whether NVIDIA complied with it.",
+        "zh": "本页说明的是标注日期的这场听证会，不据此判断今天适用什么法律，或英伟达是否守法。"
       },
       {
-        "en": "No complete hearing video or verbatim full-session transcript was reviewed.",
-        "zh": "未审阅完整听证会视频或全场逐字记录。"
+        "en": "The full hearing video and a full verbatim transcript were not reviewed.",
+        "zh": "未审阅全场视频或完整逐字稿。"
       },
       {
-        "en": "The official listing supplies the start time without an explicit time-zone label. No actual start or end time is asserted.",
-        "zh": "官方页面列明开始时间，但未标注时区。此处不认定实际开始或结束时间。"
+        "en": "The official page lists a start time without a time zone. It does not establish when the hearing actually began or ended.",
+        "zh": "官方页面列出了开始时间，但没有标注时区。这里不能据此确认实际开场或结束时间。"
       }
     ],
     "shareText": {
-      "en": "Why is NVIDIA’s CEO at a Senate Banking hearing? Export controls are part of its remit. Explore the Dec 3 hearing, people map, and sourced briefing in English or Chinese.",
-      "zh": "英伟达 CEO 为什么在参议院银行委员会作证？出口管制也属于其职责。读懂12月3日听证会：人物关系、各方立场及有来源的中英双语简报。"
-    }
+      "en": "Why did senators question NVIDIA's CEO about chip exports? Read what Huang, Scott, and Warren said, what remains unproven, and what to watch next. English + 中文.",
+      "zh": "参议员为何追问英伟达的芯片出口？看看黄仁勋、斯科特和沃伦分别说了什么，哪些仍待查证，后续值得关注什么。中英双语。"
+    },
+    "readerGuide": {
+      "whatHappened": {
+        "en": "The Banking Committee examined NVIDIA's chip exports. Senators raised questions about restricted buyers getting access; Huang's written testimony described NVIDIA's position and safeguards.",
+        "zh": "银行委员会检查英伟达的芯片出口情况。参议员追问受限制的买家是否仍能拿到或使用芯片；黄仁勋的书面证词则说明公司的立场和防范做法。"
+      },
+      "whyCare": {
+        "en": "The dispute is about who can buy or use powerful AI chips, and how far U.S. companies can sell abroad while meeting security restrictions.",
+        "zh": "争议很具体：谁可以买到或用上高性能 AI 芯片？美国公司在遵守安全限制的前提下，能把产品卖到哪些地方？"
+      },
+      "whatChanged": {
+        "en": "The record includes public statements and a demand that NVIDIA preserve documents. It does not establish a new law, a proven violation, or a final investigation result.",
+        "zh": "现有记录包括各方公开表态，以及要求英伟达保存文件的通知。它们不等于通过了新法律，也不等于已经证实违法或得出最终调查结论。"
+      },
+      "sourceIds": [
+        "event",
+        "testimony",
+        "scott",
+        "preservation",
+        "warren",
+        "cramer"
+      ]
+    },
+    "terms": [
+      {
+        "term": {
+          "en": "Export controls",
+          "zh": "出口管制"
+        },
+        "meaning": {
+          "en": "Rules restricting which goods or technology may go abroad, to whom, or for what use. This hearing focused on advanced AI chips.",
+          "zh": "限制某些商品或技术能否卖到国外、卖给谁或用于什么用途的规定。本场重点是先进 AI 芯片。"
+        },
+        "sourceIds": [
+          "jurisdiction",
+          "scott"
+        ]
+      },
+      {
+        "term": {
+          "en": "Chip diversion",
+          "zh": "芯片转卖或转运"
+        },
+        "meaning": {
+          "en": "Here, rerouting chips through other buyers or third countries to people or companies barred from receiving them.",
+          "zh": "这里指芯片经其他买家或第三国转手，最终到达被禁止获取这些芯片的人或公司手中。"
+        },
+        "sourceIds": [
+          "scott"
+        ]
+      },
+      {
+        "term": {
+          "en": "Remote access",
+          "zh": "远程使用芯片"
+        },
+        "meaning": {
+          "en": "Using a chip over the internet while it stays in a data center abroad, rather than receiving the physical chip.",
+          "zh": "芯片留在海外的数据中心，使用者通过网络租用或调用它的计算能力，而不必把芯片运到自己手中。"
+        },
+        "sourceIds": [
+          "scott"
+        ]
+      }
+    ]
   },
   {
     "id": "banking-prudential-oversight-2026-02-26",
@@ -536,23 +657,23 @@
     },
     "title": {
       "en": "Update from the Prudential Regulators: Rightsizing Regulation to Promote American Opportunity",
-      "zh": "审慎监管机构工作进展：调整监管以促进美国发展机遇"
+      "zh": "银行等金融机构监管部门汇报工作：怎样调整监管要求"
     },
     "shortTitle": {
-      "en": "How bank supervision is changing",
-      "zh": "银行监管如何变化"
+      "en": "How regulators check banks",
+      "zh": "监管部门怎样检查银行"
     },
     "topics": [
       {
-        "en": "Financial oversight",
-        "zh": "金融监管监督"
+        "en": "Bank supervision",
+        "zh": "银行监管"
       }
     ],
     "featured": false,
     "briefKind": "testimony",
     "summary": {
-      "en": "The committee received updates from the Federal Reserve, FDIC, OCC, and NCUA. Their written testimony addressed bank and credit-union conditions, supervisory practices, and regulatory changes under consideration.",
-      "zh": "委员会听取了美联储、联邦存款保险公司、货币监理署和国家信用社管理局的工作进展。书面证词涉及银行与信用社状况、监督实践及正在考虑的监管调整。"
+      "en": "Four financial regulators reported on banks and credit unions. Their written testimony covered how to check for financial risks, whether smaller institutions need different rules, and signs that some borrowers were falling behind on payments.",
+      "zh": "四家金融监管机构汇报了银行和信用社的情况。书面证词讨论了怎样检查财务风险、小机构是否需要不同的规则，以及部分借款人未能按时还款的问题。"
     },
     "summarySourceIds": [
       "oversight-hearing",
@@ -561,8 +682,8 @@
     ],
     "committeeContext": {
       "text": {
-        "en": "The committee called the four prudential regulators to explain supervision and regulatory reform. The witnesses represent distinct agencies, rather than a single unified bank regulator.",
-        "zh": "委员会要求四家审慎监管机构说明监督与监管改革。各证人代表不同机构，而非单一的银行监管者。"
+        "en": "The Banking Committee asked four separate agencies to explain their work. Each regulates a different part of the banking or credit-union system.",
+        "zh": "银行委员会要求四家不同机构说明监管工作。它们各有分工，共同涉及银行和信用社，并不是同一家监管部门。"
       },
       "sourceIds": [
         "oversight-hearing"
@@ -579,10 +700,17 @@
           "zh": "委员会主席"
         },
         "detail": {
-          "en": "Contemporaneous prepared testimony names this senator as committee chair. This establishes the role, not attendance or a spoken position.",
-          "zh": "同期书面证词称其为委员会主席。这可证明该职务，但不能证明其出席或现场表态。"
+          "en": "Bowman's written testimony names Scott as chair. That establishes the role, not whether he attended or what he said.",
+          "zh": "鲍曼的书面证词称斯科特为主席。这能证明他的职务，不能单凭这一点确认他是否到场或说了什么。"
         },
         "sourceIds": [
+          "oversight-bowman"
+        ],
+        "intro": {
+          "en": "The Banking Committee chair at the time, named in Bowman's written testimony. This identifies his committee role.",
+          "zh": "当时的银行委员会主席，是委员会负责人。鲍曼的书面证词确认了这一职务。"
+        },
+        "introSourceIds": [
           "oversight-bowman"
         ]
       },
@@ -593,13 +721,20 @@
         "kind": "senator",
         "role": {
           "en": "Committee ranking member",
-          "zh": "委员会少数党首席成员"
+          "zh": "委员会少数党首席委员"
         },
         "detail": {
-          "en": "Contemporaneous prepared testimony names this senator as committee ranking member. This establishes the role, not attendance or a spoken position.",
-          "zh": "同期书面证词称其为委员会少数党首席成员。这可证明该职务，但不能证明其出席或现场表态。"
+          "en": "Bowman's written testimony names Warren as ranking member. That establishes the role, not whether she attended or what she said.",
+          "zh": "鲍曼的书面证词称沃伦为少数党首席委员。这能证明她的职务，不能单凭这一点确认她是否到场或说了什么。"
         },
         "sourceIds": [
+          "oversight-bowman"
+        ],
+        "intro": {
+          "en": "The Banking Committee's lead minority-party member at the time, named in Bowman's written testimony.",
+          "zh": "当时少数党在银行委员会中的负责人。鲍曼的书面证词确认了这一职务。"
+        },
+        "introSourceIds": [
           "oversight-bowman"
         ]
       },
@@ -609,13 +744,20 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Vice Chair for Supervision",
-          "zh": "列明证人 · 负责监管事务的副主席"
+          "zh": "官方名单所列证人 · 负责监管事务的副主席"
         },
         "detail": {
-          "en": "Michelle Bowman is listed as Vice Chair for Supervision at Board of Governors of the Federal Reserve System for this hearing.",
-          "zh": "官方听证会页面列明 Michelle Bowman 以 美国联邦储备委员会 的负责监管事务的副主席身份作证。"
+          "en": "The hearing page lists Bowman as the Federal Reserve Board's Vice Chair for Supervision.",
+          "zh": "听证会页面注明，鲍曼是美联储理事会负责监管事务的副主席。"
         },
         "sourceIds": [
+          "oversight-hearing"
+        ],
+        "intro": {
+          "en": "The Federal Reserve's vice chair for supervision, listed to explain its bank-regulation work.",
+          "zh": "美联储负责监管事务的副主席。官方名单列她为证人，说明美联储的银行监管工作。"
+        },
+        "introSourceIds": [
           "oversight-hearing"
         ]
       },
@@ -625,13 +767,20 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Chairman",
-          "zh": "列明证人 · 主席"
+          "zh": "官方名单所列证人 · 主席"
         },
         "detail": {
-          "en": "Travis Hill is listed as Chairman at Federal Deposit Insurance Corporation for this hearing.",
-          "zh": "官方听证会页面列明 Travis Hill 以 联邦存款保险公司（FDIC） 的主席身份作证。"
+          "en": "The hearing page lists Hill as chairman of the Federal Deposit Insurance Corporation.",
+          "zh": "听证会页面注明，希尔是联邦存款保险公司（FDIC）主席。"
         },
         "sourceIds": [
+          "oversight-hearing"
+        ],
+        "intro": {
+          "en": "The FDIC chairman, listed to explain his agency's financial-regulation work.",
+          "zh": "联邦存款保险公司（FDIC）主席。官方名单列他为证人，说明该机构的监管工作。"
+        },
+        "introSourceIds": [
           "oversight-hearing"
         ]
       },
@@ -641,13 +790,20 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Comptroller",
-          "zh": "列明证人 · 货币监理官"
+          "zh": "官方名单所列证人 · 货币监理官"
         },
         "detail": {
-          "en": "Jonathan Gould is listed as Comptroller at Office of the Comptroller of the Currency for this hearing.",
-          "zh": "官方听证会页面列明 Jonathan Gould 以 货币监理署（OCC） 的货币监理官身份作证。"
+          "en": "The hearing page lists Gould as Comptroller of the Currency.",
+          "zh": "听证会页面注明，古尔德是货币监理官，即货币监理署（OCC）负责人。"
         },
         "sourceIds": [
+          "oversight-hearing"
+        ],
+        "intro": {
+          "en": "The head of the Office of the Comptroller of the Currency, listed as a witness from that bank regulator.",
+          "zh": "货币监理署（OCC）负责人，正式职称是“货币监理官”。他以该银行监管机构负责人的身份列在证人名单上。"
+        },
+        "introSourceIds": [
           "oversight-hearing"
         ]
       },
@@ -657,13 +813,20 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Chairman",
-          "zh": "列明证人 · 主席"
+          "zh": "官方名单所列证人 · 主席"
         },
         "detail": {
-          "en": "Kyle Hauptman is listed as Chairman at National Credit Union Administration for this hearing.",
-          "zh": "官方听证会页面列明 Kyle Hauptman 以 国家信用社管理局（NCUA） 的主席身份作证。"
+          "en": "The hearing page lists Hauptman as chairman of the National Credit Union Administration.",
+          "zh": "听证会页面注明，豪普特曼是国家信用社管理局（NCUA）主席。"
         },
         "sourceIds": [
+          "oversight-hearing"
+        ],
+        "intro": {
+          "en": "The National Credit Union Administration chairman, listed to report on credit unions and his agency's work.",
+          "zh": "国家信用社管理局（NCUA）主席。官方名单列他为证人，说明信用社的情况和该机构的工作。"
+        },
+        "introSourceIds": [
           "oversight-hearing"
         ]
       }
@@ -715,7 +878,7 @@
         "to": "committee",
         "label": {
           "en": "Committee ranking member",
-          "zh": "委员会少数党首席成员"
+          "zh": "委员会少数党首席委员"
         },
         "sourceIds": [
           "oversight-bowman"
@@ -726,7 +889,7 @@
         "to": "michelle-bowman",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "oversight-hearing"
@@ -748,7 +911,7 @@
         "to": "travis-hill",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "oversight-hearing"
@@ -770,7 +933,7 @@
         "to": "jonathan-gould",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "oversight-hearing"
@@ -792,7 +955,7 @@
         "to": "kyle-hauptman",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "oversight-hearing"
@@ -813,12 +976,12 @@
     "takeaways": [
       {
         "title": {
-          "en": "Tailoring supervision",
-          "zh": "调整监管方式"
+          "en": "Should small and large banks face different checks?",
+          "zh": "大小银行是否该用不同的检查办法？"
         },
         "body": {
-          "en": "Bowman described tailoring supervision to bank size and business model, alongside work on stress testing and other large-bank capital requirements.",
-          "zh": "Bowman 介绍了按银行规模和业务模式调整监督的方法，以及压力测试和其他大型银行资本要求方面的工作。"
+          "en": "Bowman wanted supervision to reflect a bank's size and business. She also described work on large-bank stress tests and capital rules.",
+          "zh": "鲍曼主张按银行规模和业务特点安排监管。她也介绍了大型银行的压力测试，以及银行需要多少资本来承受亏损等规则的调整工作。"
         },
         "sourceIds": [
           "oversight-bowman"
@@ -826,12 +989,12 @@
       },
       {
         "title": {
-          "en": "Focus on material risks",
-          "zh": "聚焦重大风险"
+          "en": "Focus on risks that could cause financial harm",
+          "zh": "重点检查可能造成财务损失的风险"
         },
         "body": {
-          "en": "Hill described a shift toward material financial risks and plans for a separate office to hear appeals of supervisory determinations.",
-          "zh": "Hill 介绍了将监督重点转向重大财务风险的调整，以及设立独立办公室审理监管决定申诉的计划。"
+          "en": "Hill said supervision should focus on significant financial risks. He described plans for a separate office to hear banks' appeals against supervisory decisions.",
+          "zh": "希尔说，监管应重点看可能造成重大财务损失的风险。他还介绍了设立专门办公室的计划，让银行可以对监管决定提出申诉。"
         },
         "sourceIds": [
           "oversight-hill"
@@ -839,12 +1002,12 @@
       },
       {
         "title": {
-          "en": "Watch credit deterioration",
-          "zh": "关注信贷质量变化"
+          "en": "Some borrowers were falling behind",
+          "zh": "有些借款人未能按时还款"
         },
         "body": {
-          "en": "Hauptman described credit unions as broadly strong while noting rising loan delinquencies and continued stress in commercial real estate.",
-          "zh": "Hauptman 认为信用社整体仍然稳健，同时指出贷款拖欠率上升，以及商业房地产领域持续承压。"
+          "en": "Hauptman said credit unions were broadly strong, but noted a rising share of overdue loans and continued strain in commercial property.",
+          "zh": "豪普特曼认为信用社整体状况较好，但也指出：未按时还款的贷款占比上升，商业房地产仍存在压力。"
         },
         "sourceIds": [
           "oversight-hauptman"
@@ -855,55 +1018,67 @@
       {
         "personId": "michelle-bowman",
         "stance": {
-          "en": "Bowman described tailoring supervision to bank size and business model, alongside work on stress testing and other large-bank capital requirements.",
-          "zh": "Bowman 介绍了按银行规模和业务模式调整监督的方法，以及压力测试和其他大型银行资本要求方面的工作。"
+          "en": "Bowman said supervision should fit a bank's size and type of business. She also described changes under consideration for large-bank stress tests and capital requirements.",
+          "zh": "鲍曼主张根据银行大小和经营什么业务来安排监管。她还介绍了正在考虑的大型银行规则调整，包括用假设的经济危机测试银行，以及银行需要多少资本来承受亏损。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "This is the official's account in written testimony on that date. It is not an independent assessment or a statement of today's rules.",
+          "zh": "这是该官员在当日书面证词中的说法，不是独立评估，也不能直接当作今天适用的规则。"
         },
         "sourceIds": [
           "oversight-bowman"
-        ]
+        ],
+        "takeaway": {
+          "en": "Bowman wanted checks to match a bank's size and risks.",
+          "zh": "鲍曼主张：监管办法应与银行的规模和风险相适应。"
+        }
       },
       {
         "personId": "travis-hill",
         "stance": {
-          "en": "Hill described a shift toward material financial risks and plans for a separate office to hear appeals of supervisory determinations.",
-          "zh": "Hill 介绍了将监督重点转向重大财务风险的调整，以及设立独立办公室审理监管决定申诉的计划。"
+          "en": "Hill said his agency was focusing supervision on significant financial risks. He also described plans for a separate office where banks could appeal supervisory decisions.",
+          "zh": "希尔说，他所在机构正在把监管重点放在可能造成重大财务损失的风险上。他还介绍了设立专门办公室的计划，供银行对监管决定提出申诉。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "This is the official's account in written testimony on that date. It is not an independent assessment or a statement of today's rules.",
+          "zh": "这是该官员在当日书面证词中的说法，不是独立评估，也不能直接当作今天适用的规则。"
         },
         "sourceIds": [
           "oversight-hill"
-        ]
+        ],
+        "takeaway": {
+          "en": "Hill wanted regulators to focus on financial risks and give banks a separate route to appeal.",
+          "zh": "希尔主张重点检查财务风险，并给银行提供专门的申诉渠道。"
+        }
       },
       {
         "personId": "kyle-hauptman",
         "stance": {
-          "en": "Hauptman described credit unions as broadly strong while noting rising loan delinquencies and continued stress in commercial real estate.",
-          "zh": "Hauptman 认为信用社整体仍然稳健，同时指出贷款拖欠率上升，以及商业房地产领域持续承压。"
+          "en": "Hauptman said credit unions were broadly strong. He also warned that a growing share of loans was overdue and that commercial property remained under strain.",
+          "zh": "豪普特曼认为信用社整体状况较好。不过，他也指出，未按时还款的贷款占比上升，商业房地产仍面临压力。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "This is the official's account in written testimony on that date. It is not an independent assessment or a statement of today's rules.",
+          "zh": "这是该官员在当日书面证词中的说法，不是独立评估，也不能直接当作今天适用的规则。"
         },
         "sourceIds": [
           "oversight-hauptman"
-        ]
+        ],
+        "takeaway": {
+          "en": "Hauptman saw overall strength but warned about overdue loans and commercial-property risks.",
+          "zh": "豪普特曼认为整体情况较好，但提醒关注还款拖延和商业房地产风险。"
+        }
       }
     ],
     "questions": [
       {
         "text": {
-          "en": "Which capital and liquidity measures best demonstrate resilience under a severe but plausible scenario for our business model?",
-          "zh": "对于我们的业务模式，哪些资本和流动性指标最能证明其在严重但合理的情景下具有韧性？"
+          "en": "Watch for: which proposed bank-rule changes actually take effect?",
+          "zh": "可以继续关注：这些拟议的银行规则调整，哪些真正生效了？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "Bowman discussed several changes at different stages. A hearing update alone does not tell you which rules now apply.",
+          "zh": "鲍曼介绍的调整处于不同阶段。只看听证会汇报，还不能知道今天已经适用哪些规则。"
         },
         "sourceIds": [
           "oversight-bowman"
@@ -911,12 +1086,12 @@
       },
       {
         "text": {
-          "en": "Can we link each supervisory finding to a material risk, a remediation owner, and evidence of progress?",
-          "zh": "我们能否将每项监管发现与重大风险、整改负责人和进展证据对应起来？"
+          "en": "Watch for: is the planned appeals office set up, and how does it work?",
+          "zh": "可以继续关注：计划中的申诉办公室是否成立，怎样处理银行的申诉？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "Hill described a plan. Later agency notices would show whether and how it was put into practice.",
+          "zh": "希尔介绍的是一项计划。后续机构公告才能说明它是否落实、如何运作。"
         },
         "sourceIds": [
           "oversight-hill"
@@ -924,12 +1099,12 @@
       },
       {
         "text": {
-          "en": "How would higher delinquencies or commercial-property losses change our provisions, liquidity, and lending plans?",
-          "zh": "拖欠率上升或商业房地产损失扩大，会如何影响我们的拨备、流动性和放贷计划？"
+          "en": "Watch for: do overdue loans and commercial-property risks rise or fall in later reports?",
+          "zh": "可以继续关注：后续报告中，贷款拖欠和商业房地产风险是在加重还是缓解？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "Hauptman's account was a snapshot at the hearing date, not a guarantee about what would happen next.",
+          "zh": "豪普特曼描述的是听证会当时的情况，不是对之后走势的保证。"
         },
         "sourceIds": [
           "oversight-hauptman"
@@ -981,34 +1156,118 @@
         },
         "url": "https://www.banking.senate.gov/imo/media/doc/hauptman_testimony_2-26-26.pdf",
         "type": "testimony"
+      },
+      {
+        "id": "oversight-stress-explainer",
+        "title": {
+          "en": "Federal Reserve — how stress tests assess banks",
+          "zh": "美联储：压力测试怎样评估银行"
+        },
+        "url": "https://www.federalreserve.gov/publications/2025-stress-test-scenarios.htm",
+        "type": "reference"
       }
     ],
     "limitations": [
       {
-        "en": "Witnesses are those listed for each hearing. Senator entries identify roles named in contemporaneous testimony; they are not a complete attendance roll. Current committee membership is not used to infer attendance.",
-        "zh": "证人为各场听证会官方名单所列人员。参议员条目仅标明同期证词记载的职务，并非完整出席名单；未依据现任委员会名单推断历史出席情况。"
+        "en": "Witnesses are listed on the official hearing page. Senator roles come from testimony written at the time. This is not a complete attendance list.",
+        "zh": "证人姓名来自官方听证会名单，参议员职务来自当时的书面证词。这不是完整的出席名单。"
       },
       {
-        "en": "Summaries report positions and proposals as presented at the hearing date, not current legal requirements or subsequent outcomes.",
-        "zh": "摘要反映听证会当时提出的立场和提案，不代表现行法律要求或之后的结果。"
+        "en": "The summaries describe what was proposed or said at the time, not today's rules or what happened afterward.",
+        "zh": "摘要说明的是当时提出或表达的内容，不代表今天的规则，也不说明后来结果如何。"
       },
       {
-        "en": "Prepared testimony may differ from oral remarks. This brief does not reconstruct the full session or question order.",
-        "zh": "书面证词可能与口头发言不同。本简报不重建全场讨论或提问顺序。"
+        "en": "Written testimony may differ from spoken answers. This page does not recreate the full hearing or the order of questions.",
+        "zh": "书面证词可能与现场回答不同。本页不还原全场讨论，也不还原提问顺序。"
       },
       {
-        "en": "Preparation questions are editorial research prompts, not recorded or predicted questions.",
-        "zh": "准备问题是编辑拟定的研究提示，并非已记录或预测的问题。"
+        "en": "The follow-up prompts are optional suggestions from the editor about what to read next. They are not questions recorded at the hearing or predictions.",
+        "zh": "后续关注提示是编辑给读者的可选阅读建议，不是现场提问记录，也不是对未来的预测。"
       },
       {
-        "en": "Gould’s PDF has a release line saying February 26, 2025, while its cover date and the official hearing page say February 26, 2026. The event date follows the hearing page.",
-        "zh": "Gould 的 PDF 发布行写作 2025 年 2 月 26 日，但封面日期和官方听证会页面均为 2026 年 2 月 26 日。本条目采用官方听证会页面日期。"
+        "en": "Gould's PDF has one release line dated February 26, 2025. Its cover and the official hearing page say February 26, 2026; this page follows the hearing date.",
+        "zh": "古尔德的 PDF 有一行把发布日期写成2025年2月26日，但封面和官方听证会页面都写2026年2月26日。本页采用官方听证会日期。"
       }
     ],
     "shareText": {
-      "en": "A hearing is easier to follow when you know who is at the table. Explore this Senate hearing’s participants, documented connections, and sourced briefing. English + 中文.",
-      "zh": "知道谁在场、代表谁，才能看懂听证会。查看这场参议院听证的关键人物、有来源的关系及中英双语简报。"
-    }
+      "en": "How do U.S. regulators check banks? Read the February 26, 2026 hearing in plain language: bank risks, overdue loans, and which rule changes were still proposals. English + 中文.",
+      "zh": "美国监管部门怎样检查银行？用直白语言看懂2026年2月26日听证会：银行风险、贷款拖欠，以及哪些调整当时仍是设想。中英双语。"
+    },
+    "readerGuide": {
+      "whatHappened": {
+        "en": "The Banking Committee received reports from the Federal Reserve, FDIC, OCC, and NCUA. The officials described financial conditions and changes to how they supervise banks and credit unions.",
+        "zh": "银行委员会听取了美联储、联邦存款保险公司、货币监理署和国家信用社管理局的汇报。官员介绍了金融机构的状况，以及准备怎样调整检查和监管方式。"
+      },
+      "whyCare": {
+        "en": "These debates concern whether banks and credit unions can absorb losses, keep lending, and be checked in ways that fit their risks.",
+        "zh": "这些讨论关系到银行和信用社遇到亏损时能否承受、能否继续放贷，以及监管部门能否用合适的办法发现风险。"
+      },
+      "whatChanged": {
+        "en": "The officials described both work already under way and further proposals. The hearing itself did not make those proposals law; each change needs to be checked against its own rule or announcement.",
+        "zh": "官员既汇报了已在开展的工作，也介绍了进一步的设想。听证会本身不会把设想变成法律；每项调整是否落实，要分别看对应的规则或公告。"
+      },
+      "sourceIds": [
+        "oversight-hearing",
+        "oversight-bowman",
+        "oversight-hill",
+        "oversight-hauptman"
+      ]
+    },
+    "terms": [
+      {
+        "term": {
+          "en": "Stress test",
+          "zh": "压力测试"
+        },
+        "meaning": {
+          "en": "A calculation of how a bank might cope with a hypothetical severe recession. It tests a difficult scenario; it is not a forecast that the recession will happen.",
+          "zh": "假设出现严重经济衰退，计算银行可能亏损多少、还能否承受。这是在测试困难情景，不是在预言危机一定发生。"
+        },
+        "sourceIds": [
+          "oversight-stress-explainer"
+        ]
+      },
+      {
+        "term": {
+          "en": "Bank capital",
+          "zh": "银行资本"
+        },
+        "meaning": {
+          "en": "The financial cushion a bank has to absorb losses. Capital rules set how much of that cushion a bank must maintain.",
+          "zh": "银行用于承受亏损的财务缓冲。资本要求规定银行必须保持多大的缓冲。"
+        },
+        "sourceIds": [
+          "oversight-stress-explainer",
+          "oversight-bowman"
+        ]
+      },
+      {
+        "term": {
+          "en": "Credit union",
+          "zh": "信用社"
+        },
+        "meaning": {
+          "en": "A cooperative financial institution that provides services such as savings and loans to its members. The members also own it.",
+          "zh": "为会员提供存贷款等金融服务的合作机构，会员也是它的所有者。"
+        },
+        "sourceIds": [
+          "oversight-hauptman"
+        ]
+      },
+      {
+        "term": {
+          "en": "Loan delinquency",
+          "zh": "贷款拖欠"
+        },
+        "meaning": {
+          "en": "A loan payment was not made when due. A rising delinquency rate means a larger share of loans is overdue.",
+          "zh": "借款人没有按时还款。拖欠率上升，表示逾期贷款所占的比例增加。"
+        },
+        "sourceIds": [
+          "oversight-hauptman"
+        ]
+      }
+    ]
   },
   {
     "id": "commerce-ai-race-2025-05-08",
@@ -1022,11 +1281,11 @@
     },
     "title": {
       "en": "Winning the AI Race: Strengthening U.S. Capabilities in Computing and Innovation",
-      "zh": "赢得人工智能竞赛：增强美国的计算与创新能力"
+      "zh": "赢得 AI 竞赛：增强美国的计算与创新能力"
     },
     "shortTitle": {
-      "en": "The race to build American AI",
-      "zh": "美国 AI 计算能力竞赛"
+      "en": "What the U.S. needs to build AI",
+      "zh": "美国发展 AI 还需要什么"
     },
     "topics": [
       {
@@ -1037,16 +1296,19 @@
     "featured": false,
     "briefKind": "testimony",
     "summary": {
-      "en": "A full-committee hearing on the infrastructure, chips, software, and policy choices behind U.S. AI competitiveness. The witness panel brought together leaders of OpenAI, AMD, CoreWeave, and Microsoft.",
-      "zh": "全体委员会围绕美国人工智能竞争力所需的基础设施、芯片、软件和政策选择举行听证会，证人来自 OpenAI、AMD、CoreWeave 和微软。"
+      "en": "Leaders from OpenAI, AMD, CoreWeave, and Microsoft were listed as witnesses on U.S. AI development. Their written testimony discussed chips, electricity, software that works across suppliers, and people who can use the technology.",
+      "zh": "OpenAI、AMD、CoreWeave 和微软的负责人列在证人名单上。书面证词讨论了美国发展 AI 需要什么：芯片、电力、能够配合使用的软件，以及会使用这些技术的人。"
     },
     "summarySourceIds": [
-      "ai-hearing"
+      "ai-hearing",
+      "ai-altman",
+      "ai-su",
+      "ai-smith"
     ],
     "committeeContext": {
       "text": {
-        "en": "Commerce convened industry leaders to examine U.S. computing and innovation capabilities. The hearing connected AI competition to infrastructure and investment policy.",
-        "zh": "商务委员会召集产业领导者，审视美国的计算与创新能力，并将 AI 竞争与基础设施、投资政策联系起来。"
+        "en": "The Commerce Committee examined what the U.S. needs to develop and use AI. It brought together company leaders to discuss computing capacity, investment, and policy.",
+        "zh": "商务委员会讨论美国怎样发展和使用 AI，并邀请企业负责人说明计算能力、投资和政策方面的需求。"
       },
       "sourceIds": [
         "ai-hearing"
@@ -1063,10 +1325,17 @@
           "zh": "委员会主席"
         },
         "detail": {
-          "en": "Contemporaneous prepared testimony names this senator as committee chair. This establishes the role, not attendance or a spoken position.",
-          "zh": "同期书面证词称其为委员会主席。这可证明该职务，但不能证明其出席或现场表态。"
+          "en": "Altman's written testimony names Cruz as chair. That establishes the role, not whether he attended or what he said.",
+          "zh": "奥尔特曼的书面证词称克鲁兹为主席。这能证明他的职务，不能单凭这一点确认他是否到场或说了什么。"
         },
         "sourceIds": [
+          "ai-altman"
+        ],
+        "intro": {
+          "en": "The Commerce Committee chair at the time, named in Altman's written testimony. This identifies his committee role.",
+          "zh": "当时的商务委员会主席，是委员会负责人。奥尔特曼的书面证词确认了这一职务。"
+        },
+        "introSourceIds": [
           "ai-altman"
         ]
       },
@@ -1077,13 +1346,20 @@
         "kind": "senator",
         "role": {
           "en": "Committee ranking member",
-          "zh": "委员会少数党首席成员"
+          "zh": "委员会少数党首席委员"
         },
         "detail": {
-          "en": "Contemporaneous prepared testimony names this senator as committee ranking member. This establishes the role, not attendance or a spoken position.",
-          "zh": "同期书面证词称其为委员会少数党首席成员。这可证明该职务，但不能证明其出席或现场表态。"
+          "en": "Altman's written testimony names Cantwell as ranking member. That establishes the role, not whether she attended or what she said.",
+          "zh": "奥尔特曼的书面证词称坎特韦尔为少数党首席委员。这能证明她的职务，不能单凭这一点确认她是否到场或说了什么。"
         },
         "sourceIds": [
+          "ai-altman"
+        ],
+        "intro": {
+          "en": "The Commerce Committee's lead minority-party member at the time, named in Altman's written testimony.",
+          "zh": "当时少数党在商务委员会中的负责人。奥尔特曼的书面证词确认了这一职务。"
+        },
+        "introSourceIds": [
           "ai-altman"
         ]
       },
@@ -1093,14 +1369,22 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Co-Founder and Chief Executive Officer",
-          "zh": "列明证人 · 联合创始人兼首席执行官"
+          "zh": "官方名单所列证人 · 联合创始人兼首席执行官"
         },
         "detail": {
-          "en": "Sam Altman is listed as Co-Founder and Chief Executive Officer at OpenAI for this hearing.",
-          "zh": "官方听证会页面列明 Sam Altman 以 OpenAI 的联合创始人兼首席执行官身份作证。"
+          "en": "The hearing page lists Altman as OpenAI's co-founder and CEO.",
+          "zh": "听证会页面注明，奥尔特曼是 OpenAI 联合创始人兼首席执行官。"
         },
         "sourceIds": [
           "ai-hearing"
+        ],
+        "intro": {
+          "en": "OpenAI's co-founder and CEO, listed as a witness. His written testimony discussed the resources needed for AI.",
+          "zh": "OpenAI 联合创始人兼首席执行官，列为本场证人。他的书面证词讨论了发展 AI 所需的资源。"
+        },
+        "introSourceIds": [
+          "ai-hearing",
+          "ai-altman"
         ]
       },
       {
@@ -1109,14 +1393,22 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Chief Executive Officer and Chair",
-          "zh": "列明证人 · 首席执行官兼董事长"
+          "zh": "官方名单所列证人 · 首席执行官兼董事长"
         },
         "detail": {
-          "en": "Lisa Su is listed as Chief Executive Officer and Chair at Advanced Micro Devices (AMD) for this hearing.",
-          "zh": "官方听证会页面列明 Lisa Su 以 超威半导体（AMD） 的首席执行官兼董事长身份作证。"
+          "en": "The hearing page lists Su as AMD's CEO and chair.",
+          "zh": "听证会页面注明，苏姿丰是 AMD 首席执行官兼董事长。"
         },
         "sourceIds": [
           "ai-hearing"
+        ],
+        "intro": {
+          "en": "AMD's CEO and chair, listed as a witness. Her written testimony discussed chips, compatible products, and skilled workers.",
+          "zh": "AMD 首席执行官兼董事长，列为本场证人。她的书面证词讨论了芯片、产品之间的配合使用和人才培养。"
+        },
+        "introSourceIds": [
+          "ai-hearing",
+          "ai-su"
         ]
       },
       {
@@ -1125,13 +1417,20 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Co-Founder and Chief Executive Officer",
-          "zh": "列明证人 · 联合创始人兼首席执行官"
+          "zh": "官方名单所列证人 · 联合创始人兼首席执行官"
         },
         "detail": {
-          "en": "Michael Intrator is listed as Co-Founder and Chief Executive Officer at CoreWeave for this hearing.",
-          "zh": "官方听证会页面列明 Michael Intrator 以 CoreWeave 的联合创始人兼首席执行官身份作证。"
+          "en": "The hearing page lists Intrator as CoreWeave's co-founder and CEO.",
+          "zh": "听证会页面注明，Intrator 是 CoreWeave 联合创始人兼首席执行官。"
         },
         "sourceIds": [
+          "ai-hearing"
+        ],
+        "intro": {
+          "en": "CoreWeave's co-founder and CEO, listed as a witness for the committee's discussion of U.S. AI capabilities.",
+          "zh": "CoreWeave 联合创始人兼首席执行官，列为这场讨论美国 AI 能力的听证会证人。"
+        },
+        "introSourceIds": [
           "ai-hearing"
         ]
       },
@@ -1141,14 +1440,22 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Vice Chair and President",
-          "zh": "列明证人 · 副董事长兼总裁"
+          "zh": "官方名单所列证人 · 副董事长兼总裁"
         },
         "detail": {
-          "en": "Brad Smith is listed as Vice Chair and President at Microsoft Corporation for this hearing.",
-          "zh": "官方听证会页面列明 Brad Smith 以 微软 的副董事长兼总裁身份作证。"
+          "en": "The hearing page lists Smith as Microsoft's vice chair and president.",
+          "zh": "听证会页面注明，史密斯是微软副董事长兼总裁。"
         },
         "sourceIds": [
           "ai-hearing"
+        ],
+        "intro": {
+          "en": "Microsoft's vice chair and president, listed as a witness. His written testimony discussed AI skills, wider use, and exports.",
+          "zh": "微软副董事长兼总裁，列为本场证人。他的书面证词讨论了 AI 技能、推广使用和出口政策。"
+        },
+        "introSourceIds": [
+          "ai-hearing",
+          "ai-smith"
         ]
       }
     ],
@@ -1199,7 +1506,7 @@
         "to": "committee",
         "label": {
           "en": "Committee ranking member",
-          "zh": "委员会少数党首席成员"
+          "zh": "委员会少数党首席委员"
         },
         "sourceIds": [
           "ai-altman"
@@ -1210,7 +1517,7 @@
         "to": "sam-altman",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "ai-hearing"
@@ -1232,7 +1539,7 @@
         "to": "lisa-su",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "ai-hearing"
@@ -1254,7 +1561,7 @@
         "to": "michael-intrator",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "ai-hearing"
@@ -1276,7 +1583,7 @@
         "to": "brad-smith",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "ai-hearing"
@@ -1297,12 +1604,12 @@
     "takeaways": [
       {
         "title": {
-          "en": "Compute is a constraint",
-          "zh": "算力是一项约束"
+          "en": "More AI means more chips and electricity",
+          "zh": "发展 AI 需要芯片和电力"
         },
         "body": {
-          "en": "Altman linked growing AI demand to additional chips, training data, energy, and supercomputing capacity.",
-          "zh": "Altman 将人工智能需求增长与更多芯片、训练数据、能源和超级计算能力的需求联系起来。"
+          "en": "Altman said meeting growing AI demand would require more chips, training data, energy, and powerful computers.",
+          "zh": "奥尔特曼说，要满足增长中的 AI 需求，需要更多芯片、训练模型所用的数据、电力和高性能计算机。"
         },
         "sourceIds": [
           "ai-altman"
@@ -1310,12 +1617,12 @@
       },
       {
         "title": {
-          "en": "An interoperable ecosystem",
-          "zh": "可互操作的生态"
+          "en": "Different companies' products should work together",
+          "zh": "不同公司的产品要能配合使用"
         },
         "body": {
-          "en": "Su advocated interoperable AI ecosystems, stronger domestic chip manufacturing and packaging, and investment in talent.",
-          "zh": "Su 主张发展可互操作的人工智能生态，加强美国本土芯片制造与封装，并投资人才培养。"
+          "en": "Su wanted chips, software, and models from different suppliers to work together. She also backed U.S. chip production and training skilled workers.",
+          "zh": "苏姿丰主张让不同厂商的芯片、软件和模型配合使用，也支持加强美国的芯片制造、封装能力和人才培养。"
         },
         "sourceIds": [
           "ai-su"
@@ -1323,12 +1630,12 @@
       },
       {
         "title": {
-          "en": "Adoption matters too",
-          "zh": "应用同样重要"
+          "en": "People need to know how to use AI",
+          "zh": "还要让人学会、用上 AI"
         },
         "body": {
-          "en": "Smith argued that U.S. leadership required workforce skills and broad adoption, alongside exports that balance partner access with security.",
-          "zh": "Smith 认为，美国保持领先需要劳动者技能和广泛应用，也需要在伙伴获取技术与安全要求之间取得平衡的出口政策。"
+          "en": "Smith said U.S. leadership also depended on teaching people skills, wider use of AI, and exports that take security into account.",
+          "zh": "史密斯说，美国要保持领先，还需要培养使用 AI 的技能、让技术得到更广泛的使用，并在出口时考虑安全问题。"
         },
         "sourceIds": [
           "ai-smith"
@@ -1339,55 +1646,67 @@
       {
         "personId": "sam-altman",
         "stance": {
-          "en": "Altman linked growing AI demand to additional chips, training data, energy, and supercomputing capacity.",
-          "zh": "Altman 将人工智能需求增长与更多芯片、训练数据、能源和超级计算能力的需求联系起来。"
+          "en": "Altman said that as more people use AI, meeting demand would require more chips, data to train models, energy, and powerful computers.",
+          "zh": "奥尔特曼说，随着更多人使用 AI，要满足需求，就需要更多芯片、供模型学习的数据、电力和高性能计算机。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "This is the witness's argument in written testimony. It is not proof that the proposed approach will work or a record of new law.",
+          "zh": "这是证人在书面证词中提出的主张，不能单凭证词证明这些办法一定有效，也不表示已经制定了新法律。"
         },
         "sourceIds": [
           "ai-altman"
-        ]
+        ],
+        "takeaway": {
+          "en": "Altman argued that growing AI use needs more computing resources and energy.",
+          "zh": "奥尔特曼认为，AI 使用越多，就越需要计算资源和能源。"
+        }
       },
       {
         "personId": "lisa-su",
         "stance": {
-          "en": "Su advocated interoperable AI ecosystems, stronger domestic chip manufacturing and packaging, and investment in talent.",
-          "zh": "Su 主张发展可互操作的人工智能生态，加强美国本土芯片制造与封装，并投资人才培养。"
+          "en": "Su wanted hardware, software, and AI models from different companies to work together. She also called for stronger U.S. chip manufacturing and packaging, plus investment in skilled workers.",
+          "zh": "苏姿丰主张，让不同公司的硬件、软件和 AI 模型能够配合使用。她还呼吁加强美国本土的芯片制造和封装能力，并投入资源培养人才。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "This is the witness's argument in written testimony. It is not proof that the proposed approach will work or a record of new law.",
+          "zh": "这是证人在书面证词中提出的主张，不能单凭证词证明这些办法一定有效，也不表示已经制定了新法律。"
         },
         "sourceIds": [
           "ai-su"
-        ]
+        ],
+        "takeaway": {
+          "en": "Su wanted compatible products, more U.S. chip production, and skilled workers.",
+          "zh": "苏姿丰主张产品之间能配合使用，同时加强美国芯片生产和人才培养。"
+        }
       },
       {
         "personId": "brad-smith",
         "stance": {
-          "en": "Smith argued that U.S. leadership required workforce skills and broad adoption, alongside exports that balance partner access with security.",
-          "zh": "Smith 认为，美国保持领先需要劳动者技能和广泛应用，也需要在伙伴获取技术与安全要求之间取得平衡的出口政策。"
+          "en": "Smith said U.S. AI leadership required people with the right skills and more widespread use of AI. He also wanted export policy to give partners access to U.S. technology while addressing security risks.",
+          "zh": "史密斯认为，美国要在 AI 领域保持领先，需要让更多人掌握相关技能、实际用上 AI。他也主张在让合作伙伴获得美国技术的同时，处理出口带来的安全风险。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "This is the witness's argument in written testimony. It is not proof that the proposed approach will work or a record of new law.",
+          "zh": "这是证人在书面证词中提出的主张，不能单凭证词证明这些办法一定有效，也不表示已经制定了新法律。"
         },
         "sourceIds": [
           "ai-smith"
-        ]
+        ],
+        "takeaway": {
+          "en": "Smith argued that leadership depends on people using AI, as well as on building it.",
+          "zh": "史密斯认为，保持领先既要开发 AI，也要让人们真正用起来。"
+        }
       }
     ],
     "questions": [
       {
         "text": {
-          "en": "Which compute, energy, data, or permitting constraint most limits our plan, and what measurable milestone would reduce it?",
-          "zh": "计算能力、能源、数据或许可程序中，哪项最限制我们的计划？什么可衡量的里程碑能够缓解这一限制？"
+          "en": "Watch for: do AI investment plans deliver more chips, electricity, and computing capacity?",
+          "zh": "可以继续关注：这些 AI 投资计划，是否真正带来了更多芯片、电力和计算能力？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "Altman described these resources as necessary. A stated need or investment plan is different from a completed project.",
+          "zh": "奥尔特曼把这些资源视为必要条件。提出需求或投资计划，与项目已经建成是两回事。"
         },
         "sourceIds": [
           "ai-altman"
@@ -1395,12 +1714,12 @@
       },
       {
         "text": {
-          "en": "How would we demonstrate interoperability and explain dependence on specific chip, cloud, or software suppliers?",
-          "zh": "我们如何证明互操作性，并解释对特定芯片、云服务或软件供应商的依赖？"
+          "en": "Watch for: can products from different AI suppliers actually work together?",
+          "zh": "可以继续关注：不同厂商的 AI 产品，实际能不能配合使用？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "Su advocated this approach. Concrete products and examples would show how far companies have put it into practice.",
+          "zh": "苏姿丰支持这种做法。具体产品和使用案例，可以帮助读者判断这一主张落实到了哪一步。"
         },
         "sourceIds": [
           "ai-su"
@@ -1408,12 +1727,12 @@
       },
       {
         "text": {
-          "en": "What evidence shows that workforce training and customer adoption produce value while our international expansion addresses security risks?",
-          "zh": "哪些证据能说明员工培训和客户采用产生了价值，同时证明国际扩展计划考虑了安全风险？"
+          "en": "Watch for: who learns to use AI, and what happens to the export proposals?",
+          "zh": "可以继续关注：哪些人学会并用上了 AI？出口方面的主张又有哪些进展？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "Smith treated both wider use and security-aware exports as parts of U.S. leadership. They need separate follow-up.",
+          "zh": "史密斯把广泛使用 AI 和兼顾安全的出口政策，都视为美国保持领先的条件。这两件事需要分别跟进。"
         },
         "sourceIds": [
           "ai-smith"
@@ -1465,30 +1784,101 @@
         },
         "url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/5E6FFBDC-13B0-4BD5-9117-EAF6A1D18B82/Brad%20Smith%20Senate%20Commerce%20Committee%20Written%20Testimony%205.6.pdf",
         "type": "testimony"
+      },
+      {
+        "id": "ai-packaging-explainer",
+        "title": {
+          "en": "NIST — what advanced chip packaging means",
+          "zh": "美国国家标准与技术研究院：什么是先进芯片封装"
+        },
+        "url": "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program",
+        "type": "reference"
       }
     ],
     "limitations": [
       {
-        "en": "Witnesses are those listed for each hearing. Senator entries identify roles named in contemporaneous testimony; they are not a complete attendance roll. Current committee membership is not used to infer attendance.",
-        "zh": "证人为各场听证会官方名单所列人员。参议员条目仅标明同期证词记载的职务，并非完整出席名单；未依据现任委员会名单推断历史出席情况。"
+        "en": "Witnesses are listed on the official hearing page. Senator roles come from testimony written at the time. This is not a complete attendance list.",
+        "zh": "证人姓名来自官方听证会名单，参议员职务来自当时的书面证词。这不是完整的出席名单。"
       },
       {
-        "en": "Summaries report positions and proposals as presented at the hearing date, not current legal requirements or subsequent outcomes.",
-        "zh": "摘要反映听证会当时提出的立场和提案，不代表现行法律要求或之后的结果。"
+        "en": "The summaries describe what was proposed or said at the time, not today's rules or what happened afterward.",
+        "zh": "摘要说明的是当时提出或表达的内容，不代表今天的规则，也不说明后来结果如何。"
       },
       {
-        "en": "Prepared testimony may differ from oral remarks. This brief does not reconstruct the full session or question order.",
-        "zh": "书面证词可能与口头发言不同。本简报不重建全场讨论或提问顺序。"
+        "en": "Written testimony may differ from spoken answers. This page does not recreate the full hearing or the order of questions.",
+        "zh": "书面证词可能与现场回答不同。本页不还原全场讨论，也不还原提问顺序。"
       },
       {
-        "en": "Preparation questions are editorial research prompts, not recorded or predicted questions.",
-        "zh": "准备问题是编辑拟定的研究提示，并非已记录或预测的问题。"
+        "en": "The follow-up prompts are optional suggestions from the editor about what to read next. They are not questions recorded at the hearing or predictions.",
+        "zh": "后续关注提示是编辑给读者的可选阅读建议，不是现场提问记录，也不是对未来的预测。"
       }
     ],
     "shareText": {
-      "en": "A hearing is easier to follow when you know who is at the table. Explore this Senate hearing’s participants, documented connections, and sourced briefing. English + 中文.",
-      "zh": "知道谁在场、代表谁，才能看懂听证会。查看这场参议院听证的关键人物、有来源的关系及中英双语简报。"
-    }
+      "en": "What did OpenAI, AMD, CoreWeave, and Microsoft bring to the Senate's AI hearing? A plain-language guide to chips, electricity, compatible products, and skills. English + 中文.",
+      "zh": "OpenAI、AMD、CoreWeave 和微软在参议院 AI 听证会上谈了什么？从芯片、电力到产品配合使用和人才培养，一起看懂各方主张。中英双语。"
+    },
+    "readerGuide": {
+      "whatHappened": {
+        "en": "The Commerce Committee held a hearing on U.S. AI capabilities, with leaders from OpenAI, AMD, CoreWeave, and Microsoft listed as witnesses.",
+        "zh": "商务委员会举行听证会，讨论美国的 AI 能力。官方证人名单包括 OpenAI、AMD、CoreWeave 和微软的负责人。"
+      },
+      "whyCare": {
+        "en": "The testimony shows what these companies say is needed to develop and use AI: chips, electricity, compatible technology, and skilled people.",
+        "zh": "这些证词说明了企业认为发展和使用 AI 还缺什么：芯片、电力、能配合使用的技术，以及掌握相关技能的人。"
+      },
+      "whatChanged": {
+        "en": "The hearing put company proposals on the public record. The cited testimony does not itself show that Congress funded a project, passed a law, or that an investment was completed.",
+        "zh": "听证会留下了企业公开提出的建议。证词本身不能证明国会已经拨款、通过法律，或某个投资项目已经建成。"
+      },
+      "sourceIds": [
+        "ai-hearing",
+        "ai-altman",
+        "ai-su",
+        "ai-smith"
+      ]
+    },
+    "terms": [
+      {
+        "term": {
+          "en": "Compute",
+          "zh": "算力"
+        },
+        "meaning": {
+          "en": "The computing resources used to train an AI model or run it when someone uses it, supplied by chips and computers.",
+          "zh": "训练 AI 模型，或让模型回答问题、完成任务时需要的计算资源，由芯片和计算机提供。"
+        },
+        "sourceIds": [
+          "ai-altman"
+        ]
+      },
+      {
+        "term": {
+          "en": "Interoperability",
+          "zh": "互操作性"
+        },
+        "meaning": {
+          "en": "Products from different suppliers can work together—for example, one company's AI software can work with another company's hardware.",
+          "zh": "不同厂商的产品能够配合使用。例如，一家公司的 AI 软件可以与另一家公司的硬件一起工作。"
+        },
+        "sourceIds": [
+          "ai-su"
+        ]
+      },
+      {
+        "term": {
+          "en": "Advanced packaging",
+          "zh": "先进封装"
+        },
+        "meaning": {
+          "en": "Connecting and assembling several chips very closely so they work together as a system. It is part of making usable computing hardware.",
+          "zh": "把多个芯片紧密连接、组装，让它们作为一个系统共同工作。这是制造可用计算硬件的一部分。"
+        },
+        "sourceIds": [
+          "ai-packaging-explainer",
+          "ai-su"
+        ]
+      }
+    ]
   },
   {
     "id": "banking-digital-assets-2025-02-26",
@@ -1502,11 +1892,11 @@
     },
     "title": {
       "en": "Exploring Bipartisan Legislative Frameworks for Digital Assets",
-      "zh": "探索数字资产的两党立法框架"
+      "zh": "讨论两党如何为数字资产制定法律"
     },
     "shortTitle": {
-      "en": "Stablecoins & digital-asset rules",
-      "zh": "稳定币与数字资产规则"
+      "en": "Rules for stablecoins and crypto trading",
+      "zh": "稳定币和加密资产交易该怎么管"
     },
     "topics": [
       {
@@ -1517,17 +1907,19 @@
     "featured": false,
     "briefKind": "testimony",
     "summary": {
-      "en": "The Digital Assets Subcommittee considered legislative approaches to stablecoins and crypto markets. The GENIUS Act was discussed as a proposal at this February 2025 hearing.",
-      "zh": "数字资产小组委员会讨论了稳定币和加密资产市场的立法路径。在这场 2025 年 2 月听证会中，GENIUS 法案仍以立法提案的形式接受讨论。"
+      "en": "The Digital Assets Subcommittee discussed rules for stablecoins and crypto trading. Witnesses addressed how people could get their money back, how issuers and exchanges should be supervised, and who should enforce the rules. At this February 2025 hearing, the GENIUS Act was a proposal.",
+      "zh": "数字资产小组委员会讨论稳定币和加密资产交易该怎么管。证人关注的是：用户能否拿回钱，发行方和交易平台应怎样接受监管，以及由谁执法。在这场2025年2月的听证会上，《GENIUS 法案》当时仍是提案。"
     },
     "summarySourceIds": [
       "digital-hearing",
-      "digital-massad"
+      "digital-massad",
+      "digital-massari",
+      "digital-jachym"
     ],
     "committeeContext": {
       "text": {
-        "en": "This was a Digital Assets Subcommittee hearing under Senate Banking. Its stated task was to examine bipartisan legislative frameworks for digital assets.",
-        "zh": "这是参议院银行委员会下属数字资产小组委员会的听证会，公布的议题是审议数字资产的两党立法框架。"
+        "en": "This subcommittee sits within the Senate Banking Committee. It held the hearing to consider how both parties could write rules for digital assets.",
+        "zh": "数字资产小组委员会隶属于参议院银行委员会。这场听证会讨论的是，两党如何合作为数字资产制定法律。"
       },
       "sourceIds": [
         "digital-hearing"
@@ -1544,10 +1936,17 @@
           "zh": "小组委员会主席"
         },
         "detail": {
-          "en": "Contemporaneous prepared testimony names this senator as subcommittee chair. This establishes the role, not attendance or a spoken position.",
-          "zh": "同期书面证词称其为小组委员会主席。这可证明该职务，但不能证明其出席或现场表态。"
+          "en": "Massad's written testimony names Lummis as chair. That establishes the role, not whether she attended or what she said.",
+          "zh": "Massad 的书面证词称卢米斯为主席。这能证明她的职务，不能单凭这一点确认她是否到场或说了什么。"
         },
         "sourceIds": [
+          "digital-massad"
+        ],
+        "intro": {
+          "en": "The Digital Assets Subcommittee chair at the time, named in Massad's written testimony. This identifies her committee role.",
+          "zh": "当时的数字资产小组委员会主席，是该小组委员会负责人。Massad 的书面证词确认了这一职务。"
+        },
+        "introSourceIds": [
           "digital-massad"
         ]
       },
@@ -1558,13 +1957,20 @@
         "kind": "senator",
         "role": {
           "en": "Subcommittee ranking member",
-          "zh": "小组委员会少数党首席成员"
+          "zh": "小组委员会少数党首席委员"
         },
         "detail": {
-          "en": "Contemporaneous prepared testimony names this senator as subcommittee ranking member. This establishes the role, not attendance or a spoken position.",
-          "zh": "同期书面证词称其为小组委员会少数党首席成员。这可证明该职务，但不能证明其出席或现场表态。"
+          "en": "Massad's written testimony names Gallego as ranking member. That establishes the role, not whether he attended or what he said.",
+          "zh": "Massad 的书面证词称加列戈为少数党首席委员。这能证明他的职务，不能单凭这一点确认他是否到场或说了什么。"
         },
         "sourceIds": [
+          "digital-massad"
+        ],
+        "intro": {
+          "en": "The subcommittee's lead minority-party member at the time, named in Massad's written testimony.",
+          "zh": "当时少数党在该小组委员会中的负责人。Massad 的书面证词确认了这一职务。"
+        },
+        "introSourceIds": [
           "digital-massad"
         ]
       },
@@ -1574,13 +1980,20 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Partner",
-          "zh": "列明证人 · 合伙人"
+          "zh": "官方名单所列证人 · 合伙人"
         },
         "detail": {
-          "en": "Lewis Cohen is listed as Partner at Cahill Gordon & Reindel LLP for this hearing.",
-          "zh": "官方听证会页面列明 Lewis Cohen 以 Cahill Gordon & Reindel LLP 的合伙人身份作证。"
+          "en": "The hearing page lists Cohen as a partner at Cahill Gordon & Reindel LLP.",
+          "zh": "听证会页面注明，Cohen 是 Cahill Gordon & Reindel 律师事务所合伙人。"
         },
         "sourceIds": [
+          "digital-hearing"
+        ],
+        "intro": {
+          "en": "A partner at Cahill Gordon & Reindel LLP, listed as a witness for the discussion of digital-asset legislation.",
+          "zh": "Cahill Gordon & Reindel 律师事务所合伙人，列为这场讨论数字资产立法的听证会证人。"
+        },
+        "introSourceIds": [
           "digital-hearing"
         ]
       },
@@ -1590,14 +2003,22 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Deputy General Counsel and Global Head of Policy & Government Relations",
-          "zh": "列明证人 · 副总法律顾问兼全球政策与政府关系主管"
+          "zh": "官方名单所列证人 · 副总法律顾问兼全球政策与政府关系主管"
         },
         "detail": {
-          "en": "Jonathan Jachym is listed as Deputy General Counsel and Global Head of Policy & Government Relations at Kraken Digital Asset Exchange for this hearing.",
-          "zh": "官方听证会页面列明 Jonathan Jachym 以 Kraken 数字资产交易所 的副总法律顾问兼全球政策与政府关系主管身份作证。"
+          "en": "The hearing page lists Jachym as Kraken's Deputy General Counsel and Global Head of Policy & Government Relations.",
+          "zh": "听证会页面注明，Jachym 是 Kraken 副总法律顾问兼全球政策与政府关系主管。"
         },
         "sourceIds": [
           "digital-hearing"
+        ],
+        "intro": {
+          "en": "Kraken's deputy general counsel and head of global policy and government relations, listed to give a trading platform's perspective.",
+          "zh": "Kraken 的副总法律顾问兼全球政策与政府关系主管，列为本场证人，从交易平台角度提出意见。"
+        },
+        "introSourceIds": [
+          "digital-hearing",
+          "digital-jachym"
         ]
       },
       {
@@ -1606,14 +2027,22 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Chief Legal Officer",
-          "zh": "列明证人 · 首席法务官"
+          "zh": "官方名单所列证人 · 首席法务官"
         },
         "detail": {
-          "en": "Jai Massari is listed as Chief Legal Officer at Lightspark for this hearing.",
-          "zh": "官方听证会页面列明 Jai Massari 以 Lightspark 的首席法务官身份作证。"
+          "en": "The hearing page lists Massari as Lightspark's Chief Legal Officer.",
+          "zh": "听证会页面注明，Massari 是 Lightspark 首席法务官，即负责法律事务的高管。"
         },
         "sourceIds": [
           "digital-hearing"
+        ],
+        "intro": {
+          "en": "Lightspark's chief legal officer, listed as a witness. Her written statement says the views are her own.",
+          "zh": "Lightspark 首席法务官，列为本场证人。她在书面证词中明确说明，内容代表个人观点。"
+        },
+        "introSourceIds": [
+          "digital-hearing",
+          "digital-massari"
         ]
       },
       {
@@ -1622,14 +2051,22 @@
         "kind": "witness",
         "role": {
           "en": "Listed witness · Research Fellow and Director of Digital Assets Policy Project",
-          "zh": "列明证人 · 研究员兼数字资产政策项目主任"
+          "zh": "官方名单所列证人 · 研究员兼数字资产政策项目主任"
         },
         "detail": {
-          "en": "Timothy Massad is listed as Research Fellow and Director of Digital Assets Policy Project at Kennedy School of Government, Harvard University for this hearing.",
-          "zh": "官方听证会页面列明 Timothy Massad 以 哈佛大学肯尼迪政府学院 的研究员兼数字资产政策项目主任身份作证。"
+          "en": "The hearing page lists Massad as a research fellow and Director of the Digital Assets Policy Project at Harvard Kennedy School.",
+          "zh": "听证会页面注明，Massad 是哈佛大学肯尼迪政府学院研究员、数字资产政策项目主任。"
         },
         "sourceIds": [
           "digital-hearing"
+        ],
+        "intro": {
+          "en": "A Harvard Kennedy School researcher who directs its Digital Assets Policy Project, listed to discuss regulatory safeguards.",
+          "zh": "哈佛大学肯尼迪政府学院研究员、数字资产政策项目主任，列为本场证人，讨论监管应提供哪些保护。"
+        },
+        "introSourceIds": [
+          "digital-hearing",
+          "digital-massad"
         ]
       }
     ],
@@ -1680,7 +2117,7 @@
         "to": "committee",
         "label": {
           "en": "Subcommittee ranking member",
-          "zh": "小组委员会少数党首席成员"
+          "zh": "小组委员会少数党首席委员"
         },
         "sourceIds": [
           "digital-massad"
@@ -1691,7 +2128,7 @@
         "to": "lewis-cohen",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "digital-hearing"
@@ -1713,7 +2150,7 @@
         "to": "jonathan-jachym",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "digital-hearing"
@@ -1735,7 +2172,7 @@
         "to": "jai-massari",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "digital-hearing"
@@ -1757,7 +2194,7 @@
         "to": "timothy-massad",
         "label": {
           "en": "Listed witness",
-          "zh": "列明证人"
+          "zh": "官方名单所列证人"
         },
         "sourceIds": [
           "digital-hearing"
@@ -1778,12 +2215,12 @@
     "takeaways": [
       {
         "title": {
-          "en": "Payments need infrastructure",
-          "zh": "支付需要基础设施"
+          "en": "Can people use stablecoins with confidence?",
+          "zh": "用户能放心用稳定币付款吗？"
         },
         "body": {
-          "en": "Massari argued that mainstream stablecoin payments need dependable legal protections, operational infrastructure, and rules tailored to issuers.",
-          "zh": "Massari 认为，稳定币要成为主流支付方式，需要可靠的法律保障、运营基础设施，以及针对发行人的监管规则。"
+          "en": "Massari argued that stablecoin payments need legal protection, reliable payment systems, and rules suited to the companies issuing the coins.",
+          "zh": "Massari 认为，稳定币要用于日常支付，需要法律保护、可靠的支付系统，以及适合发行方的监管要求。"
         },
         "sourceIds": [
           "digital-massari"
@@ -1791,12 +2228,12 @@
       },
       {
         "title": {
-          "en": "Define the safeguards",
-          "zh": "明确保障措施"
+          "en": "What happens when people want their money back?",
+          "zh": "用户要换回钱时怎么办？"
         },
         "body": {
-          "en": "Massad emphasized reserves, capital, liquidity, and failure-resolution safeguards; he also highlighted financial-crime controls and federal–state responsibilities.",
-          "zh": "Massad 强调储备、资本、流动性和机构失败处置保障，并关注金融犯罪防控及联邦与州之间的职责分配。"
+          "en": "Massad focused on assets backing the coins, money available for repayments, and what happens if an issuer fails. He also called for financial-crime controls.",
+          "zh": "Massad 关注币背后有没有足够资产、用户要兑回钱时能否及时支付，以及发行方倒闭后怎么办。他也强调防范金融犯罪。"
         },
         "sourceIds": [
           "digital-massad"
@@ -1804,12 +2241,12 @@
       },
       {
         "title": {
-          "en": "Separate different activities",
-          "zh": "区分不同业务活动"
+          "en": "Which businesses should register with regulators?",
+          "zh": "哪些经营者应登记并接受监管？"
         },
         "body": {
-          "en": "Jachym sought a clear registration path for centralized trading intermediaries, with customer protections and a distinct approach for decentralized protocols.",
-          "zh": "Jachym 主张为中心化交易中介建立明确的注册路径和客户保护措施，并对去中心化协议采取不同的监管方式。"
+          "en": "Jachym wanted clear registration rules for company-run trading platforms and a different approach for services run through decentralized programs.",
+          "zh": "Jachym 希望明确公司经营的交易平台怎样登记、接受监管。对于不由单一公司运营、依靠链上程序运行的服务，他主张另定办法。"
         },
         "sourceIds": [
           "digital-jachym"
@@ -1820,55 +2257,67 @@
       {
         "personId": "jai-massari",
         "stance": {
-          "en": "Massari argued that mainstream stablecoin payments need dependable legal protections, operational infrastructure, and rules tailored to issuers.",
-          "zh": "Massari 认为，稳定币要成为主流支付方式，需要可靠的法律保障、运营基础设施，以及针对发行人的监管规则。"
+          "en": "Massari said stablecoins would need reliable legal protection and payment systems to become widely used for payments. She wanted rules designed for stablecoin issuers.",
+          "zh": "Massari 认为，稳定币要成为广泛使用的支付方式，需要可靠的法律保护和支付系统。她主张为稳定币发行方制定适合其业务的规则。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "Her written statement says these are her own views, not Lightspark's. They are proposals at the hearing date, not a description of today's law.",
+          "zh": "她的书面证词说明，这些是个人观点，不代表 Lightspark。它们是听证会当时提出的建议，不能直接当作今天的法律。"
         },
         "sourceIds": [
           "digital-massari"
-        ]
+        ],
+        "takeaway": {
+          "en": "Massari wanted stablecoin payments to come with dependable legal and practical protections.",
+          "zh": "Massari 主张，稳定币支付既要有法律保护，也要有可靠的实际运作安排。"
+        }
       },
       {
         "personId": "timothy-massad",
         "stance": {
-          "en": "Massad emphasized reserves, capital, liquidity, and failure-resolution safeguards; he also highlighted financial-crime controls and federal–state responsibilities.",
-          "zh": "Massad 强调储备、资本、流动性和机构失败处置保障，并关注金融犯罪防控及联邦与州之间的职责分配。"
+          "en": "Massad wanted issuers to hold enough backing assets and financial buffers, be able to meet redemptions, and have a plan for failure. He also emphasized preventing financial crime and clearly dividing responsibilities between federal and state authorities.",
+          "zh": "Massad 关注发行方是否有足够资产和资本承担亏损，用户要兑回钱时能否及时支付，以及发行方倒闭后怎样处理。他还强调防范金融犯罪，并明确联邦政府和各州分别负责什么。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "These are Massad's recommendations in written testimony, not proof that a particular stablecoin is safe or a statement of today's law.",
+          "zh": "这是 Massad 在书面证词中的建议，不能证明某种稳定币安全，也不能直接当作今天的法律。"
         },
         "sourceIds": [
           "digital-massad"
-        ]
+        ],
+        "takeaway": {
+          "en": "Massad called for safeguards so users could get their money back if an issuer failed.",
+          "zh": "Massad 要求设置保护办法，让发行方出问题时，用户也能拿回钱。"
+        }
       },
       {
         "personId": "jonathan-jachym",
         "stance": {
-          "en": "Jachym sought a clear registration path for centralized trading intermediaries, with customer protections and a distinct approach for decentralized protocols.",
-          "zh": "Jachym 主张为中心化交易中介建立明确的注册路径和客户保护措施，并对去中心化协议采取不同的监管方式。"
+          "en": "Jachym wanted a clear way for company-run crypto trading platforms to register and be supervised, with customer protections. He argued for different rules for decentralized services run through blockchain programs rather than a single operator.",
+          "zh": "Jachym 主张明确公司经营的加密资产交易平台怎样登记、接受监管，并保护客户。他认为，不由单一运营者控制、依靠区块链程序运行的服务，应采用不同规则。"
         },
         "caveat": {
-          "en": "Position in prepared testimony at the hearing date. It is not an independent finding or a statement of current law.",
-          "zh": "这是听证当日书面证词中的表述，并非独立事实认定，也不代表现行法律。"
+          "en": "This is his policy argument in written testimony. It does not establish that any particular platform is safe or qualifies as decentralized.",
+          "zh": "这是他在书面证词中的政策主张，不能据此认定某个平台安全，或认定某项服务确实属于去中心化。"
         },
         "sourceIds": [
           "digital-jachym"
-        ]
+        ],
+        "takeaway": {
+          "en": "Jachym wanted clear rules for trading platforms and different treatment for decentralized services.",
+          "zh": "Jachym 主张明确交易平台的规则，并区别对待去中心化服务。"
+        }
       }
     ],
     "questions": [
       {
         "text": {
-          "en": "What evidence would show that customers can redeem promptly during stress, and who bears operational and liquidity risks?",
-          "zh": "哪些证据能证明客户在压力情境下仍可及时赎回？运营风险与流动性风险分别由谁承担？"
+          "en": "Watch for: do later rules say how quickly users can exchange stablecoins for money?",
+          "zh": "可以继续关注：后续规则是否说清楚，用户多久能把稳定币换回钱？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "The witnesses treated repayment as a central protection. The details matter when many people want their money back at once.",
+          "zh": "证人把兑回资金视为重要保护。如果很多人同时要换回钱，具体安排就很关键。"
         },
         "sourceIds": [
           "digital-massari",
@@ -1877,12 +2326,12 @@
       },
       {
         "text": {
-          "en": "How would our reserve, custody, financial-crime, and incident-response controls work across issuers, intermediaries, and jurisdictions?",
-          "zh": "我们的储备、托管、金融犯罪防控和事件响应措施，如何跨发行人、中介及司法辖区运作？"
+          "en": "Watch for: who must protect the backing assets, and who steps in if the issuer fails?",
+          "zh": "可以继续关注：谁负责保管币背后的资产？发行方倒闭后，又由谁处理？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "Massad called for clear safeguards and a clear split of federal and state responsibilities.",
+          "zh": "Massad 主张把保护办法说清楚，也把联邦政府和各州的职责分清楚。"
         },
         "sourceIds": [
           "digital-massad"
@@ -1890,12 +2339,12 @@
       },
       {
         "text": {
-          "en": "Which activities in our model are centrally controlled, and what evidence supports a different treatment for any decentralized component?",
-          "zh": "我们的业务模式中哪些活动受到中心化控制？哪些证据支持对去中心化部分采取不同处理方式？"
+          "en": "Watch for: which services do later rules treat as company-run platforms?",
+          "zh": "可以继续关注：后续规则把哪些服务认定为公司经营的交易平台？"
         },
         "why": {
-          "en": "Prepare evidence, identify the accountable owner, and distinguish the historical proposal from today’s requirements.",
-          "zh": "准备证据、明确责任人，并区分历史提案与当前要求。"
+          "en": "Jachym wanted different treatment for decentralized services. The final wording would show where lawmakers draw that line.",
+          "zh": "Jachym 主张对去中心化服务采用不同办法。最终法律怎样写，才能说明立法者如何划分两类服务。"
         },
         "sourceIds": [
           "digital-jachym"
@@ -1951,25 +2400,101 @@
     ],
     "limitations": [
       {
-        "en": "Witnesses are those listed for each hearing. Senator entries identify roles named in contemporaneous testimony; they are not a complete attendance roll. Current committee membership is not used to infer attendance.",
-        "zh": "证人为各场听证会官方名单所列人员。参议员条目仅标明同期证词记载的职务，并非完整出席名单；未依据现任委员会名单推断历史出席情况。"
+        "en": "Witnesses are listed on the official hearing page. Senator roles come from testimony written at the time. This is not a complete attendance list.",
+        "zh": "证人姓名来自官方听证会名单，参议员职务来自当时的书面证词。这不是完整的出席名单。"
       },
       {
-        "en": "Summaries report positions and proposals as presented at the hearing date, not current legal requirements or subsequent outcomes.",
-        "zh": "摘要反映听证会当时提出的立场和提案，不代表现行法律要求或之后的结果。"
+        "en": "The summaries describe what was proposed or said at the time, not today's rules or what happened afterward.",
+        "zh": "摘要说明的是当时提出或表达的内容，不代表今天的规则，也不说明后来结果如何。"
       },
       {
-        "en": "Prepared testimony may differ from oral remarks. This brief does not reconstruct the full session or question order.",
-        "zh": "书面证词可能与口头发言不同。本简报不重建全场讨论或提问顺序。"
+        "en": "Written testimony may differ from spoken answers. This page does not recreate the full hearing or the order of questions.",
+        "zh": "书面证词可能与现场回答不同。本页不还原全场讨论，也不还原提问顺序。"
       },
       {
-        "en": "Preparation questions are editorial research prompts, not recorded or predicted questions.",
-        "zh": "准备问题是编辑拟定的研究提示，并非已记录或预测的问题。"
+        "en": "The follow-up prompts are optional suggestions from the editor about what to read next. They are not questions recorded at the hearing or predictions.",
+        "zh": "后续关注提示是编辑给读者的可选阅读建议，不是现场提问记录，也不是对未来的预测。"
       }
     ],
     "shareText": {
-      "en": "A hearing is easier to follow when you know who is at the table. Explore this Senate hearing’s participants, documented connections, and sourced briefing. English + 中文.",
-      "zh": "知道谁在场、代表谁，才能看懂听证会。查看这场参议院听证的关键人物、有来源的关系及中英双语简报。"
-    }
+      "en": "Stablecoins: can users get their money back, and who sets the rules? Read the February 2025 Senate hearing in plain English or Chinese, with proposals clearly identified.",
+      "zh": "稳定币用户能否拿回钱？谁来制定规则？用直白语言看懂2025年2月参议院听证会，看清当时哪些仍是立法建议。中英双语。"
+    },
+    "readerGuide": {
+      "whatHappened": {
+        "en": "The Digital Assets Subcommittee heard proposals for stablecoin and crypto-market rules. The written testimony addressed user protection, supervision of issuers and trading platforms, and enforcement.",
+        "zh": "数字资产小组委员会听取了有关稳定币和加密资产市场的立法建议。书面证词涉及用户保护、发行方与交易平台的监管，以及执法。"
+      },
+      "whyCare": {
+        "en": "For someone using a stablecoin or trading platform, the practical questions are simple: can I get my money back, who protects it, and who is responsible if something goes wrong?",
+        "zh": "对使用稳定币或交易平台的人来说，问题很实际：钱能不能拿回来，由谁保护，出了问题谁负责？"
+      },
+      "whatChanged": {
+        "en": "At this February 2025 hearing, the GENIUS Act was discussed as a proposal. The hearing did not itself enact it. This page describes that debate, not the law's later history or today's requirements.",
+        "zh": "在这场2025年2月的听证会上，《GENIUS 法案》当时仍是提案，听证会本身并未把它变成法律。本页记录当时的讨论，不据此说明该法案后来的进展或今天的规定。"
+      },
+      "sourceIds": [
+        "digital-hearing",
+        "digital-massad",
+        "digital-massari",
+        "digital-jachym"
+      ]
+    },
+    "terms": [
+      {
+        "term": {
+          "en": "Stablecoin",
+          "zh": "稳定币"
+        },
+        "meaning": {
+          "en": "A digital token designed to track a currency's value—for example, to stay worth one U.S. dollar. That is a design goal, not a guarantee.",
+          "zh": "一种希望与某种货币保持相同价值的数字代币，例如希望一枚始终值1美元。“稳定”是设计目标，不是保证。"
+        },
+        "sourceIds": [
+          "digital-massari",
+          "digital-massad"
+        ]
+      },
+      {
+        "term": {
+          "en": "Reserves",
+          "zh": "储备资产"
+        },
+        "meaning": {
+          "en": "Assets held to back the coins and help pay users who exchange them for money, such as cash or government debt. The asset choices matter.",
+          "zh": "用来支持稳定币价值、支付用户兑回资金的资产，例如现金或国债。储备里具体放了什么，会影响其安全性。"
+        },
+        "sourceIds": [
+          "digital-massad"
+        ]
+      },
+      {
+        "term": {
+          "en": "Redemption",
+          "zh": "赎回"
+        },
+        "meaning": {
+          "en": "Exchanging stablecoins for the currency they represent, such as dollars. The hearing asked what would make that process reliable.",
+          "zh": "把稳定币换回它对应的货币，例如美元。本场讨论关注怎样保障用户能可靠地兑回钱。"
+        },
+        "sourceIds": [
+          "digital-massari",
+          "digital-massad"
+        ]
+      },
+      {
+        "term": {
+          "en": "Centralized trading platform",
+          "zh": "中心化交易平台"
+        },
+        "meaning": {
+          "en": "A platform run by a company that handles customers' trades and may hold their assets. Jachym discussed how such operators should register and be supervised.",
+          "zh": "由一家公司运营、处理客户交易，并可能保管客户资产的平台。Jachym 讨论的是，这类经营者应怎样登记并接受监管。"
+        },
+        "sourceIds": [
+          "digital-jachym"
+        ]
+      }
+    ]
   }
 ]

@@ -1,36 +1,185 @@
 {
   "reviewedAt": "2026-12-04",
   "sources": [
-    { "id": "genius-law", "title": { "en": "GovInfo: Public Law 119-27 and legislative history", "zh": "GovInfo：第119-27号公法及立法历程" }, "url": "https://www.govinfo.gov/app/details/PLAW-119publ27" },
-    { "id": "genius-house", "title": { "en": "House Clerk: July 17, 2025 roll call 200", "zh": "众议院书记官：2025年7月17日第200号唱名表决" }, "url": "https://clerk.house.gov/Votes/2025200?VoteType=YEA-AND-NAY" },
-    { "id": "loper-opinion", "title": { "en": "Supreme Court: Loper Bright opinion, June 28, 2024", "zh": "最高法院：Loper Bright案判决，2024年6月28日" }, "url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf" },
-    { "id": "branches", "title": { "en": "House: The branches of government", "zh": "众议院：政府的三个权力分支" }, "url": "https://www.house.gov/the-house-explained/branches-of-government" },
-    { "id": "law-process", "title": { "en": "USA.gov: How laws are made", "zh": "USA.gov：法律如何制定" }, "url": "https://www.usa.gov/how-laws-are-made" }
+    {
+      "id": "genius-law",
+      "title": {
+        "en": "GovInfo: Public Law 119-27 and legislative history",
+        "zh": "GovInfo：第119-27号公法及立法历程"
+      },
+      "url": "https://www.govinfo.gov/app/details/PLAW-119publ27"
+    },
+    {
+      "id": "genius-house",
+      "title": {
+        "en": "House Clerk: July 17, 2025 roll call 200",
+        "zh": "众议院书记官：2025年7月17日第200号记名表决"
+      },
+      "url": "https://clerk.house.gov/Votes/2025200?VoteType=YEA-AND-NAY"
+    },
+    {
+      "id": "loper-opinion",
+      "title": {
+        "en": "Supreme Court: Loper Bright opinion, June 28, 2024",
+        "zh": "最高法院：Loper Bright案判决，2024年6月28日"
+      },
+      "url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
+    },
+    {
+      "id": "branches",
+      "title": {
+        "en": "House: The branches of government",
+        "zh": "众议院：政府怎样分为立法、行政和司法三部分"
+      },
+      "url": "https://www.house.gov/the-house-explained/branches-of-government"
+    },
+    {
+      "id": "law-process",
+      "title": {
+        "en": "USA.gov: How laws are made",
+        "zh": "USA.gov：法律如何制定"
+      },
+      "url": "https://www.usa.gov/how-laws-are-made"
+    }
   ],
   "events": [
     {
-      "id": "genius-act-2025", "date": "2025-07-18", "kind": "law", "branches": ["congress", "executive"],
-      "title": { "en": "When a stablecoin bill became a law", "zh": "稳定币法案，何时才算成为法律？" },
-      "dek": { "en": "The GENIUS Act shows why a hearing, a chamber vote, and a signed law are three different milestones.", "zh": "GENIUS法案说明：听证、一院表决、总统签署，是三个不同的节点。" },
-      "sections": [
-        { "title": { "en": "The event: an enacted law", "zh": "发生了什么：法律正式通过" }, "body": { "en": "The GENIUS Act became Public Law 119-27 on July 18, 2025. Its subject is the regulation of payment stablecoins. GovInfo’s legislative history records Senate passage on June 17 and House passage on July 17. The approval date marks a different status from a proposal or a committee hearing.", "zh": "GENIUS法案于2025年7月18日成为第119-27号公法，主题为支付型稳定币监管。GovInfo的立法历程记载，参议院于6月17日通过，众议院于7月17日通过。批准日期对应的法律状态，与提案或委员会听证不同。" }, "sourceIds": ["genius-law"] },
-        { "title": { "en": "Who acted: two chambers and the President", "zh": "谁采取行动：国会两院与总统" }, "body": { "en": "The House’s July 17 vote was 308 in favor and 122 against, with two not voting. The Clerk labels it a vote on passage. A chamber vote tells you what that chamber did; the later public-law record tells you the bill was enacted. These records answer different questions, so keep both beside the headline.", "zh": "众议院7月17日表决为308票赞成、122票反对，2人未投票。书记官将其列为通过法案的表决。一院的表决记录说明这一院做了什么；之后的公法记录则说明法案已成为法律。两种资料回答不同问题，读标题时应一起核对。" }, "sourceIds": ["genius-house", "genius-law"] },
-        { "title": { "en": "The reading habit to keep", "zh": "值得保留的阅读习惯" }, "body": { "en": "Ask which document a headline describes: a proposal, committee action, passage in one chamber, or an enacted law. For a law, then look at its own effective-date and implementation provisions. Passing a bill and applying every provision are not necessarily the same moment. This is an institutional example, not a guide to a business’s regulatory obligations.", "zh": "先问标题说的是哪种文件：提案、委员会行动、一院通过，还是已经颁布的法律？如果已成为法律，再查看其生效日期与执行条款。通过法案和开始实施全部条款，未必发生在同一时刻。这里用于说明制度流程，并非企业监管义务指南。" }, "sourceIds": ["law-process", "genius-law"] }
+      "id": "genius-act-2025",
+      "date": "2025-07-18",
+      "kind": "law",
+      "branches": [
+        "congress",
+        "executive"
       ],
-      "notMeans": { "en": "A hearing on digital assets is not itself a stablecoin law. Nor does the enactment date alone establish the current implementation status of every requirement.", "zh": "数字资产听证会本身不是稳定币法律。也不能只凭颁布日期，就确定每项要求当前的实施状态。" },
-      "relatedHearingId": "banking-digital-assets-2025-02-26", "sourceIds": ["genius-law", "genius-house", "law-process"]
+      "title": {
+        "en": "When a stablecoin bill became a law",
+        "zh": "稳定币法案怎样成为法律"
+      },
+      "dek": {
+        "en": "The GENIUS Act shows why a hearing, a chamber vote, and a signed law are three different milestones.",
+        "zh": "从 GENIUS 法案可以看出：开过听证会、一院投票通过、总统签署，是三件不同的事。"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "The event: an enacted law",
+            "zh": "2025年7月18日，法案成为法律"
+          },
+          "body": {
+            "en": "The GENIUS Act became Public Law 119-27 on July 18, 2025. Its subject is the regulation of payment stablecoins. GovInfo’s legislative history records Senate passage on June 17 and House passage on July 17. The approval date marks a different status from a proposal or a committee hearing.",
+            "zh": "GENIUS 法案管的是支付型稳定币，也就是一类用于支付的数字资产。它于2025年7月18日成为第119-27号公法。GovInfo 的立法记录显示，参议院先在6月17日通过，众议院再于7月17日通过。到7月18日获批时，它才从法案变成了法律，已经不只是一个提案或听证会讨论的议题。"
+          },
+          "sourceIds": [
+            "genius-law"
+          ]
+        },
+        {
+          "title": {
+            "en": "Who acted: two chambers and the President",
+            "zh": "看清两院和总统各做了什么"
+          },
+          "body": {
+            "en": "The House’s July 17 vote was 308 in favor and 122 against, with two not voting. The Clerk labels it a vote on passage. A chamber vote tells you what that chamber did; the later public-law record tells you the bill was enacted. These records answer different questions, so keep both beside the headline.",
+            "zh": "众议院7月17日的投票结果是308票赞成、122票反对，2人未投票。众议院书记官的记录写明，这次投票决定是否通过法案。它能告诉我们众议院做了什么。之后的公法记录则能确认，法案已经成为法律。读新闻标题时，把这两份记录放在一起看，才能分清进度。"
+          },
+          "sourceIds": [
+            "genius-house",
+            "genius-law"
+          ]
+        },
+        {
+          "title": {
+            "en": "The reading habit to keep",
+            "zh": "读新闻时，先确认走到了哪一步"
+          },
+          "body": {
+            "en": "Ask which document a headline describes: a proposal, committee action, passage in one chamber, or an enacted law. For a law, then look at its own effective-date and implementation provisions. Passing a bill and applying every provision are not necessarily the same moment. This is an institutional example, not a guide to a business’s regulatory obligations.",
+            "zh": "先问新闻说的是提出法案、委员会处理法案、一院通过，还是已经成为法律。如果已经成为法律，再看各条规定从哪天生效、执行前还要做什么。立法完成，不等于所有规定当天就开始适用。这个例子用来说明美国怎样立法，不是教企业如何满足监管要求。"
+          },
+          "sourceIds": [
+            "law-process",
+            "genius-law"
+          ]
+        }
+      ],
+      "notMeans": {
+        "en": "A hearing on digital assets is not itself a stablecoin law. Nor does the enactment date alone establish the current implementation status of every requirement.",
+        "zh": "开一场数字资产听证会，不会直接产生一部稳定币法律。知道法律哪天获批，也还不能确定每一条规定现在执行到了哪一步。"
+      },
+      "relatedHearingId": "banking-digital-assets-2025-02-26",
+      "sourceIds": [
+        "genius-law",
+        "genius-house",
+        "law-process"
+      ]
     },
     {
-      "id": "loper-bright-2024", "date": "2024-06-28", "kind": "court", "branches": ["court", "executive", "congress"],
-      "title": { "en": "When the Court redrew a rule for reviewing agencies", "zh": "最高法院如何改变审查行政机构的规则？" },
-      "dek": { "en": "Loper Bright is a concrete example of courts examining the legal limits of executive agencies.", "zh": "Loper Bright案，是法院审查行政机构法律权限边界的具体例子。" },
-      "sections": [
-        { "title": { "en": "What the Court decided", "zh": "最高法院作出了什么决定" }, "body": { "en": "On June 28, 2024, the Supreme Court overruled Chevron in Loper Bright. Courts must exercise independent judgment about whether an agency acted within its statutory authority. They cannot defer to an agency’s interpretation merely because a statute is ambiguous.", "zh": "2024年6月28日，最高法院在Loper Bright案中推翻Chevron规则。法院应独立判断行政机构是否在法律授予的权限内行事，不能仅因法律含义模糊，就迁就行政机构的解释。" }, "sourceIds": ["loper-opinion"] },
-        { "title": { "en": "Why all three branches appear in this story", "zh": "为什么这件事涉及三个权力分支" }, "body": { "en": "Congress writes statutes; executive agencies carry out their responsibilities under those statutes; courts resolve legal disputes about their meaning and limits. The case illustrates judicial review of agency action. It does not make courts the managers of every federal program.", "zh": "国会制定成文法，行政机构依照法律履行职责，法院裁决有关法律含义与权限边界的争议。该案体现了对行政行为的司法审查，并不意味着法院成为每个联邦项目的管理者。" }, "sourceIds": ["branches", "loper-opinion"] },
-        { "title": { "en": "Separate the holding from a sweeping headline", "zh": "把判决结论与夸大的标题分开" }, "body": { "en": "The opinion says courts must respect lawful delegations of authority to agencies. It also says overruling Chevron does not itself call earlier cases into question merely because they used that framework. The lower-court judgments were vacated and the cases sent back for further proceedings.", "zh": "判决指出，法院应尊重法律对行政机构的合法授权。同时，推翻Chevron本身，并不会仅因以前的案件使用过该框架，就否定那些判决。最高法院撤销了下级法院判决，并将案件发回继续审理。" }, "sourceIds": ["loper-opinion"] }
+      "id": "loper-bright-2024",
+      "date": "2024-06-28",
+      "kind": "court",
+      "branches": [
+        "court",
+        "executive",
+        "congress"
       ],
-      "notMeans": { "en": "The decision did not abolish federal agencies or automatically erase all existing regulations. Read the actual holding and procedural result before inferring a broader policy outcome.", "zh": "该判决没有废除联邦行政机构，也没有自动撤销所有现行法规。推断更广泛的政策结果前，先读具体判决结论与程序结果。" },
-      "sourceIds": ["loper-opinion", "branches"]
+      "title": {
+        "en": "When the Court redrew a rule for reviewing agencies",
+        "zh": "Loper Bright 案：法院怎样判断行政机构有没有越权"
+      },
+      "dek": {
+        "en": "Loper Bright is a concrete example of courts examining the legal limits of executive agencies.",
+        "zh": "法律含义不清时，法院应该怎样对待行政机构的解释？Loper Bright 案改变了处理这个问题的一项规则。"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "What the Court decided",
+            "zh": "最高法院改变了什么规则"
+          },
+          "body": {
+            "en": "On June 28, 2024, the Supreme Court overruled Chevron in Loper Bright. Courts must exercise independent judgment about whether an agency acted within its statutory authority. They cannot defer to an agency’s interpretation merely because a statute is ambiguous.",
+            "zh": "2024年6月28日，最高法院在 Loper Bright 案中推翻了 Chevron 判例确立的规则。法院必须自己判断，行政机构做的事有没有超出法律允许的范围。法院不能只因法律有歧义，就直接接受行政机构的解释。"
+          },
+          "sourceIds": [
+            "loper-opinion"
+          ]
+        },
+        {
+          "title": {
+            "en": "Why all three branches appear in this story",
+            "zh": "国会、行政机构和法院分别做什么"
+          },
+          "body": {
+            "en": "Congress writes statutes; executive agencies carry out their responsibilities under those statutes; courts resolve legal disputes about their meaning and limits. The case illustrates judicial review of agency action. It does not make courts the managers of every federal program.",
+            "zh": "国会制定法律，行政机构依法执行。如果有人就法律如何解释、机构是否越权提起诉讼，有权审理的法院会作出判断。这就是对行政机构行为的司法审查。法院处理这类法律争议，不代表它要接管每个联邦项目的日常管理。"
+          },
+          "sourceIds": [
+            "branches",
+            "loper-opinion"
+          ]
+        },
+        {
+          "title": {
+            "en": "Separate the holding from a sweeping headline",
+            "zh": "判决还保留了哪些限制"
+          },
+          "body": {
+            "en": "The opinion says courts must respect lawful delegations of authority to agencies. It also says overruling Chevron does not itself call earlier cases into question merely because they used that framework. The lower-court judgments were vacated and the cases sent back for further proceedings.",
+            "zh": "判决指出，如果法律允许行政机构自行作出某些决定，法院仍须尊重这项授权。也不能只因为旧案采用过 Chevron 规则，就否定那些案件的判决。在这次审理中，最高法院撤销了下级法院的判决，并把相关案件交回下级法院继续审理。"
+          },
+          "sourceIds": [
+            "loper-opinion"
+          ]
+        }
+      ],
+      "notMeans": {
+        "en": "The decision did not abolish federal agencies or automatically erase all existing regulations. Read the actual holding and procedural result before inferring a broader policy outcome.",
+        "zh": "这项判决没有撤销联邦行政机构，也没有让所有现行行政规章自动失效。要判断它对政策的影响，先看判决内容，以及法院具体怎样处理了案件。"
+      },
+      "sourceIds": [
+        "loper-opinion",
+        "branches"
+      ]
     }
   ]
 }

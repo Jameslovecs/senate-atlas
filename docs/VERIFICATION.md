@@ -79,3 +79,16 @@ The initial-load URL-change regression is covered by a controlled pending-fetch 
 - Browser: desktop homepage and 390 × 844 Chinese layouts; no page-level horizontal overflow or browser errors in the checked flow.
 
 The site remains free and has no runtime dependencies. Print/PDF output remains browser-specific; Markdown exports are the verified downloadable format. New House policy-evidence coverage is intentionally incomplete, and current-event updates remain editorial rather than automatic.
+
+
+## Photos and plain-language revision — December 4, 2026
+
+- 30 automated tests pass. New checks validate every photo's exact person/place identity, original source, license, local JPEG file, and bilingual credits; unsafe paths and mismatched identities are rejected.
+- Built output contains 441 added photographs: 426 House members, nine justices, President/VP, Jensen Huang, and three government buildings. All 441 image files passed asset checks.
+- Hearing exports include all reader-guide explanations, definitions, participant introductions, position summaries, source links, and limitations in both languages.
+- Browser: desktop Chinese homepage and building images; 390 × 844 hearing reading, expandable terms/statements, optional questions initially collapsed, and explicit participant-background navigation. No page-level horizontal overflow in checked mobile screens.
+- Browser: downloaded and inspected the Chinese Huang brief; switched language while retaining the selected hearing.
+- Browser: searched Pelosi, opened her profile and photo-credit page; viewed the Court portrait collection and Roberts profile; verified President/VP photographs and Chinese executive-department content.
+- Browser console: no errors during the checked local flows.
+
+Thirteen House members and twelve other hearing witnesses still have no reviewed photo. The UI shows labeled initials rather than substituting another person. Native print/PDF output retains the earlier browser-specific verification limitation; Markdown download is verified.

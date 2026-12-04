@@ -10,6 +10,8 @@ for (const file of [
   "civics.js",
   "civics-model.js",
   "civics.css",
+  "media.js",
+  "reader.css",
   "i18n.js",
   "style.css",
   "favicon.svg",
@@ -40,4 +42,13 @@ assert.equal(data.government.justices.length, 9);
 assert.equal(data.government.departments.length, 15);
 assert.equal(data.events.events.length, 2);
 assert.match(html, /Civic Atlas/);
-console.log("Static asset, portrait, policy count and CSP checks passed.");
+for (const asset of data.media.assets) {
+  const bytes = await readFile("dist/" + asset.path);
+  assert.ok(bytes.length > 1000, "Empty media: " + asset.id);
+  assert.equal(bytes[0], 0xff, "Expected JPEG: " + asset.id);
+  assert.equal(bytes[1], 0xd8, "Expected JPEG: " + asset.id);
+}
+assert.equal(data.house.members.filter((m) => m.photo).length, 426);
+assert.equal(data.government.justices.filter((m) => m.photo).length, 9);
+assert.equal(data.government.executiveLeaders.filter((m) => m.photo).length, 2);
+console.log("Static assets, 441 credited photos, identity mapping, policy counts and CSP checks passed.");

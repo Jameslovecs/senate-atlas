@@ -1,13 +1,21 @@
-import { readFile, writeFile, mkdir, rm, cp, readdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir, rm, cp, readdir, stat } from "node:fs/promises";
 import { committeeNames, states } from "../src/i18n.js";
 import { committeeId } from "../src/model.js";
 const read = async (p) => JSON.parse(await readFile(p, "utf8"));
 import { validateHearings } from "../src/hearing-model.js";
 import { validateCivics } from "../src/civics-model.js";
+import { validateMedia } from "../src/media.js";
+const media = await read("data/media.json");
 const [house, government, learning, events] = await Promise.all([
   "data/house-members.json", "data/government.json", "data/learning-guide.json", "data/politics-events.json",
 ].map(read));
 const hearings = await read("data/hearings.json");
+const photoByPerson = new Map(media.assets.filter((a) => a.kind === "portrait").map((a) => [a.personId, a]));
+for (const person of [...house.members, ...government.justices, ...government.executiveLeaders]) {
+  const photo = photoByPerson.get(person.id);
+  person.photo = photo?.path || null;
+  person.photoAssetId = photo?.id || null;
+}
 const raw = await read("data/senators.json");
 const summaries = await read("data/profile-summaries.json");
 const policies = await read("data/policy-evidence.json");
@@ -90,9 +98,9 @@ for (const m of all)
   }
 const dataset = {
   meta: {
-    schemaVersion: 3,
+    schemaVersion: 4,
     civicsReviewed: learning.reviewedAt,
-    hearingReviewed: "2026-12-03",
+    hearingReviewed: hearings.map((h) => h.reviewedAt).sort().at(-1),
     hearingCount: hearings.length,
     retrieved: raw.retrieved,
     bioEdition: raw.bioEdition,
@@ -147,7 +155,13 @@ const dataset = {
   government,
   learning,
   events,
+  media,
 };
+validateMedia(media, new Set([...all, ...house.members, ...government.justices, ...government.executiveLeaders, ...hearings.flatMap((h) => h.participants)].map((p) => p.id)));
+for (const asset of media.assets) {
+  const info = await stat("public/" + asset.path);
+  if (!info.isFile() || info.size < 1000) throw Error("Missing or empty image: " + asset.id);
+}
 validateCivics(dataset);
 validateHearings(hearings, all, new Set(committeeMap.keys()));
 if (all.length !== 100 || new Set(all.map((m) => m.id)).size !== 100)
@@ -172,6 +186,8 @@ for (const file of [
   "civics.js",
   "civics-model.js",
   "civics.css",
+  "media.js",
+  "reader.css",
 ])
   await cp("src/" + file, "dist/" + file);
 await writeFile("dist/data.json", JSON.stringify(dataset));
