@@ -5,6 +5,8 @@ const html = await readFile("dist/index.html", "utf8"),
 for (const file of [
   "app.js",
   "model.js",
+  "hearings.js",
+  "hearing-model.js",
   "i18n.js",
   "style.css",
   "favicon.svg",
@@ -27,4 +29,6 @@ for (const m of data.members) {
 }
 assert.equal(data.members.length, 100);
 assert.equal(data.meta.policySenatorCount, 6);
+assert.equal(data.hearings.length, 4);
+assert.equal(data.meta.hearingCount, data.hearings.length);
 console.log("Static asset, portrait, policy count and CSP checks passed.");

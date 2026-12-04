@@ -4,7 +4,7 @@ export const messages = {
     brandTag: "PUBLIC KNOWLEDGE, IN CONTEXT",
     directory: "Senators",
     committees: "Committees",
-    briefing: "Hearing brief",
+    briefing: "Hearings",
     saved: "Saved",
     about: "About & sources",
     skip: "Skip to content",
@@ -14,7 +14,7 @@ export const messages = {
     heroBody:
       "Go beyond the nameplate. Explore the backgrounds, responsibilities, and documented positions of the people shaping public policy.",
     explore: "Explore senators",
-    buildBrief: "Build a hearing brief",
+    buildBrief: "Explore hearing briefings",
     senators: "senators",
     states: "states",
     noAccount: "Free. No account needed.",
@@ -177,7 +177,7 @@ export const messages = {
     reportIssue: "Report a correction",
     privacyTitle: "No account. No tracking scripts.",
     privacyBody:
-      "Favorites, compare selections, and language preferences are stored in your browser. Briefing notes remain in memory and in files you choose to download. The hosting provider may retain standard access logs.",
+      "Favorites, compare selections, and language preferences are stored in your browser. The hosting provider may retain standard access logs.",
     glossaryTitle: "A little congressional context",
     footer:
       "An independent public-information project. Not affiliated with the U.S. Senate.",
@@ -217,7 +217,7 @@ export const messages = {
     brandTag: "公共知识，放回背景中理解",
     directory: "参议员",
     committees: "委员会",
-    briefing: "听证简报",
+    briefing: "听证事件",
     saved: "收藏",
     about: "关于与来源",
     skip: "跳至正文",
@@ -227,7 +227,7 @@ export const messages = {
     heroBody:
       "从名字背后看起。了解影响公共政策的参议员：他们的成长与职业经历、委员会职责，以及有据可查的公开立场。",
     explore: "探索参议员",
-    buildBrief: "制作听证简报",
+    buildBrief: "浏览听证简报",
     senators: "位参议员",
     states: "个州",
     noAccount: "免费使用，无需注册。",
@@ -376,7 +376,7 @@ export const messages = {
     reportIssue: "报告资料问题",
     privacyTitle: "无需注册，不含追踪脚本。",
     privacyBody:
-      "收藏、对比选择和语言偏好保存在浏览器中。简报笔记仅保留在内存及你选择下载的文件中。托管服务商可能保留常规访问日志。",
+      "收藏、对比选择和语言偏好保存在浏览器中。托管服务商可能保留常规访问日志。",
     glossaryTitle: "一点国会背景知识",
     footer: "独立公共信息项目，与美国参议院无隶属关系。",
     builtFor: "为好奇的观众、研究者与听证会参与者而建。",

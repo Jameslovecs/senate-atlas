@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "id": "banking-huang-export-controls-20261203",
+  "reviewedAsOf": "2026-12-03",
+  "event": {
+    "title": {
+      "en": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+      "zh": "维护美国人工智能优势：美国出口管制监督"
+    },
+    "date": "2026-12-03",
+    "listedStartTime": "10:00 AM",
+    "timeZone": null,
+    "location": {
+      "en": "Hart Senate Office Building, Room 216",
+      "zh": "哈特参议院办公楼216室"
+    },
+    "format": {
+      "en": "Full committee; open session; hybrid format",
+      "zh": "全体委员会；公开会议；线上线下混合形式"
+    },
+    "organizerId": "senate-banking",
+    "sourceUrl": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "timingNote": {
+      "en": "The official listing supplies the start time without an explicit time-zone label. No actual start or end time is asserted.",
+      "zh": "官方页面列明开始时间，但未标注时区。此处不认定实际开始或结束时间。"
+    }
+  },
+  "brief": {
+    "standfirst": {
+      "content": {
+        "en": "The committee listed NVIDIA president and CEO Jensen Huang as the witness for this export-control oversight hearing.",
+        "zh": "委员会将英伟达总裁兼首席执行官黄仁勋列为这场出口管制监督听证会的证人。"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      ]
+    },
+    "keyStakes": [
+      {
+        "id": "enforceable-controls",
+        "title": {
+          "en": "Controls that can be checked",
+          "zh": "可核验的管制措施"
+        },
+        "content": {
+          "en": "Whether customer checks and monitoring can detect intermediary diversion and remote access to restricted chips.",
+          "zh": "客户审查与监测能否发现通过中间商转运受限芯片，以及远程访问受限芯片的行为。"
+        },
+        "sourceUrls": [
+          "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-delivers-opening-remarks-at-u-s-export-controls-oversight-hearing/"
+        ],
+        "kind": "Editorial synthesis"
+      },
+      {
+        "id": "markets-and-security",
+        "title": {
+          "en": "Market reach and security",
+          "zh": "市场覆盖与安全"
+        },
+        "content": {
+          "en": "Whether wider adoption of U.S. technology can be reconciled with limiting adversaries’ access.",
+          "zh": "扩大美国技术的全球应用，能否与限制对手获取技术相兼容。"
+        },
+        "sourceUrls": [
+          "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls"
+        ],
+        "kind": "Editorial synthesis"
+      },
+      {
+        "id": "board-accountability",
+        "title": {
+          "en": "Accountable company oversight",
+          "zh": "公司监督的问责"
+        },
+        "content": {
+          "en": "What Congress can verify through licensing, customer-review, and board records rather than company assurances alone.",
+          "zh": "国会能够通过许可、客户审查及董事会记录核实哪些情况，而非仅依赖公司保证。"
+        },
+        "sourceUrls": [
+          "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+        ],
+        "kind": "Editorial synthesis"
+      }
+    ],
+    "preparationQuestionLabel": {
+      "en": "Editorial preparation questions — not reported or predicted hearing questions",
+      "zh": "编辑拟定的准备问题——并非已提问或预测会提问的内容"
+    },
+    "preparationQuestions": [
+      {
+        "id": "audit-trail",
+        "kind": "Editorial preparation question",
+        "question": {
+          "en": "Which end-user checks, monitoring results, and escalation records would demonstrate effective safeguards against diversion and remote access?",
+          "zh": "哪些最终用户审查、监测结果和上报记录，能够证明防止转运及远程访问的保障措施有效？"
+        },
+        "basisSourceUrls": [
+          "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-delivers-opening-remarks-at-u-s-export-controls-oversight-hearing/",
+          "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+        ]
+      },
+      {
+        "id": "sale-conditions",
+        "kind": "Editorial preparation question",
+        "question": {
+          "en": "What measurable security and U.S. supply conditions should govern any foreign sale of advanced chips?",
+          "zh": "向海外销售先进芯片，应满足哪些可衡量的安全条件及美国国内供应条件？"
+        },
+        "basisSourceUrls": [
+          "https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/",
+          "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls"
+        ]
+      },
+      {
+        "id": "independent-verification",
+        "kind": "Editorial preparation question",
+        "question": {
+          "en": "What evidence should directors and regulators receive to independently test company compliance claims?",
+          "zh": "董事和监管机构应获得哪些证据，以独立检验公司的合规声明？"
+        },
+        "basisSourceUrls": [
+          "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/",
+          "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+        ]
+      }
+    ]
+  },
+  "organizations": [
+    {
+      "id": "senate-banking",
+      "type": "Congressional committee",
+      "name": {
+        "en": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "zh": "参议院银行、住房和城市事务委员会"
+      },
+      "summary": {
+        "content": {
+          "en": "Organizer of the oversight hearing.",
+          "zh": "监督听证会的主办委员会。"
+        },
+        "sourceUrls": [
+          "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        ]
+      }
+    },
+    {
+      "id": "nvidia",
+      "type": "Company",
+      "name": {
+        "en": "NVIDIA",
+        "zh": "英伟达"
+      },
+      "summary": {
+        "content": {
+          "en": "Company represented by the listed witness.",
+          "zh": "由官方列明的证人代表的公司。"
+        },
+        "sourceUrls": [
+          "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        ]
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "jensen-huang",
+      "senatorId": null,
+      "name": {
+        "en": "Jensen Huang",
+        "zh": "黄仁勋"
+      },
+      "eventRole": {
+        "en": "Listed witness",
+        "zh": "列明的证人"
+      },
+      "verificationLevel": "Listed witness and prepared testimony",
+      "summary": {
+        "content": {
+          "en": "NVIDIA’s president and chief executive officer in the hearing listing.",
+          "zh": "听证会页面列明的英伟达总裁兼首席执行官。"
+        },
+        "sourceUrls": [
+          "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        ]
+      },
+      "positionId": "huang-position"
+    },
+    {
+      "id": "S001184",
+      "senatorId": "S001184",
+      "name": {
+        "en": "Tim Scott",
+        "zh": "蒂姆·斯科特"
+      },
+      "eventRole": {
+        "en": "Committee chair; opening remarks",
+        "zh": "委员会主席；开场发言"
+      },
+      "verificationLevel": "Published opening remarks",
+      "summary": {
+        "content": {
+          "en": "Chair who framed oversight around national security.",
+          "zh": "以国家安全为监督重点的委员会主席。"
+        },
+        "sourceUrls": [
+          "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-delivers-opening-remarks-at-u-s-export-controls-oversight-hearing/"
+        ]
+      },
+      "positionId": "scott-position"
+    },
+    {
+      "id": "W000817",
+      "senatorId": "W000817",
+      "name": {
+        "en": "Elizabeth Warren",
+        "zh": "伊丽莎白·沃伦"
+      },
+      "eventRole": {
+        "en": "Ranking member; opening remarks",
+        "zh": "少数党首席委员；开场发言"
+      },
+      "verificationLevel": "Published opening remarks",
+      "summary": {
+        "content": {
+          "en": "Ranking member urging stronger rules and enforcement.",
+          "zh": "呼吁强化规则及执法的少数党首席委员。"
+        },
+        "sourceUrls": [
+          "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+        ]
+      },
+      "positionId": "warren-position"
+    },
+    {
+      "id": "B001299",
+      "senatorId": "B001299",
+      "name": {
+        "en": "Jim Banks",
+        "zh": "吉姆·班克斯"
+      },
+      "eventRole": {
+        "en": "Senator; reported questioning",
+        "zh": "参议员；办公室报道其质询"
+      },
+      "verificationLevel": "Senator’s office report of questioning",
+      "summary": {
+        "content": {
+          "en": "His office reports questioning Huang on chip-export restrictions.",
+          "zh": "其办公室报道，他就芯片出口限制质询黄仁勋。"
+        },
+        "sourceUrls": [
+          "https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/"
+        ]
+      },
+      "positionId": "banks-position"
+    },
+    {
+      "id": "C001096",
+      "senatorId": "C001096",
+      "name": {
+        "en": "Kevin Cramer",
+        "zh": "凯文·克拉默"
+      },
+      "eventRole": {
+        "en": "Senator; reported questioning",
+        "zh": "参议员；办公室报道其质询"
+      },
+      "verificationLevel": "Senator’s office report of questioning",
+      "summary": {
+        "content": {
+          "en": "His office reports questioning Huang on technology sales and security.",
+          "zh": "其办公室报道，他就技术销售与安全问题质询黄仁勋。"
+        },
+        "sourceUrls": [
+          "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls"
+        ]
+      },
+      "positionId": "cramer-position"
+    }
+  ],
+  "positions": [
+    {
+      "id": "huang-position",
+      "personId": "jensen-huang",
+      "kind": "Prepared witness position and company claims",
+      "content": {
+        "en": "Huang backed global use of U.S. technology, U.S. priority access to advanced chips, and open models. He described new compliance leadership, board oversight, and anti-diversion technology. He said he believed NVIDIA had not supplied restricted chips to customers it expected to divert them to China.",
+        "zh": "黄仁勋支持美国技术的全球应用、美国优先获取先进芯片，以及开放模型。他介绍了新增合规领导岗位、董事会监督及防转运技术。他表示，相信英伟达未向其认为会把受限芯片转运至中国的客户供货。"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+      ],
+      "caveat": {
+        "en": "Prepared testimony records his position and company assertions; it does not independently establish compliance or what was said orally.",
+        "zh": "书面证词记录其立场及公司主张，并不独立证明公司合规，也不证明现场口头发言内容。"
+      }
+    },
+    {
+      "id": "scott-position",
+      "personId": "S001184",
+      "kind": "Chair’s opening statement",
+      "content": {
+        "en": "Scott put national security before profit and pledged scrutiny of reported chip diversion, third-country intermediaries, and remote access that might evade export controls.",
+        "zh": "斯科特强调国家安全优先于利润，并承诺审查有关芯片转运、第三国中间商，以及可能规避出口管制的远程访问的报道。"
+      },
+      "sourceUrls": [
+        "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-delivers-opening-remarks-at-u-s-export-controls-oversight-hearing/"
+      ],
+      "caveat": {
+        "en": "The statement identifies concerns for inquiry, not adjudicated violations.",
+        "zh": "该声明指出有待调查的关切，并非对违法行为的裁定。"
+      }
+    },
+    {
+      "id": "warren-position",
+      "personId": "W000817",
+      "kind": "Ranking member’s opening statement",
+      "content": {
+        "en": "Warren urged stronger AI rules and chip-export restrictions. She alleged NVIDIA misled the public about diversion and criticized Commerce Department enforcement.",
+        "zh": "沃伦呼吁强化人工智能规则及芯片出口限制。她指称英伟达在转运问题上误导公众，并批评商务部的执法。"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+      ],
+      "caveat": {
+        "en": "Allegations are attributed to Warren; this brief does not establish deception, unlawful exports, or agency misconduct.",
+        "zh": "上述指控归属于沃伦；本简报不认定欺骗、非法出口或政府机构失当行为成立。"
+      }
+    },
+    {
+      "id": "banks-position",
+      "personId": "B001299",
+      "kind": "Senator’s office report",
+      "content": {
+        "en": "Banks advocated U.S.-customer priority under his proposed GAIN AI Act and challenged NVIDIA’s opposition to chip-export restrictions.",
+        "zh": "班克斯主张通过其提出的《GAIN AI 法案》优先满足美国客户，并质疑英伟达反对芯片出口限制的立场。"
+      },
+      "sourceUrls": [
+        "https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/"
+      ],
+      "caveat": {
+        "en": "An office account of questioning; the proposed bill is not presented as enacted law.",
+        "zh": "此为议员办公室对质询的报道；所提法案不被表述为已生效法律。"
+      }
+    },
+    {
+      "id": "cramer-position",
+      "personId": "C001096",
+      "kind": "Senator’s office report",
+      "content": {
+        "en": "Cramer called for stringent chip-export controls and rejected sales revenue as sufficient justification for sending advanced technology to China.",
+        "zh": "克拉默呼吁严格的芯片出口管制，并反对以销售收入作为向中国提供先进技术的充分理由。"
+      },
+      "sourceUrls": [
+        "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls"
+      ],
+      "caveat": {
+        "en": "An attributed policy argument, not an independently verified assessment of economic or military effects.",
+        "zh": "此为有明确归属的政策论点，并非对经济或军事效果的独立验证。"
+      }
+    }
+  ],
+  "corporateExecutiveContext": [
+    {
+      "id": "founder-context",
+      "content": {
+        "en": "Huang’s prepared statement identifies him as NVIDIA’s co-founder and describes it as an American advanced-computing company.",
+        "zh": "黄仁勋的书面证词说明其为英伟达联合创始人，并将英伟达描述为美国先进计算公司。"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+      ],
+      "kind": "Witness’s corporate and executive description"
+    },
+    {
+      "id": "records-context",
+      "content": {
+        "en": "Scott’s office published a request to preserve export-licensing, customer-check, and board records dating from January 2023.",
+        "zh": "斯科特办公室公布了保存出口许可、客户审查及董事会等记录的要求，范围追溯至2023年1月。"
+      },
+      "sourceUrls": [
+        "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+      ],
+      "caveat": {
+        "en": "A preservation request is an oversight action, not a finding against the company.",
+        "zh": "要求保存记录是一项监督行动，并非对公司的负面事实认定。"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "senate-banking",
+      "to": "S001184",
+      "type": "Committee leadership",
+      "label": {
+        "en": "Chair; opening remarks",
+        "zh": "主席；开场发言"
+      },
+      "sourceUrls": [
+        "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-delivers-opening-remarks-at-u-s-export-controls-oversight-hearing/"
+      ]
+    },
+    {
+      "from": "senate-banking",
+      "to": "W000817",
+      "type": "Committee leadership",
+      "label": {
+        "en": "Ranking member; opening remarks",
+        "zh": "少数党首席委员；开场发言"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+      ]
+    },
+    {
+      "from": "senate-banking",
+      "to": "B001299",
+      "type": "Committee member and reported participation",
+      "label": {
+        "en": "Member; reported questioning",
+        "zh": "委员；有质询报道"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/"
+      ]
+    },
+    {
+      "from": "senate-banking",
+      "to": "C001096",
+      "type": "Committee member and reported participation",
+      "label": {
+        "en": "Member; reported questioning",
+        "zh": "委员；有质询报道"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls"
+      ]
+    },
+    {
+      "from": "senate-banking",
+      "to": "jensen-huang",
+      "type": "Hearing witness",
+      "label": {
+        "en": "Listed witness",
+        "zh": "列明的证人"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      ]
+    },
+    {
+      "from": "jensen-huang",
+      "to": "nvidia",
+      "type": "Executive role",
+      "label": {
+        "en": "President and CEO",
+        "zh": "总裁兼首席执行官"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      ]
+    },
+    {
+      "from": "S001184",
+      "to": "nvidia",
+      "type": "Public oversight",
+      "label": {
+        "en": "Requested record preservation",
+        "zh": "要求保存记录"
+      },
+      "sourceUrls": [
+        "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+      ]
+    },
+    {
+      "from": "W000817",
+      "to": "nvidia",
+      "type": "Public oversight",
+      "label": {
+        "en": "Called for stronger regulation",
+        "zh": "呼吁强化监管"
+      },
+      "sourceUrls": [
+        "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+      ]
+    },
+    {
+      "from": "B001299",
+      "to": "nvidia",
+      "type": "Public oversight",
+      "label": {
+        "en": "Questioned export policy and lobbying",
+        "zh": "质疑出口政策及游说"
+      },
+      "sourceUrls": [
+        "https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/"
+      ]
+    },
+    {
+      "from": "C001096",
+      "to": "nvidia",
+      "type": "Public oversight",
+      "label": {
+        "en": "Questioned export-security tradeoffs",
+        "zh": "质询出口与安全的取舍"
+      },
+      "sourceUrls": [
+        "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls"
+      ]
+    }
+  ],
+  "methodology": {
+    "attendanceNote": {
+      "en": "Documented roles only, not a complete attendance roll. Committee membership alone does not establish attendance.",
+      "zh": "仅列有文件佐证的角色，并非完整出席名单。委员会成员身份本身不能证明出席。"
+    },
+    "evidenceNote": {
+      "en": "Official statements establish who made a claim; they do not independently prove the underlying allegation. Prepared testimony may differ from oral testimony.",
+      "zh": "官方声明可以证明言论的归属，但不独立证明相关指控属实。书面证词可能与口头证词不同。"
+    },
+    "editorialNote": {
+      "en": "The three stakes and preparation questions are editorial analysis, not quotations, predictions, or reported questions.",
+      "zh": "三项关键议题及准备问题属于编辑分析，并非引语、预测或已提问内容的报道。"
+    },
+    "scopeNote": {
+      "en": "This is a dated hearing brief, not a current legal-status or company-compliance determination.",
+      "zh": "这是一份针对特定日期听证会的简报，并非对现行法律状态或公司合规情况的认定。"
+    },
+    "verificationLimitations": [
+      {
+        "en": "No complete hearing video or verbatim full-session transcript was reviewed.",
+        "zh": "未审阅完整听证会视频或全场逐字记录。"
+      },
+      {
+        "en": "All three pages of the prepared-testimony PDF were inspected as extracted text; the web renderer did not provide page images.",
+        "zh": "已阅读书面证词PDF三页的提取文字；网页渲染工具未提供页面图像。"
+      },
+      {
+        "en": "No personal-relationship allegations are included; company connections show documented executive or oversight roles only.",
+        "zh": "未收录私人关系指控；公司关联仅表示有文件佐证的高管或监督关系。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "event",
+      "officialTitle": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "publisher": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+      "sourceType": "Official hearing listing",
+      "publishedAt": null,
+      "documentDate": "2026-12-03",
+      "dateMeaning": "Scheduled hearing date shown on page; publication date not supplied",
+      "locator": "Event heading, topic, witness listing, committee roster",
+      "wordLimit": 200
+    },
+    {
+      "id": "testimony",
+      "officialTitle": "Statement of Jensen Huang — US Senate Banking Committee — December 3, 2026",
+      "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+      "publisher": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+      "sourceType": "Prepared witness testimony",
+      "publishedAt": null,
+      "documentDate": "2026-12-03",
+      "dateMeaning": "Date printed on testimony",
+      "locator": "Pages 1–3; policy principles on page 1, compliance assertions on page 2",
+      "wordLimit": 200
+    },
+    {
+      "id": "scott",
+      "officialTitle": "Sen. Tim Scott delivers opening remarks at U.S. export controls oversight hearing",
+      "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-delivers-opening-remarks-at-u-s-export-controls-oversight-hearing/",
+      "publisher": "Office of Senator Tim Scott",
+      "sourceType": "Official opening remarks",
+      "publishedAt": "2026-12-03",
+      "documentDate": "2026-12-03",
+      "dateMeaning": "Dated office release containing remarks as delivered",
+      "locator": "Opening remarks",
+      "wordLimit": 200
+    },
+    {
+      "id": "preservation",
+      "officialTitle": "Sen. Tim Scott issues record preservation letter to NVIDIA",
+      "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/",
+      "publisher": "Office of Senator Tim Scott",
+      "sourceType": "Official oversight announcement",
+      "publishedAt": "2026-12-03",
+      "documentDate": "2026-12-03",
+      "dateMeaning": "Dated office release",
+      "locator": "Record-preservation request and listed categories",
+      "wordLimit": 200
+    },
+    {
+      "id": "warren",
+      "officialTitle": "Warren Opening Statement at Jensen Huang Hearing",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing",
+      "publisher": "Senate Banking Committee minority",
+      "sourceType": "Official opening statement",
+      "publishedAt": "2026-12-03",
+      "documentDate": "2026-12-03",
+      "dateMeaning": "Dated committee release",
+      "locator": "Opening-statement transcript",
+      "wordLimit": 200
+    },
+    {
+      "id": "banks",
+      "officialTitle": "Sen. Banks Presses NVIDIA CEO Jensen Huang at Senate Banking Committee Hearing on AI Export Controls",
+      "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/",
+      "publisher": "Office of Senator Jim Banks",
+      "sourceType": "Official hearing report",
+      "publishedAt": "2026-12-03",
+      "documentDate": "2026-12-03",
+      "dateMeaning": "Dated office release",
+      "locator": "Report of questioning and GAIN AI Act position",
+      "wordLimit": 200
+    },
+    {
+      "id": "cramer",
+      "officialTitle": "Cramer Questions Reinstated Nvidia CEO Huang at Banking Hearing on National Security, U.S. Export Controls",
+      "url": "https://www.cramer.senate.gov/news/press-releases/cramer-questions-reinstated-nvidia-ceo-huang-at-banking-hearing-on-national-security-us-export-controls",
+      "publisher": "Office of Senator Kevin Cramer",
+      "sourceType": "Official hearing report",
+      "publishedAt": "2026-12-03",
+      "documentDate": "2026-12-03",
+      "dateMeaning": "Dated office release",
+      "locator": "Export-control position and economic-versus-security exchange",
+      "wordLimit": 200
+    }
+  ]
+}

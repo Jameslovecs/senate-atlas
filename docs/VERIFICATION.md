@@ -1,4 +1,4 @@
-# Launch verification
+# Product verification
 
 ## Automated checks
 
@@ -15,7 +15,11 @@ Checks cover:
 - Comparison limits and invalid browser-storage values.
 - Share-route encoding and unsafe external URL rejection.
 - Policy identities, dates, primary-source hosts, and bilingual caveats.
-- Brief exports containing the selected members, notes, original source dates, and caveats.
+- Selected-event briefing exports in both languages, including all source links and limitations.
+- Valid hearing identities, source references, relationship endpoints, participant identities, and translations.
+- Invalid hearing IDs, committee deep links, and explicit event selection.
+- X intent links preserving the selected event and language within normal post length.
+- No free-form input in the hearing selection flow.
 - Built asset existence, portrait paths, policy counts, and CSP metadata.
 
 ## Browser checks performed during launch
@@ -46,3 +50,15 @@ The application does not include a headless browser dependency. The launch's bro
 The policy-coverage filter returned six senators. Massachusetts returned two; combining it with the Republican filter returned the designed empty state; clearing filters restored 100 results. The live refresh script produced a review candidate with the same 100 identities and no committee differences.
 
 The embedded test browser opened a blocking system print flow; it was dismissed without printing. Its native PDF preview could not be inspected through the available app controls. Markdown export was fully downloaded and inspected; printer/PDF layout remains a manual browser-specific check.
+
+## Hearing-library release — December 3, 2026
+
+- 17 automated tests passed, plus JavaScript syntax and build-asset validation.
+- Selected each of four hearing events through the UI.
+- Opened the people map, selected Warren and Banks, and verified event details plus linked directory biographies.
+- Switched to Chinese while retaining the selected person and hearing.
+- Downloaded and inspected the Chinese Huang hearing Markdown briefing.
+- Tested at 390 × 844. The event picker scrolls within its own area; the page has no horizontal overflow.
+- Verified the sourcebook and official testimony links are present for the Commerce event.
+- Browser console contained no errors during these flows.
+- Native print/PDF output remains a manual browser-specific check; the complete brief has dedicated print styles.

@@ -2,6 +2,8 @@ import { readFile, writeFile, mkdir, rm, cp, readdir } from "node:fs/promises";
 import { committeeNames, states } from "../src/i18n.js";
 import { committeeId } from "../src/model.js";
 const read = async (p) => JSON.parse(await readFile(p, "utf8"));
+import { validateHearings } from "../src/hearing-model.js";
+const hearings = await read("data/hearings.json");
 const raw = await read("data/senators.json");
 const summaries = await read("data/profile-summaries.json");
 const policies = await read("data/policy-evidence.json");
@@ -84,7 +86,9 @@ for (const m of all)
   }
 const dataset = {
   meta: {
-    schemaVersion: 1,
+    schemaVersion: 2,
+    hearingReviewed: "2026-12-03",
+    hearingCount: hearings.length,
     retrieved: raw.retrieved,
     bioEdition: raw.bioEdition,
     policyReviewed: "2026-12-03",
@@ -133,7 +137,9 @@ const dataset = {
     a.name.en.localeCompare(b.name.en),
   ),
   policies,
+  hearings,
 };
+validateHearings(hearings, all, new Set(committeeMap.keys()));
 if (all.length !== 100 || new Set(all.map((m) => m.id)).size !== 100)
   throw Error(
     "Expected 100 unique members; review roster changes before building.",
@@ -145,11 +151,19 @@ await mkdir("dist", { recursive: true });
 for (const f of await readdir("dist"))
   await rm("dist/" + f, { force: true, recursive: true });
 await cp("public", "dist", { recursive: true });
-for (const file of ["index.html", "app.js", "model.js", "i18n.js", "style.css"])
+for (const file of [
+  "index.html",
+  "app.js",
+  "model.js",
+  "i18n.js",
+  "style.css",
+  "hearings.js",
+  "hearing-model.js",
+])
   await cp("src/" + file, "dist/" + file);
 await writeFile("dist/data.json", JSON.stringify(dataset));
 await writeFile("dist/.nojekyll", "");
 await cp("src/index.html", "dist/404.html");
 console.log(
-  `Built ${all.length} profiles, ${dataset.meta.biographyCount} biographies, ${policies.length} policy records. No API keys or runtime dependencies.`,
+  `Built ${all.length} profiles, ${dataset.meta.biographyCount} biographies, ${policies.length} policy records, ${hearings.length} hearing briefings. No API keys or runtime dependencies.`,
 );

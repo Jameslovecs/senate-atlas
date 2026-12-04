@@ -5,7 +5,7 @@
 **Live product:** https://jameslovecs.github.io/senate-atlas/  
 **中文入口:** https://jameslovecs.github.io/senate-atlas/#directory?lang=zh
 
-Search all 100 senators, understand their backgrounds, explore committee assignments, compare profiles, and download a source-linked committee briefing. No account, API key, or paid service is required.
+Search all 100 senators, understand their backgrounds, explore committee assignments, compare profiles, and select real hearings, explore people and relationships, and download source-linked briefings. No account, API key, or paid service is required.
 
 ## What works
 
@@ -15,7 +15,9 @@ Search all 100 senators, understand their backgrounds, explore committee assignm
 - **Comparison:** compare two or three senators. Comparison URLs are shareable.
 - **Bookmarks:** saved profiles persist in your browser without creating an account.
 - **Committee browser:** explore 27 committee/group records from the official assignment table, including the Banking Committee's sourced jurisdiction explanation.
-- **Briefing room:** choose a committee, select members, add a topic and private notes, then download Markdown or print/save PDF through your browser.
+- **Hearing library:** choose one of four verified events, including the December 3, 2026 Jensen Huang hearing. Read the one-minute brief, attributed positions, and clearly labeled editorial preparation questions. No prompt or topic input required.
+- **People and relationships:** inspect 23 event/person roles, sourced committee and company connections, and linked senator profiles. Historical leadership roles do not imply attendance.
+- **Export and sharing:** download the complete selected-event briefing in English or Chinese, print through your browser, copy a permanent event link, or open an editable X post.
 - **Transparency:** dates, sources, known missing information, a congressional glossary, and a downloadable JSON dataset.
 
 ## Try the core flow
@@ -23,8 +25,10 @@ Search all 100 senators, understand their backgrounds, explore committee assignm
 1. Open [the directory](https://jameslovecs.github.io/senate-atlas/).
 2. Search **Warren** and open her profile. Read the dated policy records and follow a primary source.
 3. Save her profile; add her and **Tim Scott** to a comparison.
-4. Open **Hearing brief**, choose Banking, and select the members you want.
-5. Add a topic, then download the briefing. Switch to **中文** for Chinese summaries and export.
+4. Open **Hearings** and choose **Jensen Huang & AI chip exports**. Read why Banking covers export controls.
+5. Choose **People & relationships**, then select a senator to read their event role and background.
+6. Download the briefing or open **Share on X**. Switch to **中文** for Chinese briefings and exports.
+7. Select another real hearing to compare its participants and policy context.
 
 ## Run locally
 
@@ -56,7 +60,7 @@ For your own fork:
 1. Make the repository public on GitHub.
 2. Enable **Settings → Pages → Build and deployment → GitHub Actions**.
 3. Push to `main` or run **Test and deploy** from Actions.
-4. Update the product/source URLs in `src/index.html`, `src/app.js`, and `src/model.js` if publishing under another owner or repository name.
+4. Update the product/source URLs in `src/index.html`, `src/app.js`, `src/model.js`, and `src/hearing-model.js` if publishing under another owner or repository name.
 
 Actions use the built-in short-lived `GITHUB_TOKEN`; you do not need to add a personal token or any repository secrets. Workflow dependencies are pinned to commit SHAs. The website is also compatible with any static host by uploading `dist/`.
 
@@ -64,7 +68,7 @@ The retained `.openai/hosting.json` is optional metadata for the original Sites 
 
 ## Data and maintenance
 
-This release uses a **December 3, 2026 directory snapshot** and the **February 20, 2026 Congressional Directory** biography edition. It contains 100 member records, 99 matched biographies, and 12 reviewed policy records covering six senators.
+This release uses a **December 3, 2026 directory snapshot** and the **February 20, 2026 Congressional Directory** biography edition. It contains 100 member records, 99 matched biographies, 12 reviewed policy records covering six senators, and four bilingual hearing briefings with 23 source records.
 
 This is a reviewed snapshot, **not an automatically updating political intelligence feed**. A policy statement's original date is shown; its current legislative status is not implied. An office's statement is not independent proof of its claims.
 
@@ -72,6 +76,8 @@ This is a reviewed snapshot, **not an automatically updating political intellige
 - Kevin Hern: no verified committee assignment in the collected table. The biography contains prior House service and does not assert a Senate transition date.
 - Other senators' missing policy records mean **not yet covered**, not neutral or inactive.
 - Some portraits are historical. Source biographies may contain PDF extraction artifacts.
+
+For adding hearing events, see [hearing editorial workflow](docs/HEARINGS.md). X sharing requires the visitor to review and publish their own post; the website has no social-account credentials.
 
 See [data maintenance](docs/DATA.md), [architecture](docs/ARCHITECTURE.md), [deployment](docs/DEPLOYMENT.md), and [verification](docs/VERIFICATION.md).
 
@@ -90,7 +96,7 @@ dist/                Built static site
 
 ## Privacy and cost
 
-The app has no analytics scripts, advertising, external AI calls, backend database, or login. It stores bookmarks, comparison selections, and language preference in browser local storage. Briefing notes remain in memory and in files you choose to download. Hosting providers may keep standard request logs.
+The app has no analytics scripts, advertising, external AI calls, backend database, or login. It stores bookmarks, comparison selections, and language preference in browser local storage. Hosting providers may keep standard request logs.
 
 No paid services were enabled for this release. A custom domain is optional and is not required to use or host the product.
 

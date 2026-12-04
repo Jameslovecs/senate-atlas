@@ -9,6 +9,8 @@ The launch task is public-source research, filtering, comparison, and briefing e
 ## Application layers
 
 - `src/model.js`: pure filtering, normalization, share-route handling, saved-ID validation, URL safety, and Markdown export.
+- `src/hearing-model.js`: selected-event resolution, bilingual briefing export, canonical event links, X intent links, and evidence/identity validation.
+- `src/hearings.js`: event library, participant dossiers, documented relationship map, sourcebook, bilingual labels, and printable brief.
 - `src/i18n.js`: matched English/Chinese interface dictionaries, state and committee names, and glossary content.
 - `src/app.js`: hash-based views, UI event handlers, local storage, profile rendering, and browser download/print actions.
 - `src/style.css`: responsive layouts, reduced-motion behavior, focus indicators, and briefing print styles.
@@ -22,20 +24,22 @@ The app uses hash routes so deep links work on a GitHub Pages project subpath wi
 - `#profile/W000817?lang=zh`
 - `#committee/SSBK?lang=en`
 - `#compare?ids=W000817,S001184&lang=en`
-- `#briefing?committee=SSBK&lang=en`
+- `#briefing?hearing=huang-ai-exports-2026-12-03&lang=en`
+- `#briefing?hearing=huang-ai-exports-2026-12-03&lang=zh&section=people&person=W000817`
+- `#briefing?committee=SSCM&lang=en` (selects the first reviewed event for that committee)
 
-Directory filters are encoded in the URL. Personal notes and saved-profile state are not included in shared URLs.
+Directory filters and hearing/person selections are encoded in the URL. Saved-profile state is not included in shared URLs. Unknown hearing IDs show an explicit missing-event state. An uncovered committee shows an explanatory notice and the available event library.
 
 ## Persistence
 
-Browser local storage contains only language, bookmarked IDs, and comparison IDs. Unknown/stale IDs and malformed storage are ignored. Briefing topic and notes remain in application memory and are lost on a full reload unless the user downloads them. No background network requests transmit those notes.
+Browser local storage contains only language, bookmarked IDs, and comparison IDs. Unknown/stale IDs and malformed storage are ignored. Hearings require no free-form topic or notes. Downloads are generated locally from reviewed public records.
 
 ## Security controls
 
-All data rendered as HTML is escaped. External links are restricted to HTTP(S) and use `noopener noreferrer`. User-supplied briefing fields are escaped in the page and exported as plain Markdown. A Content Security Policy restricts scripts, connections, and assets to the same origin; no inline scripts or external analytics are used.
+All data rendered as HTML is escaped. External links are restricted to HTTP(S) and use `noopener noreferrer`. Hearing sources and relationships are validated at build time; every substantive item must resolve to official HTTPS sources. X sharing opens an encoded, editable intent URL and does not automatically publish. A Content Security Policy restricts scripts, connections, and assets to the same origin; no inline scripts or external analytics are used.
 
 The repository needs no secrets. `.env`, private-key patterns, local dependency folders, and raw/candidate datasets are ignored. GitHub Actions uses the built-in ephemeral token with scoped job permissions. Third-party workflow actions are pinned to commit SHAs.
 
 ## Intentional boundaries
 
-This is a public information tool, not a predictive model. More policy records, reviewed data refreshes, and additional translated source excerpts can be added incrementally. A live hearing/transcript feature would need a separate product and data-quality design; it is not simulated here.
+This is a public information tool, not a predictive model. More policy records, reviewed data refreshes, and additional translated source excerpts can be added incrementally. The hearing library is manually curated and dated. There is no live transcript, inferred attendance, streaming news ingestion, automated X posting, or hidden prediction of questions.

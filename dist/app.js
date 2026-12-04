@@ -8,8 +8,13 @@ import {
   validateStoredIds,
   safeUrl,
   sortMembers,
-  briefingMarkdown,
 } from "./model.js";
+import { renderHearingRoom } from "./hearings.js";
+import {
+  selectHearing,
+  hearingBriefMarkdown,
+  hearingPermalink,
+} from "./hearing-model.js";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (v) =>
@@ -43,10 +48,6 @@ let data,
   saved = [],
   compared = [],
   limit = 12,
-  briefSelected = null,
-  briefCommittee = "SSBK",
-  briefTopic = "",
-  briefNotes = "",
   toastTimer;
 const storage = {
   read(k, f) {
@@ -255,51 +256,13 @@ function compareView() {
           .join("")}</section>`
   }`;
 }
-function briefMembers() {
-  return data.members.filter((m) =>
-    m.committees.some((c) => c.id === briefCommittee),
-  );
-}
-function briefPreview() {
-  const c = committee(briefCommittee),
-    ms = briefMembers().filter((m) => briefSelected?.includes(m.id));
-  return `<div class="brief-paper"><div class="paper-header"><span>SENATE ATLAS</span><span>${t("snapshot")}: ${data.meta.retrieved}</span></div><h2>${esc(localized(c?.name))}</h2>${briefTopic ? `<p class="brief-topic">${esc(briefTopic)}</p>` : ""}<p class="fine">${t("briefScope")}</p>${c?.description ? `<div class="brief-context"><h3>${t("whyItMatters")}</h3><p>${esc(localized(c.description))}</p>${external(c.contextSource || c.url, t("readSource"))}</div>` : ""}<div class="brief-count">${ms.length} ${t("members")} · ${data.policies.filter((p) => ms.some((m) => m.id === p.senatorId)).length} ${t("policyRecords").toLowerCase()}</div>${
-    ms.length
-      ? ms
-          .map(
-            (m) =>
-              `<section class="brief-person"><h3>${esc(m.name)} <small>${m.state} · ${t(m.party)}</small></h3><p>${esc(localized(m.summary))}</p>${data.policies
-                .filter((p) => p.senatorId === m.id)
-                .map(
-                  (p) =>
-                    `<p class="brief-policy">${esc(localized(p.stance))} ${external(p.sourceUrl, esc(p.publishedAt || t("readSource")))}</p>`,
-                )
-                .join(
-                  "",
-                )}<div class="brief-links">${external(m.website, t("officialSite"))}${external("https://bioguide.congress.gov/search/bio/" + m.id, t("bioguide"))}</div></section>`,
-          )
-          .join("")
-      : `<p class="notice">${t("briefEmpty")}</p>`
-  }${briefNotes ? `<section class="brief-notes"><h3>${t("yourNotes")}</h3><p>${esc(briefNotes)}</p></section>` : ""}<div class="paper-footer"><h3>${t("sourceLimits")}</h3><p>${t("briefDisclaimer")} ${t("dataCaution")}</p><p>${t("sourceEdition")}: ${data.meta.bioEdition}</p>${external("https://www.senate.gov/general/committee_assignments/assignments.htm", t("committeeSource"))} · ${external("https://www.govinfo.gov/content/pkg/CDIR-" + data.meta.bioEdition + "/pdf/CDIR-" + data.meta.bioEdition + ".pdf", t("sourceDocument"))}</div></div>`;
-}
 function briefingView() {
-  if (
-    params.committee &&
-    committee(params.committee) &&
-    params.committee !== briefCommittee
-  ) {
-    briefCommittee = params.committee;
-    briefSelected = null;
-  }
-  if (!briefSelected) briefSelected = briefMembers().map((m) => m.id);
-  return `<section class="page-intro"><p class="eyebrow">THE BRIEFING ROOM</p><h1>${t("briefTitle")}</h1><p class="lead">${t("briefBody")}</p></section><div class="briefing-layout"><section class="brief-controls"><label for="brief-committee">${t("chooseCommittee")}</label><label class="select"><select id="brief-committee">${data.committees.map((c) => `<option value="${c.id}" ${c.id === briefCommittee ? "selected" : ""}>${esc(localized(c.name))}</option>`).join("")}</select></label><label for="brief-topic">${t("topic")}</label><input id="brief-topic" maxlength="200" value="${esc(briefTopic)}" placeholder="${esc(t("topicPlaceholder"))}"><p class="input-help">${t("topicHelp")}</p><label for="brief-notes">${t("notes")}</label><textarea id="brief-notes" maxlength="10000" rows="4" placeholder="${esc(t("notesPlaceholder"))}">${esc(briefNotes)}</textarea><p class="input-help">${t("notesHelp")}</p><div class="brief-selection-head"><h2>${t("includeMembers")}</h2><div><button class="text-button" data-action="brief-all">${t("selectAll")}</button><button class="text-button" data-action="brief-none">${t("deselectAll")}</button></div></div><div class="brief-member-list">${briefMembers()
-    .map(
-      (m) =>
-        `<label><input type="checkbox" data-brief-id="${m.id}" ${briefSelected.includes(m.id) ? "checked" : ""}><span>${esc(m.name)}<small>${m.state} · ${t(m.party)}</small></span></label>`,
-    )
-    .join(
-      "",
-    )}</div><div class="brief-actions"><button class="button primary full" data-action="download-brief">${icon("download")}${t("downloadBrief")}</button><button class="button outline full" data-action="print-brief">${icon("file")}${t("printBrief")}</button></div><p class="fine">${t("briefDisclaimer")}</p></section><section class="brief-preview" aria-label="${t("briefPreview")}" id="brief-preview">${briefPreview()}</section></div>`;
+  return renderHearingRoom(data, params, lang, {
+    esc,
+    external,
+    icon,
+    portrait,
+  });
 }
 function aboutView() {
   return `<section class="page-intro narrow"><p class="eyebrow">SOURCES, NOT SCORES</p><h1>${t("methodTitle")}</h1><p class="lead">${t("methodBody")}</p></section><section class="coverage-panel"><h2>${t("coverage")}</h2><div class="coverage-stats">${[
@@ -367,7 +330,10 @@ function render() {
         ? localized(committee(view.split("/")[1])?.name) + " — "
         : view === "directory"
           ? ""
-          : t(view) + " — ") + "Senate Atlas";
+          : view === "briefing"
+            ? (localized(selectHearing(data.hearings, params)?.shortTitle) ||
+                t("briefing")) + " — "
+            : t(view) + " — ") + "Senate Atlas";
 }
 function updateFilters() {
   params = {
@@ -381,9 +347,6 @@ function updateFilters() {
   history.replaceState(null, "", url(view, params));
   limit = 12;
   updateResults();
-}
-function updateBrief() {
-  if ($("#brief-preview")) $("#brief-preview").innerHTML = briefPreview();
 }
 function updateButtons() {
   document.querySelectorAll('[data-action="save"]').forEach((btn) => {
@@ -480,56 +443,33 @@ document.addEventListener("click", async (e) => {
     updateResults();
   } else if (action === "share") {
     try {
-      await navigator.clipboard.writeText(location.href);
+      const h =
+        view === "briefing" ? selectHearing(data.hearings, params) : null;
+      const shared = h
+        ? new URL(hearingPermalink(h, lang))
+        : new URL(location.href);
+      if (h) shared.hash = url("briefing", { ...params, hearing: h.id });
+      await navigator.clipboard.writeText(shared.href);
       toast(t("copied"));
     } catch {
       toast(t("copyFailed"));
     }
-  } else if (action === "brief-all" || action === "brief-none") {
-    briefSelected =
-      action === "brief-all" ? briefMembers().map((m) => m.id) : [];
-    $$("[data-brief-id]").forEach(
-      (x) => (x.checked = briefSelected.includes(x.dataset.briefId)),
-    );
-    updateBrief();
-  } else if (action === "download-brief") {
-    if (!briefSelected.length) {
-      toast(t("briefEmpty"));
-      return;
+  } else if (action === "download-hearing") {
+    const hearing = selectHearing(data.hearings, params);
+    if (hearing) {
+      download(
+        hearingBriefMarkdown(hearing, lang),
+        "senate-atlas-" + hearing.id + "-" + lang + ".md",
+      );
+      toast(t("briefReady"));
     }
-    download(
-      briefingMarkdown({
-        committee: committee(briefCommittee),
-        members: briefMembers().filter((m) => briefSelected.includes(m.id)),
-        policies: data.policies,
-        topic: briefTopic,
-        notes: briefNotes,
-        lang,
-        meta: data.meta,
-      }),
-      "senate-atlas-" + briefCommittee + "-" + lang + ".md",
-    );
-    toast(t("briefSaved"));
-  } else if (action === "print-brief") {
-    if (!briefSelected.length) {
-      toast(t("briefEmpty"));
-      return;
-    }
-    document.body.classList.add("printing-brief");
+  } else if (action === "print-hearing") {
+    document.body.classList.add("printing-hearing");
     window.print();
-    document.body.classList.remove("printing-brief");
   }
 });
 document.addEventListener("input", (e) => {
   if (e.target.id === "search") updateFilters();
-  if (e.target.id === "brief-topic") {
-    briefTopic = e.target.value;
-    updateBrief();
-  }
-  if (e.target.id === "brief-notes") {
-    briefNotes = e.target.value;
-    updateBrief();
-  }
 });
 document.addEventListener("change", (e) => {
   if (
@@ -541,26 +481,32 @@ document.addEventListener("change", (e) => {
     ].includes(e.target.id)
   )
     updateFilters();
-  if (e.target.id === "brief-committee") {
-    briefCommittee = e.target.value;
-    briefSelected = null;
-    params.committee = briefCommittee;
-    history.replaceState(null, "", url("briefing", params));
-    render();
-  }
-  if (e.target.matches("[data-brief-id]")) {
-    briefSelected = toggleId(briefSelected, e.target.dataset.briefId);
-    updateBrief();
-  }
 });
 window.addEventListener("hashchange", () => {
+  const previousView = view,
+    previous = { ...params };
   limit = 12;
   render();
-  window.scrollTo({ top: 0, behavior: "instant" });
-  $("#main")?.focus({ preventScroll: true });
+  let target = null;
+  if (previousView === "briefing" && view === "briefing") {
+    if (previous.hearing !== params.hearing) target = $(".hearing-detail");
+    else if (previous.person !== params.person && params.person)
+      target = $(".person-dossier");
+    else if (previous.section !== params.section)
+      target = $(".hearing-section-nav");
+    else if (previous.hearing !== params.hearing) target = $(".hearing-detail");
+  }
+  if (target) {
+    target.setAttribute("tabindex", "-1");
+    target.scrollIntoView({ block: "start", behavior: "instant" });
+    target.focus({ preventScroll: true });
+  } else {
+    window.scrollTo({ top: 0, behavior: "instant" });
+    $("#main")?.focus({ preventScroll: true });
+  }
 });
 window.addEventListener("afterprint", () =>
-  document.body.classList.remove("printing-brief"),
+  document.body.classList.remove("printing-hearing"),
 );
 try {
   const res = await fetch("./data.json");
