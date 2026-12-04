@@ -53,7 +53,7 @@ The embedded test browser opened a blocking system print flow; it was dismissed 
 
 ## Hearing-library release — December 3, 2026
 
-- 17 automated tests passed, plus JavaScript syntax and build-asset validation.
+- 18 automated tests passed, plus JavaScript syntax and build-asset validation.
 - Selected each of four hearing events through the UI.
 - Opened the people map, selected Warren and Banks, and verified event details plus linked directory biographies.
 - Switched to Chinese while retaining the selected person and hearing.
@@ -62,3 +62,5 @@ The embedded test browser opened a blocking system print flow; it was dismissed 
 - Verified the sourcebook and official testimony links are present for the Commerce event.
 - Browser console contained no errors during these flows.
 - Native print/PDF output remains a manual browser-specific check; the complete brief has dedicated print styles.
+
+The initial-load URL-change regression is covered by a controlled pending-fetch test. Hash changes wait for the dataset; the final initial render uses the latest URL.
