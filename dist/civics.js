@@ -1,6 +1,6 @@
-import { personPhoto, placePhoto, placeAsset, portraitCredit, renderPhotoCredits } from "./media.js";
-import { route, parseHash, safeUrl } from "./model.js";
-import { textOf, regionName, civicStates, filterPeople, personPath, searchCivics, checkAnswer } from "./civics-model.js";
+import { personPhoto, placePhoto, placeAsset, portraitCredit, renderPhotoCredits } from "./media.js?v=8668e7ea8aa4";
+import { route, parseHash, safeUrl } from "./model.js?v=8668e7ea8aa4";
+import { textOf, regionName, civicStates, filterPeople, personPath, searchCivics, checkAnswer } from "./civics-model.js?v=8668e7ea8aa4";
 
 const escape = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 export const civicLabels = {

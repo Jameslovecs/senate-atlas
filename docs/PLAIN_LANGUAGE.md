@@ -25,3 +25,7 @@ The participant cards also show the senator's party/state and an excerpt from th
 `src/media.js` provides shared image rendering, explicit missing-photo fallbacks, and the `#photos` credit page. The original image files retain their licenses; the code license does not cover them. Portraits can be historical. Place photographs are reference views, not evidence of what happened at a particular hearing.
 
 The home and institution pages use real building photographs. Person cards and detail pages use portraits. Mobile hearing pages keep the introduction compact and show the main witness beside the selected hearing's title.
+
+## Returning visitors
+
+The build adds a deterministic content version to every stylesheet and JavaScript module URL, including module imports. This prevents a newly deployed page from reusing a previous release's cached UI. The dataset request revalidates its cached response. Asset verification rejects missing or mixed bundle versions.

@@ -70,7 +70,7 @@ export const hearingMessages = {
   },
   zh: {
     eyebrow: "国会听证会",
-    title: "这场听证会，到底在讨论什么？",
+    title: "这场听证会讲什么？",
     intro: "选一场听证会，先看在讨论什么，再认识发言的人，了解他们各自的主张。不懂美国政治，也可以从这里开始。",
     library: "选择听证会",
     libraryNote: "当前收录四场听证会，每篇都附官方原文，并标明核对日期。",

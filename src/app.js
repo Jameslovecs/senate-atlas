@@ -548,7 +548,7 @@ window.addEventListener("afterprint", () =>
   document.body.classList.remove("printing-hearing"),
 );
 try {
-  const res = await fetch("./data.json");
+  const res = await fetch("./data.json", { cache: "no-cache" });
   if (!res.ok) throw Error("data");
   data = await res.json();
   const known = new Set(data.members.map((m) => m.id));

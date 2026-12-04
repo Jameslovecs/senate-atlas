@@ -42,6 +42,15 @@ assert.equal(data.government.justices.length, 9);
 assert.equal(data.government.departments.length, 15);
 assert.equal(data.events.events.length, 2);
 assert.match(html, /Civic Atlas/);
+const version = html.match(/app\.js\?v=([a-f0-9]{12})/)?.[1];
+assert.ok(version, "The entry module must have a content version");
+for (const file of ["style.css", "civics.css", "reader.css"])
+  assert.ok(html.includes(file + "?v=" + version), "Unversioned stylesheet: " + file);
+for (const file of ["app.js", "model.js", "i18n.js", "hearings.js", "hearing-model.js", "civics.js", "civics-model.js", "media.js"]) {
+  const source = await readFile("dist/" + file, "utf8");
+  for (const match of source.matchAll(/from\s+["'](\.\/[^"']+)["']/g))
+    assert.ok(match[1].endsWith("?v=" + version), "Mixed module versions in " + file);
+}
 for (const asset of data.media.assets) {
   const bytes = await readFile("dist/" + asset.path);
   assert.ok(bytes.length > 1000, "Empty media: " + asset.id);

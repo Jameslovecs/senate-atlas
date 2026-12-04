@@ -1,4 +1,5 @@
 import { readFile, writeFile, mkdir, rm, cp, readdir, stat } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { committeeNames, states } from "../src/i18n.js";
 import { committeeId } from "../src/model.js";
 const read = async (p) => JSON.parse(await readFile(p, "utf8"));
@@ -175,7 +176,7 @@ await mkdir("dist", { recursive: true });
 for (const f of await readdir("dist"))
   await rm("dist/" + f, { force: true, recursive: true });
 await cp("public", "dist", { recursive: true });
-for (const file of [
+const sourceFiles = [
   "index.html",
   "app.js",
   "model.js",
@@ -188,11 +189,22 @@ for (const file of [
   "civics.css",
   "media.js",
   "reader.css",
-])
-  await cp("src/" + file, "dist/" + file);
+];
+const sourceContents = new Map(await Promise.all(sourceFiles.map(async (file) => [file, await readFile("src/" + file, "utf8")])));
+// GitHub Pages caches static files. Version the whole UI bundle so returning
+// visitors receive matching modules and styles as soon as a release is live.
+const bundleVersion = createHash("sha256").update([...sourceContents.values()].join("\0")).digest("hex").slice(0, 12);
+for (const [file, source] of sourceContents) {
+  const output = file.endsWith(".html")
+    ? source.replace(/((?:href|src)="\.\/[^"?]+\.(?:js|css))"/g, `$1?v=${bundleVersion}"`)
+    : file.endsWith(".js")
+      ? source.replace(/(from\s+["']\.\/[^"'?]+\.js)(["'])/g, `$1?v=${bundleVersion}$2`)
+      : source;
+  await writeFile("dist/" + file, output);
+}
 await writeFile("dist/data.json", JSON.stringify(dataset));
 await writeFile("dist/.nojekyll", "");
-await cp("src/index.html", "dist/404.html");
+await cp("dist/index.html", "dist/404.html");
 console.log(
   `Built ${all.length} profiles, ${dataset.meta.biographyCount} biographies, ${policies.length} policy records, ${hearings.length} hearing briefings. No API keys or runtime dependencies.`,
 );

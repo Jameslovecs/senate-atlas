@@ -1,4 +1,4 @@
-import { route } from "./model.js";
+import { route } from "./model.js?v=8668e7ea8aa4";
 
 export const hearingText = (value, lang = "en") =>
   value?.[lang] || value?.en || "";

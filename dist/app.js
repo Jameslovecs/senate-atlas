@@ -1,4 +1,4 @@
-import { messages, partyKey, glossary } from "./i18n.js";
+import { messages, partyKey, glossary } from "./i18n.js?v=8668e7ea8aa4";
 import {
   committeeId,
   filterMembers,
@@ -8,15 +8,15 @@ import {
   validateStoredIds,
   safeUrl,
   sortMembers,
-} from "./model.js";
-import { renderHearingRoom } from "./hearings.js";
-import { renderCivicView, civicLabels, civicTitle } from "./civics.js";
-import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js";
+} from "./model.js?v=8668e7ea8aa4";
+import { renderHearingRoom } from "./hearings.js?v=8668e7ea8aa4";
+import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=8668e7ea8aa4";
+import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=8668e7ea8aa4";
 import {
   selectHearing,
   hearingBriefMarkdown,
   hearingPermalink,
-} from "./hearing-model.js";
+} from "./hearing-model.js?v=8668e7ea8aa4";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (v) =>
@@ -548,7 +548,7 @@ window.addEventListener("afterprint", () =>
   document.body.classList.remove("printing-hearing"),
 );
 try {
-  const res = await fetch("./data.json");
+  const res = await fetch("./data.json", { cache: "no-cache" });
   if (!res.ok) throw Error("data");
   data = await res.json();
   const known = new Set(data.members.map((m) => m.id));
