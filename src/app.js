@@ -483,6 +483,7 @@ document.addEventListener("change", (e) => {
     updateFilters();
 });
 window.addEventListener("hashchange", () => {
+  if (!data) return;
   const previousView = view,
     previous = { ...params };
   limit = 12;
