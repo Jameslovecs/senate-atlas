@@ -1,5 +1,5 @@
-import { normalize, route, validateStoredIds } from "./model.js?v=c8a79ae99479";
-import { states } from "./i18n.js?v=c8a79ae99479";
+import { normalize, route, validateStoredIds } from "./model.js?v=09cdcb9c11d0";
+import { states } from "./i18n.js?v=09cdcb9c11d0";
 
 export const territories = {
   DC: ["District of Columbia", "哥伦比亚特区"],
@@ -63,6 +63,8 @@ export function searchIndex(data) {
   add(data.government.departments, "department", (m) => route("institutions", { branch: "executive", department: m.id }), "mission");
   add(data.events.events, "event", "event/");
   add(data.hearings, "hearing", (m) => route("briefing", { hearing: m.id }));
+  add(data.topics?.topics || [], "topic", "topic/");
+  add((data.questions?.questions || []).map((q) => ({ ...q, title: q.question, summary: q.answer })), "question", (q) => route("ask", { question: q.id }));
   return list;
 }
 export function searchCivics(data, query, category = "") {

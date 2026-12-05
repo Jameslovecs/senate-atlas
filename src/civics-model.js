@@ -63,6 +63,8 @@ export function searchIndex(data) {
   add(data.government.departments, "department", (m) => route("institutions", { branch: "executive", department: m.id }), "mission");
   add(data.events.events, "event", "event/");
   add(data.hearings, "hearing", (m) => route("briefing", { hearing: m.id }));
+  add(data.topics?.topics || [], "topic", "topic/");
+  add((data.questions?.questions || []).map((q) => ({ ...q, title: q.question, summary: q.answer })), "question", (q) => route("ask", { question: q.id }));
   return list;
 }
 export function searchCivics(data, query, category = "") {

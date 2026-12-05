@@ -1,0 +1,2877 @@
+{
+  "reviewedAt": "2026-12-04",
+  "questions": [
+    {
+      "id": "three-branches",
+      "question": {
+        "en": "What do the three branches of the U.S. government do?",
+        "zh": "美国政府的三个分支分别做什么？"
+      },
+      "aliases": {
+        "en": [
+          "What are the three branches?",
+          "Explain the legislative, executive and judicial branches.",
+          "How is power divided between Congress, the president and the courts?",
+          "What does separation of powers mean in the United States?"
+        ],
+        "zh": [
+          "美国三权分立是哪三权？",
+          "国会、总统和法院分别管什么？",
+          "美国的立法、行政、司法怎么分工？",
+          "美国政府的三个部分各负责什么？",
+          "什么是三权分立？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "three branches",
+          "separation of powers",
+          "legislative executive judicial",
+          "Congress president courts"
+        ],
+        "zh": [
+          "三权分立",
+          "立法行政司法",
+          "三个分支",
+          "国会总统法院"
+        ]
+      },
+      "answer": {
+        "en": "Congress, made up of the House and Senate, makes federal laws. The president leads the executive branch, whose departments and agencies carry out those laws. Federal courts decide cases and interpret laws and the Constitution within their jurisdiction.\n\nTheir powers can check one another. The president can veto a bill, the Senate considers judicial nominations, and courts can examine legal challenges they have authority to hear. They do not all vote on every government decision.",
+        "zh": "国会由众议院和参议院组成，负责制定联邦法律。总统领导行政部门，各部和行政机构负责执行法律。联邦法院审理自己有权受理的案件，解释法律和宪法。\n\n它们也会相互限制。例如，总统可以否决法案，参议院审议法官提名，法院可以审查符合受理条件的法律争议。但不是政府每做一件事，三个部分都要各投一次票。"
+      },
+      "sourceIds": [
+        "learn-branches",
+        "learn-courts",
+        "learn-nominations"
+      ],
+      "sources": [
+        {
+          "id": "learn-branches",
+          "title": {
+            "en": "Branches of the U.S. government",
+            "zh": "美国政府的三大分支"
+          },
+          "url": "https://www.usa.gov/branches-of-government"
+        },
+        {
+          "id": "learn-courts",
+          "title": {
+            "en": "Court Role and Structure",
+            "zh": "法院的职责与结构"
+          },
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure"
+        },
+        {
+          "id": "learn-nominations",
+          "title": {
+            "en": "About Nominations",
+            "zh": "认识总统提名"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/nominations.htm"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "The three branches",
+            "zh": "国会、总统和法院"
+          },
+          "path": "learn/branches"
+        }
+      ],
+      "followUpIds": [
+        "president-congress-courts",
+        "house-senate-difference",
+        "executive-order-limits"
+      ]
+    },
+    {
+      "id": "president-congress-courts",
+      "question": {
+        "en": "Can the president order Congress to pass a law or tell a judge how to rule?",
+        "zh": "总统能命令国会通过法律，或指挥法官判案吗？"
+      },
+      "aliases": {
+        "en": [
+          "Is the president the boss of Congress and the courts?",
+          "Does Congress have to do what the president says?",
+          "Can a president direct a court to decide a case a certain way?",
+          "Are Congress and the courts subordinate to the president?"
+        ],
+        "zh": [
+          "总统是国会和法院的上级吗？",
+          "国会必须听总统的吗？",
+          "总统能让法官按自己的意思判吗？",
+          "总统能要求国会必须通过某项法案吗？",
+          "为什么总统不能决定一切？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "president controls Congress",
+          "president directs judges",
+          "independent branches",
+          "constitutional powers"
+        ],
+        "zh": [
+          "总统指挥国会",
+          "总统指挥法官",
+          "上下级",
+          "各自权力"
+        ]
+      },
+      "answer": {
+        "en": "The president is not the superior of Congress or the courts. A president can propose policies and sign or veto bills, but Congress must make its own legislative decisions. Courts decide cases under the law; a president who nominated a justice does not direct that justice’s ruling.\n\nThe branches still interact. For example, the Senate decides whether to consent to a Supreme Court nomination. Appointment is a separate decision from judging a later case.",
+        "zh": "总统不是国会或法院的上级。总统可以提出政策主张、签署或否决法案，但国会要自己作出立法决定。法院依据法律审案，提名某位大法官的总统不能指挥他怎样判案。\n\n各方仍会参与彼此的一些重要决定。例如，总统提名最高法院大法官，要由参议院决定是否同意。但参与任命，不等于能够控制之后的判决。"
+      },
+      "sourceIds": [
+        "learn-branches",
+        "learn-nominations",
+        "gov-scotus-powers"
+      ],
+      "sources": [
+        {
+          "id": "learn-branches",
+          "title": {
+            "en": "Branches of the U.S. government",
+            "zh": "美国政府的三大分支"
+          },
+          "url": "https://www.usa.gov/branches-of-government"
+        },
+        {
+          "id": "learn-nominations",
+          "title": {
+            "en": "About Nominations",
+            "zh": "认识总统提名"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/nominations.htm"
+        },
+        {
+          "id": "gov-scotus-powers",
+          "title": {
+            "en": "Supreme Court: The Court and Constitutional Interpretation",
+            "zh": "美国最高法院：法院与宪法解释"
+          },
+          "url": "https://www.supremecourt.gov/about/constitutional.aspx"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "How the branches interact",
+            "zh": "三个分支怎样相互限制"
+          },
+          "path": "learn/branches"
+        },
+        {
+          "label": {
+            "en": "Supreme Court appointments",
+            "zh": "大法官怎样产生"
+          },
+          "path": "institutions?branch=court&scenario=appointments"
+        }
+      ],
+      "followUpIds": [
+        "supreme-court-appointments",
+        "presidential-veto"
+      ],
+      "topicId": "agency-power"
+    },
+    {
+      "id": "house-senate-difference",
+      "question": {
+        "en": "What is the difference between the House and the Senate?",
+        "zh": "众议院和参议院有什么区别？"
+      },
+      "aliases": {
+        "en": [
+          "How are the two chambers of Congress different?",
+          "How do the House and Senate represent states differently?",
+          "Compare the House of Representatives with the Senate.",
+          "Is the Senate above the House?"
+        ],
+        "zh": [
+          "参议院与众议院怎么区分？",
+          "美国国会两院有什么不同？",
+          "参议院是众议院的上级吗？",
+          "参众两院分别代表谁？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "House Senate difference",
+          "two chambers",
+          "two senators per state",
+          "population representation"
+        ],
+        "zh": [
+          "参众两院区别",
+          "每州两席",
+          "按人口分配",
+          "两院关系"
+        ]
+      },
+      "answer": {
+        "en": "House seats are apportioned among states by population, and representatives generally serve two-year terms. Each state has two Senate seats, and senators serve six-year terms, with roughly one-third of seats regularly up for election every two years. Neither chamber is the other’s supervisor.\n\nOrdinary federal bills need both chambers to approve identical text. Some jobs differ: the House brings impeachment charges, while the Senate holds the trial. The Senate also considers specified presidential nominations, including Supreme Court nominees; the House does not confirm them.",
+        "zh": "众议院席位按各州人口分配，众议员通常任期两年。参议院每州都有两席，参议员任期六年，通常每两年约三分之一席位改选。两院之间没有上下级关系。\n\n一般联邦法案要由两院通过完全相同的文本。也有各自负责的事：弹劾时，众议院提出指控，参议院审判；最高法院大法官等特定职位的总统提名，由参议院审议和确认，众议院不参加确认表决。"
+      },
+      "sourceIds": [
+        "learn-house",
+        "learn-senate-constitution",
+        "learn-laws",
+        "learn-nominations",
+        "learn-impeachment"
+      ],
+      "sources": [
+        {
+          "id": "learn-house",
+          "title": {
+            "en": "The House Explained",
+            "zh": "认识众议院"
+          },
+          "url": "https://www.house.gov/the-house-explained"
+        },
+        {
+          "id": "learn-senate-constitution",
+          "title": {
+            "en": "About the Senate and the Constitution",
+            "zh": "参议院与宪法"
+          },
+          "url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution.htm"
+        },
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        },
+        {
+          "id": "learn-nominations",
+          "title": {
+            "en": "About Nominations",
+            "zh": "认识总统提名"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/nominations.htm"
+        },
+        {
+          "id": "learn-impeachment",
+          "title": {
+            "en": "About Impeachment",
+            "zh": "认识弹劾"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/impeachment.htm"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "House and Senate",
+            "zh": "两院的席位和权力"
+          },
+          "path": "learn/house-senate"
+        }
+      ],
+      "followUpIds": [
+        "house-435-seats",
+        "bill-becomes-law",
+        "impeachment-removal"
+      ]
+    },
+    {
+      "id": "house-435-seats",
+      "question": {
+        "en": "Does the House always have exactly 435 voting members in office?",
+        "zh": "众议院是不是随时都有435名有表决权的议员？"
+      },
+      "aliases": {
+        "en": [
+          "Why can the House member count be below 435?",
+          "Are 435 House seats the same as 435 serving members?",
+          "How many voting seats does the House have?",
+          "Do the six nonvoting House members count toward the 435 seats?"
+        ],
+        "zh": [
+          "为什么众议院在任人数可能不到435人？",
+          "435是众议院席位数还是在任人数？",
+          "众议院的435席包括无表决权代表吗？",
+          "众议院到底有多少个正式表决席位？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "435 statutory seats",
+          "House vacancies",
+          "nonvoting members",
+          "delegates resident commissioner"
+        ],
+        "zh": [
+          "435席",
+          "众议院空缺",
+          "无表决权成员",
+          "波多黎各驻院专员"
+        ]
+      },
+      "answer": {
+        "en": "435 is the number of statutory voting seats, not a guarantee that all of them are occupied on a particular day. Vacancies can reduce the number of serving voting members.\n\nThe House also has six additional nonvoting members: five delegates and Puerto Rico’s resident commissioner. They can participate in House work but cannot vote when the full chamber acts as the House of Representatives. They are not part of the 435 voting seats.",
+        "zh": "435是法律规定的有全院表决权席位数，不代表任何一天都恰好有435人在任。如果有人离任，空缺尚未补齐，在任人数就会减少。\n\n此外还有六名不享有正式全院表决权的成员：五名代表和波多黎各驻院专员。他们可以参与众议院工作，但不能参加众议院的正式全院表决。这六人不计入435个表决席位。"
+      },
+      "sourceIds": [
+        "learn-house"
+      ],
+      "sources": [
+        {
+          "id": "learn-house",
+          "title": {
+            "en": "The House Explained",
+            "zh": "认识众议院"
+          },
+          "url": "https://www.house.gov/the-house-explained"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "House seats and representation",
+            "zh": "众议院席位怎样分配"
+          },
+          "path": "learn/house-senate"
+        },
+        {
+          "label": {
+            "en": "House directory",
+            "zh": "查看众议院名册"
+          },
+          "path": "people?chamber=house"
+        }
+      ],
+      "followUpIds": [
+        "house-senate-difference"
+      ]
+    },
+    {
+      "id": "bill-becomes-law",
+      "question": {
+        "en": "How does a federal bill become law?",
+        "zh": "美国联邦法案怎样成为法律？"
+      },
+      "aliases": {
+        "en": [
+          "What steps turn a bill into a law?",
+          "Is a bill law once the House passes it?",
+          "Do both chambers have to pass the same bill?",
+          "What still has to happen after a committee approves a bill?"
+        ],
+        "zh": [
+          "法案通过众议院就算法律了吗？",
+          "委员会通过法案之后还要做什么？",
+          "参众两院必须通过同一个版本吗？",
+          "一个立法提案怎样才能正式成法？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "bill becomes law",
+          "identical text",
+          "committee passage",
+          "House Senate president"
+        ],
+        "zh": [
+          "法案成法",
+          "两院同一文本",
+          "委员会通过",
+          "总统签署"
+        ]
+      },
+      "answer": {
+        "en": "A common route is introduction by a member of Congress, committee consideration, passage of identical text by the House and Senate, and the president’s signature. A proposal can stop at any of those earlier stages. Approval by a committee or just one chamber is not enactment.\n\nA returned presidential veto can be overridden by the required two-thirds votes in both chambers. Becoming law also does not mean that every provision starts immediately: the law may set later effective dates or require further agency rules.",
+        "zh": "常见过程是：议员提出法案，委员会审议，众议院和参议院通过完全相同的文本，再由总统签署。法案可能停在前面的任何一步。委员会通过，或只有一院通过，都不等于已经成为法律。\n\n如果总统否决并退回法案，国会仍可在两院分别达到规定的三分之二多数后推翻否决。成为法律后，也不一定所有条款立即执行；还要看生效日期，以及是否需要行政机构先制定细则。"
+      },
+      "sourceIds": [
+        "learn-laws",
+        "learn-house-process",
+        "learn-voting",
+        "learn-rulemaking"
+      ],
+      "sources": [
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        },
+        {
+          "id": "learn-house-process",
+          "title": {
+            "en": "The Legislative Process",
+            "zh": "众议院立法程序"
+          },
+          "url": "https://www.house.gov/the-house-explained/the-legislative-process"
+        },
+        {
+          "id": "learn-voting",
+          "title": {
+            "en": "About Voting",
+            "zh": "认识参议院表决"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/voting.htm"
+        },
+        {
+          "id": "learn-rulemaking",
+          "title": {
+            "en": "5 U.S.C. § 553: Rule making",
+            "zh": "《美国法典》第5编第553条：规则制定"
+          },
+          "url": "https://uscode.house.gov/us/usc/t5/s553/"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "From proposal to law",
+            "zh": "法案成法的步骤"
+          },
+          "path": "learn/bill-law"
+        }
+      ],
+      "followUpIds": [
+        "presidential-veto",
+        "senate-cloture",
+        "genius-act-law-date"
+      ]
+    },
+    {
+      "id": "presidential-veto",
+      "question": {
+        "en": "Can Congress override a presidential veto?",
+        "zh": "总统否决法案后，国会还能推翻否决吗？"
+      },
+      "aliases": {
+        "en": [
+          "Can a bill become law after the president vetoes it?",
+          "How can Congress overcome a veto?",
+          "How many votes are needed to override a returned veto?",
+          "Can Congress reject the president’s veto?"
+        ],
+        "zh": [
+          "总统否决了，法案还有机会成为法律吗？",
+          "国会怎么推翻总统的否决？",
+          "推翻总统退回的否决需要多少票？",
+          "总统把法案否决并退回后，国会还能让它成法吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "override veto",
+          "returned veto",
+          "two-thirds each chamber",
+          "presidential rejection"
+        ],
+        "zh": [
+          "推翻否决",
+          "退回法案",
+          "两院三分之二",
+          "总统否决权"
+        ]
+      },
+      "answer": {
+        "en": "Yes, for a regular veto in which the president returns the bill to Congress. Overriding it requires the prescribed two-thirds vote in each chamber. Winning that vote in only the House or only the Senate is not enough.\n\nThis describes a returned veto. Presidential inaction is governed by separate constitutional rules, so it should not be treated as the same procedure.",
+        "zh": "可以，但这里说的是总统否决并把法案退回国会的情况。国会要推翻这种否决，众议院和参议院都必须达到规定的三分之二多数。只有一院达到还不够。\n\n如果总统既不签署也不退回法案，适用的是另外的宪法规定，不能直接套用上述退回式否决的过程。"
+      },
+      "sourceIds": [
+        "learn-laws",
+        "learn-voting",
+        "learn-constitution"
+      ],
+      "sources": [
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        },
+        {
+          "id": "learn-voting",
+          "title": {
+            "en": "About Voting",
+            "zh": "认识参议院表决"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/voting.htm"
+        },
+        {
+          "id": "learn-constitution",
+          "title": {
+            "en": "Constitution Annotated: 2024 Supplement",
+            "zh": "美国宪法注释：2024年增补本"
+          },
+          "url": "https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Presidential action on a bill",
+            "zh": "总统收到法案后能做什么"
+          },
+          "path": "learn/bill-law"
+        }
+      ],
+      "followUpIds": [
+        "bill-becomes-law",
+        "house-senate-difference"
+      ]
+    },
+    {
+      "id": "senate-cloture",
+      "question": {
+        "en": "Does a Senate bill need 60 votes to pass?",
+        "zh": "参议院通过法案都需要60票吗？"
+      },
+      "aliases": {
+        "en": [
+          "Why do people say the Senate needs 60 votes?",
+          "Is cloture the same as passing a bill?",
+          "What does a cloture vote decide?",
+          "What is the difference between ending debate and final passage?"
+        ],
+        "zh": [
+          "为什么新闻总说参议院要60票？",
+          "终结辩论是不是法案已经通过？",
+          "参议院的终结辩论表决在决定什么？",
+          "限制辩论和最终通过法案有什么区别？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "cloture",
+          "60 votes",
+          "three-fifths",
+          "final passage debate"
+        ],
+        "zh": [
+          "终结辩论",
+          "60票",
+          "五分之三",
+          "最终通过"
+        ]
+      },
+      "answer": {
+        "en": "Not every bill needs 60 votes for final passage. For most legislation, invoking cloture—a procedure that limits debate—generally requires three-fifths of senators duly chosen and sworn, usually 60 when there are 100.\n\nFinal passage usually requires a simple majority. Cloture and passage are different votes, and exceptions and other thresholds exist. A report that cloture was invoked does not establish that the bill passed or became law.",
+        "zh": "不是每项法案的最终通过都需要60票。新闻里的60票，经常指“终结辩论”：限制继续辩论的程序。对大多数立法事项，通常需要已依法产生并宣誓就职的参议员中五分之三支持；人数为100时，通常就是60票。\n\n最终通过法案通常按简单多数决定。这和终结辩论是不同的表决，而且存在例外和其他门槛。听到“终结辩论通过”，还不能认定法案已经通过，更不能认定它已成为法律。"
+      },
+      "sourceIds": [
+        "learn-cloture",
+        "learn-voting",
+        "learn-laws"
+      ],
+      "sources": [
+        {
+          "id": "learn-cloture",
+          "title": {
+            "en": "About Filibusters and Cloture",
+            "zh": "拖延议事与终结辩论"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm"
+        },
+        {
+          "id": "learn-voting",
+          "title": {
+            "en": "About Voting",
+            "zh": "认识参议院表决"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/voting.htm"
+        },
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Reading a Senate vote",
+            "zh": "怎样看参议院的表决"
+          },
+          "path": "learn/reading-news"
+        },
+        {
+          "label": {
+            "en": "Cloture",
+            "zh": "终结辩论是什么"
+          },
+          "path": "glossary?term=cloture"
+        }
+      ],
+      "followUpIds": [
+        "bill-becomes-law",
+        "presidential-veto"
+      ]
+    },
+    {
+      "id": "impeachment-removal",
+      "question": {
+        "en": "Does impeachment immediately remove a president from office?",
+        "zh": "总统被弹劾，就会立即下台吗？"
+      },
+      "aliases": {
+        "en": [
+          "What happens after the House impeaches a president?",
+          "Is impeachment the same as removal?",
+          "Does the House vote alone remove an impeached president?",
+          "Does convicting a president always require exactly 67 senators?"
+        ],
+        "zh": [
+          "弹劾是不是等于免职？",
+          "众议院通过弹劾后，总统就不能任职了吗？",
+          "众议院弹劾总统之后，还要经过什么才能免职？",
+          "弹劾定罪是不是固定要67票？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "impeachment removal",
+          "House charges Senate trial",
+          "two-thirds present",
+          "chief justice presides"
+        ],
+        "zh": [
+          "弹劾免职",
+          "众议院指控参议院审判",
+          "出席者三分之二",
+          "67票"
+        ]
+      },
+      "answer": {
+        "en": "No. Impeachment means the House has approved formal charges; it is not a conviction. The Senate holds the trial. When a president is tried, the chief justice presides, but senators decide the verdict.\n\nConviction requires two-thirds of senators present. If all 100 are present, that means at least 67 votes. Conviction removes a serving official from office. This constitutional process is separate from a criminal trial.",
+        "zh": "不会。众议院通过弹劾，是提出正式指控，不是已经定罪。之后由参议院审判。审判总统时，首席大法官主持，但是否定罪由参议员投票决定。\n\n定罪需要出席参议员中至少三分之二支持。如果100人都出席，才是至少67票。在任官员被定罪后会被免职。弹劾审判与刑事审判是不同的程序。"
+      },
+      "sourceIds": [
+        "learn-impeachment"
+      ],
+      "sources": [
+        {
+          "id": "learn-impeachment",
+          "title": {
+            "en": "About Impeachment",
+            "zh": "认识弹劾"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/impeachment.htm"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "How impeachment works",
+            "zh": "弹劾和审判的步骤"
+          },
+          "path": "institutions?branch=congress&scenario=impeachment"
+        }
+      ],
+      "followUpIds": [
+        "house-senate-difference",
+        "president-congress-courts"
+      ]
+    },
+    {
+      "id": "executive-order-limits",
+      "question": {
+        "en": "Can a president use an executive order to do anything?",
+        "zh": "总统能用行政命令做任何事吗？"
+      },
+      "aliases": {
+        "en": [
+          "What limits an executive order?",
+          "Can an executive order rewrite any law?",
+          "Does an executive order let the president bypass Congress completely?",
+          "What legal authority does an executive order need?"
+        ],
+        "zh": [
+          "行政命令有什么法律限制？",
+          "总统能靠行政命令随意改法律吗？",
+          "行政命令是不是可以完全绕过国会？",
+          "总统发布行政命令需要法律依据吗？",
+          "美国总统可以随便发行政令吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "executive order authority",
+          "constitutional statutory basis",
+          "legal limits",
+          "agency implementation"
+        ],
+        "zh": [
+          "行政命令权限",
+          "宪法法律依据",
+          "不能随意改法",
+          "行政机构执行"
+        ]
+      },
+      "answer": {
+        "en": "An executive order is a written presidential directive, often telling executive officials how to act. Its authority must come from the Constitution or a statute; the title “executive order” does not create unlimited power.\n\nImplementation may still require agency decisions, legally required procedures and funding. Congress can change relevant laws, and courts can examine legal challenges in cases they have authority to hear. An order’s publication alone does not settle every question about its legality.",
+        "zh": "行政命令是总统发出的书面指令，常用来要求行政官员采取行动。总统必须有宪法或法律依据，不能因为文件叫“行政命令”就想做什么做什么。\n\n执行时，可能还需要行政机构作出具体决定、完成法律要求的步骤，并获得经费。国会可以修改相关法律，法院也可以审理符合条件的法律争议。命令已经发布，不代表其中每一条都已被认定合法。"
+      },
+      "sourceIds": [
+        "learn-orders",
+        "learn-rulemaking",
+        "learn-budget",
+        "learn-courts"
+      ],
+      "sources": [
+        {
+          "id": "learn-orders",
+          "title": {
+            "en": "Executive Orders: An Introduction — Congressional Research Service",
+            "zh": "行政命令入门——国会研究处"
+          },
+          "url": "https://www.congress.gov/crs_external_products/R/PDF/R46738/R46738.3.pdf"
+        },
+        {
+          "id": "learn-rulemaking",
+          "title": {
+            "en": "5 U.S.C. § 553: Rule making",
+            "zh": "《美国法典》第5编第553条：规则制定"
+          },
+          "url": "https://uscode.house.gov/us/usc/t5/s553/"
+        },
+        {
+          "id": "learn-budget",
+          "title": {
+            "en": "The federal budget process",
+            "zh": "联邦预算程序"
+          },
+          "url": "https://www.usa.gov/federal-budget-process"
+        },
+        {
+          "id": "learn-courts",
+          "title": {
+            "en": "Court Role and Structure",
+            "zh": "法院的职责与结构"
+          },
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Presidents and agencies",
+            "zh": "总统与行政机构怎样执行政策"
+          },
+          "path": "learn/executive-agencies"
+        }
+      ],
+      "followUpIds": [
+        "presidential-budget",
+        "preliminary-injunction",
+        "loper-bright-agencies"
+      ],
+      "topicId": "agency-power"
+    },
+    {
+      "id": "presidential-budget",
+      "question": {
+        "en": "Can the president spend the money requested in a proposed budget?",
+        "zh": "总统提出预算后，就能照着花钱吗？"
+      },
+      "aliases": {
+        "en": [
+          "Is the president’s budget already approved spending?",
+          "Who authorizes federal spending after a presidential budget request?",
+          "Does a budget proposal give agencies money?",
+          "What is the difference between a budget request and an appropriation?"
+        ],
+        "zh": [
+          "总统的预算是不是已经获得拨款？",
+          "预算提案和拨款有什么区别？",
+          "总统申请经费之后还要国会批准吗？",
+          "行政机构能直接使用总统预算里的钱吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "budget request appropriation",
+          "federal spending authority",
+          "Congress funding",
+          "presidential proposal"
+        ],
+        "zh": [
+          "预算请求",
+          "国会拨款",
+          "用钱计划",
+          "支出授权"
+        ]
+      },
+      "answer": {
+        "en": "A presidential budget request is a proposal. It does not authorize every dollar requested. Congress provides appropriations through law, specifying the purposes for which public money may be used.\n\nAn agency can therefore have a policy goal without yet having the necessary funding. A hearing or a presidential announcement should not be mistaken for an enacted appropriation.",
+        "zh": "总统的预算是一份用钱计划，不是其中每笔钱都已经获准支出。国会要通过拨款法律，规定公共资金可以用在什么地方。\n\n因此，行政机构即使已经提出政策目标，也不代表所需经费已经到位。听证会讨论过，或总统宣布过，都不能替代正式拨款。"
+      },
+      "sourceIds": [
+        "learn-budget",
+        "learn-constitution",
+        "learn-laws"
+      ],
+      "sources": [
+        {
+          "id": "learn-budget",
+          "title": {
+            "en": "The federal budget process",
+            "zh": "联邦预算程序"
+          },
+          "url": "https://www.usa.gov/federal-budget-process"
+        },
+        {
+          "id": "learn-constitution",
+          "title": {
+            "en": "Constitution Annotated: 2024 Supplement",
+            "zh": "美国宪法注释：2024年增补本"
+          },
+          "url": "https://constitution.congress.gov/static/files/GPO-CONAN-2024-SUPP.pdf"
+        },
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Budgets and agency action",
+            "zh": "预算、拨款与行政机构"
+          },
+          "path": "learn/executive-agencies"
+        }
+      ],
+      "followUpIds": [
+        "federal-shutdown",
+        "bill-becomes-law",
+        "ai-hearing-funding"
+      ]
+    },
+    {
+      "id": "federal-shutdown",
+      "question": {
+        "en": "What does a U.S. government shutdown actually mean?",
+        "zh": "美国政府“停摆”是怎么回事？"
+      },
+      "aliases": {
+        "en": [
+          "Does the whole federal government close during a shutdown?",
+          "Why can a funding gap stop government work?",
+          "Does a shutdown stop every federal activity?",
+          "How does a federal funding lapse cause a shutdown?"
+        ],
+        "zh": [
+          "政府停摆是不是所有部门都关门？",
+          "国会拨款没通过为什么会停摆？",
+          "政府停摆会让所有联邦工作都停止吗？",
+          "联邦政府经费中断时会发生什么？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "government shutdown",
+          "funding gap",
+          "continuing resolution",
+          "temporary appropriations"
+        ],
+        "zh": [
+          "政府停摆",
+          "经费中断",
+          "持续拨款决议",
+          "临时拨款"
+        ]
+      },
+      "answer": {
+        "en": "A shutdown can begin when funding for some federal operations expires before replacement funding becomes law. Affected agencies curtail work under applicable rules. Activities with available funding or legal exceptions can continue, so the whole government does not necessarily close.\n\nA continuing resolution is a law that temporarily extends funding while regular appropriations remain unfinished. The scope and duration depend on its text. This explains the process; it is not a claim that a shutdown is happening now.",
+        "zh": "部分联邦工作的拨款到期，而新的拨款法案还没有成为法律时，就可能出现停摆。受影响的机构须按规定暂停或缩减工作；仍有经费，或法律允许例外继续进行的工作，可以继续。因此，不一定是整个联邦政府全部关门。\n\n“持续拨款决议”是一种临时延续经费的法律，用来应对常规拨款尚未完成的情况。能延续多久、覆盖哪些工作，要看具体条文。这里解释的是运作方式，不是在报告当前发生了停摆。"
+      },
+      "sourceIds": [
+        "learn-shutdown",
+        "learn-budget",
+        "learn-laws"
+      ],
+      "sources": [
+        {
+          "id": "learn-shutdown",
+          "title": {
+            "en": "Funding Gaps and Shutdowns in the Federal Government",
+            "zh": "联邦拨款中断与政府停摆"
+          },
+          "url": "https://history.house.gov/Institution/Shutdown/Government-Shutdowns/"
+        },
+        {
+          "id": "learn-budget",
+          "title": {
+            "en": "The federal budget process",
+            "zh": "联邦预算程序"
+          },
+          "url": "https://www.usa.gov/federal-budget-process"
+        },
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "A funding gap and shutdown",
+            "zh": "经费中断后会发生什么"
+          },
+          "path": "institutions?branch=congress&scenario=shutdown"
+        }
+      ],
+      "followUpIds": [
+        "presidential-budget",
+        "bill-becomes-law"
+      ]
+    },
+    {
+      "id": "supreme-court-appointments",
+      "question": {
+        "en": "Who chooses Supreme Court justices?",
+        "zh": "美国最高法院大法官由谁选任？"
+      },
+      "aliases": {
+        "en": [
+          "How is a Supreme Court justice appointed?",
+          "Does the president appoint justices alone?",
+          "Does the House vote on Supreme Court nominees?",
+          "Can a Supreme Court nominee take office as soon as the president names them?"
+        ],
+        "zh": [
+          "大法官是总统一个人说了算吗？",
+          "最高法院人选需要哪一院批准？",
+          "众议院参加大法官确认表决吗？",
+          "提名、参议院确认和正式任命有什么区别？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "Supreme Court appointment",
+          "presidential nomination",
+          "Senate confirmation",
+          "House no confirmation vote"
+        ],
+        "zh": [
+          "大法官任命",
+          "总统提名",
+          "参议院确认",
+          "众议院不确认"
+        ]
+      },
+      "answer": {
+        "en": "In the ordinary appointment process, the president nominates a candidate, the Senate decides whether to consent, and the president then makes the formal appointment. The House does not vote on confirmation. Announcing a preferred candidate is not the same as putting that person on the Court.\n\nJustices have no fixed electoral term: the Constitution provides service during good behavior, and they may retire or resign. The nominating president does not direct their decisions in individual cases.",
+        "zh": "通常的任命过程是：总统提名，参议院决定是否同意，随后由总统正式任命。众议院不参加确认表决。总统公开宣布想选谁，并不等于那个人已经上任。\n\n大法官没有固定的选举任期；宪法规定，他们在“行为良好”期间任职，也可以退休或辞职。提名他们的总统不能指挥他们在某宗案件中怎样判。"
+      },
+      "sourceIds": [
+        "learn-nominations",
+        "learn-supreme-faq",
+        "learn-branches"
+      ],
+      "sources": [
+        {
+          "id": "learn-nominations",
+          "title": {
+            "en": "About Nominations",
+            "zh": "认识总统提名"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/nominations.htm"
+        },
+        {
+          "id": "learn-supreme-faq",
+          "title": {
+            "en": "Supreme Court: FAQs — General Information",
+            "zh": "最高法院常见问题：基本信息"
+          },
+          "url": "https://www.supremecourt.gov/about/faq_general.aspx"
+        },
+        {
+          "id": "learn-branches",
+          "title": {
+            "en": "Branches of the U.S. government",
+            "zh": "美国政府的三大分支"
+          },
+          "url": "https://www.usa.gov/branches-of-government"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "How justices are appointed",
+            "zh": "大法官任命步骤"
+          },
+          "path": "institutions?branch=court&scenario=appointments"
+        }
+      ],
+      "followUpIds": [
+        "supreme-court-appeals",
+        "president-congress-courts"
+      ]
+    },
+    {
+      "id": "supreme-court-appeals",
+      "question": {
+        "en": "Does the Supreme Court have to hear every appeal?",
+        "zh": "向最高法院上诉，它就一定会受理吗？"
+      },
+      "aliases": {
+        "en": [
+          "Can every case get a Supreme Court hearing?",
+          "Does requesting Supreme Court review guarantee a hearing?",
+          "Is a Supreme Court appeal automatic?",
+          "What happens when someone asks the Supreme Court to review a lower-court ruling?"
+        ],
+        "zh": [
+          "最高法院会审每一宗上诉吗？",
+          "申请最高法院复审就等于受理了吗？",
+          "上诉到最高法院是不是一定会开庭？",
+          "不服上诉法院判决就能让最高法院重审吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "Supreme Court review",
+          "appeal accepted",
+          "petition to hear case",
+          "selective review"
+        ],
+        "zh": [
+          "最高法院受理",
+          "申请复审",
+          "上诉是否开庭",
+          "并非每案受理"
+        ]
+      },
+      "answer": {
+        "en": "No. The Supreme Court can review certain federal and state court decisions, but it does not hear every case submitted to it. Most disputes never receive a Supreme Court hearing.\n\nA request for review, a decision to hear the case, and a ruling on who wins are separate things. Courts also need legal authority—jurisdiction—to hear a dispute; they do not automatically approve or reject every new government policy.",
+        "zh": "不一定。最高法院可以复审某些联邦法院和州法院的裁决，但不会受理每一宗提交给它的案件。大多数争议不会由最高法院审理。\n\n申请复审、法院同意受理、法院判定谁胜诉，是不同的事。法院还必须有权审理这个争议，也就是具有“管辖权”；每项政府新政策不会自动送到法院审批。"
+      },
+      "sourceIds": [
+        "learn-supreme-faq",
+        "learn-courts",
+        "learn-appeals",
+        "gov-scotus-procedure"
+      ],
+      "sources": [
+        {
+          "id": "learn-supreme-faq",
+          "title": {
+            "en": "Supreme Court: FAQs — General Information",
+            "zh": "最高法院常见问题：基本信息"
+          },
+          "url": "https://www.supremecourt.gov/about/faq_general.aspx"
+        },
+        {
+          "id": "learn-courts",
+          "title": {
+            "en": "Court Role and Structure",
+            "zh": "法院的职责与结构"
+          },
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure"
+        },
+        {
+          "id": "learn-appeals",
+          "title": {
+            "en": "About the U.S. Courts of Appeals",
+            "zh": "认识联邦上诉法院"
+          },
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure/about-us-courts-appeals"
+        },
+        {
+          "id": "gov-scotus-procedure",
+          "title": {
+            "en": "Supreme Court: Court Procedures",
+            "zh": "美国最高法院：审理程序"
+          },
+          "url": "https://www.supremecourt.gov/about/procedures.aspx"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Which cases courts hear",
+            "zh": "法院能审理哪些案件"
+          },
+          "path": "learn/courts"
+        }
+      ],
+      "followUpIds": [
+        "preliminary-injunction",
+        "supreme-court-appointments"
+      ]
+    },
+    {
+      "id": "preliminary-injunction",
+      "question": {
+        "en": "If a court temporarily blocks a policy, has the case been decided?",
+        "zh": "法院暂时叫停一项政策，是不是已经作出最终判决？"
+      },
+      "aliases": {
+        "en": [
+          "Is a preliminary injunction a final judgment?",
+          "Does a policy being blocked mean the lawsuit is over?",
+          "What is the difference between an interim court order and a final ruling?",
+          "Has the plaintiff won if a judge issues a preliminary injunction?"
+        ],
+        "zh": [
+          "初步禁令和最终判决一样吗？",
+          "政策被叫停是不是官司已经结束？",
+          "法院发临时禁令就代表原告胜诉了吗？",
+          "新闻说政策被法院挡下，是最终结果吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "preliminary injunction",
+          "temporary block",
+          "interim order final judgment",
+          "ongoing litigation"
+        ],
+        "zh": [
+          "初步禁令",
+          "暂时叫停",
+          "临时命令",
+          "最终判决"
+        ]
+      },
+      "answer": {
+        "en": "Not necessarily. A preliminary injunction can restrain action while a lawsuit continues. It is different from the final judgment resolving the case.\n\nCheck what the order actually requires, who it applies to, and whether a later ruling has changed its effect. Simply filing a lawsuit does not establish that the policy stopped; a headline saying “blocked” may describe an interim decision rather than the final result.",
+        "zh": "不一定。案件还没审完时，法院可能先发出初步禁令，暂时限制某种行动。这与解决案件的最终判决不同。\n\n要看命令具体限制什么、适用于谁，以及后来的裁判有没有改变它的效力。有人起诉本身，也不代表政策已经停下。新闻说“被叫停”，可能只是在说审理期间的一项临时决定。"
+      },
+      "sourceIds": [
+        "learn-court-glossary",
+        "learn-courts"
+      ],
+      "sources": [
+        {
+          "id": "learn-court-glossary",
+          "title": {
+            "en": "Glossary of Legal Terms",
+            "zh": "法院法律术语表"
+          },
+          "url": "https://www.uscourts.gov/glossary"
+        },
+        {
+          "id": "learn-courts",
+          "title": {
+            "en": "Court Role and Structure",
+            "zh": "法院的职责与结构"
+          },
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Court orders and final judgments",
+            "zh": "临时禁令与最终判决"
+          },
+          "path": "learn/courts"
+        }
+      ],
+      "followUpIds": [
+        "supreme-court-appeals",
+        "executive-order-limits"
+      ],
+      "topicId": "agency-power"
+    },
+    {
+      "id": "loper-bright-agencies",
+      "question": {
+        "en": "What did the Supreme Court change in Loper Bright?",
+        "zh": "Loper Bright案改变了法院审查行政机构的什么规则？"
+      },
+      "aliases": {
+        "en": [
+          "What did overturning Chevron change?",
+          "Does Loper Bright mean judges must assess agency authority independently?",
+          "What was the June 28, 2024 ruling about agency interpretations?",
+          "What happened to Chevron deference?"
+        ],
+        "zh": [
+          "推翻Chevron是什么意思？",
+          "最高法院为什么不再按Chevron规则审查机构解释？",
+          "2024年6月28日行政机构权限判决说了什么？",
+          "Loper Bright案对法律解释有什么影响？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "Loper Bright",
+          "Chevron",
+          "agency statutory interpretation",
+          "independent judicial judgment"
+        ],
+        "zh": [
+          "Loper Bright",
+          "Chevron",
+          "行政机构越权",
+          "独立解释法律"
+        ]
+      },
+      "answer": {
+        "en": "On June 28, 2024, the Supreme Court overruled Chevron in Loper Bright. Courts must independently judge whether an agency acted within its statutory authority. They cannot defer to an agency’s interpretation merely because a statute is ambiguous.\n\nThe opinion still requires courts to respect lawful delegations to agencies. Earlier decisions are not invalid merely because they used Chevron. The Court vacated the lower-court judgments and sent the cases back for further proceedings; it did not abolish federal agencies or automatically erase all regulations.",
+        "zh": "2024年6月28日，最高法院在Loper Bright案中推翻了Chevron判例确立的规则。法院必须自己判断行政机构有没有超出法律允许的范围，不能仅因法律含义不清，就直接接受行政机构的解释。\n\n判决也保留了限制：法律允许行政机构自行决定的事项，法院仍须尊重；以前的案件也不会只因用过Chevron规则就自动失效。最高法院撤销下级法院判决，把相关案件交回继续审理，并没有撤销行政机构或让所有规章一并失效。"
+      },
+      "sourceIds": [
+        "event-loper-opinion"
+      ],
+      "sources": [
+        {
+          "id": "event-loper-opinion",
+          "title": {
+            "en": "Supreme Court: Loper Bright opinion, June 28, 2024",
+            "zh": "最高法院：Loper Bright案判决，2024年6月28日"
+          },
+          "url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "The Loper Bright decision",
+            "zh": "Loper Bright判决解读"
+          },
+          "path": "event/loper-bright-2024"
+        }
+      ],
+      "followUpIds": [
+        "executive-order-limits",
+        "preliminary-injunction"
+      ],
+      "topicId": "agency-power"
+    },
+    {
+      "id": "state-department-role",
+      "question": {
+        "en": "What does the U.S. State Department do?",
+        "zh": "美国国务院是做什么的？"
+      },
+      "aliases": {
+        "en": [
+          "Is the State Department responsible for U.S. diplomacy?",
+          "Which U.S. department handles diplomacy and passports?",
+          "What is the Department of State responsible for?",
+          "Why are U.S. passports a State Department matter?"
+        ],
+        "zh": [
+          "美国国务院主要管外交吗？",
+          "美国负责外交和护照的是哪个部？",
+          "国务院在美国政府里管什么？",
+          "美国公民办护照为什么找国务院？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "State Department diplomacy",
+          "passport consular services",
+          "international agreements",
+          "Department of State"
+        ],
+        "zh": [
+          "美国国务院",
+          "外交护照",
+          "领事事务",
+          "国际协议"
+        ]
+      },
+      "answer": {
+        "en": "The State Department conducts U.S. diplomacy and foreign relations, negotiates international agreements, and provides passport and consular services. For example, a U.S. citizen applying for or renewing a passport deals with this department.\n\nThe name refers here to the U.S. foreign-affairs department, one of the 15 executive departments.",
+        "zh": "美国国务院主要管外交：与其他国家交涉、谈判国际协议，也办理护照和领事事务。例如，美国公民申请或更新护照，要通过这个部门办理。\n\n这里的“国务院”指美国负责外交的行政部，是15个行政部之一。"
+      },
+      "sourceIds": [
+        "gov-usa-state",
+        "gov-usc-departments"
+      ],
+      "sources": [
+        {
+          "id": "gov-usa-state",
+          "title": {
+            "en": "USAGov: U.S. Department of State",
+            "zh": "美国政府指南：国务院"
+          },
+          "url": "https://www.usa.gov/agencies/u-s-department-of-state"
+        },
+        {
+          "id": "gov-usc-departments",
+          "title": {
+            "en": "U.S. Code, Title 5, Section 101: Executive Departments",
+            "zh": "《美国法典》第5编第101条：行政部"
+          },
+          "url": "https://uscode.house.gov/us/usc/t5/partI-chapter1.html"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "The State Department",
+            "zh": "查看国务院的工作"
+          },
+          "path": "institutions?branch=executive&department=state"
+        }
+      ],
+      "followUpIds": [
+        "fifteen-departments",
+        "treasury-role"
+      ]
+    },
+    {
+      "id": "treasury-role",
+      "question": {
+        "en": "What does the U.S. Treasury Department do?",
+        "zh": "美国财政部管什么？"
+      },
+      "aliases": {
+        "en": [
+          "What is Treasury responsible for?",
+          "Which department collects federal taxes and manages federal debt?",
+          "Is the IRS part of Treasury?",
+          "What does the Treasury have to do with tax returns?"
+        ],
+        "zh": [
+          "财政部负责哪些工作？",
+          "美国收税和管理国债的是哪个部门？",
+          "美国国税局属于财政部吗？",
+          "报联邦所得税和财政部有什么关系？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "Treasury federal taxes",
+          "IRS",
+          "government payments debt",
+          "currency coins"
+        ],
+        "zh": [
+          "美国财政部",
+          "国税局IRS",
+          "联邦税款国债",
+          "印钞铸币"
+        ]
+      },
+      "answer": {
+        "en": "Treasury manages federal revenue, payments and debt. Its work includes collecting taxes, making government payments, and producing currency and coins.\n\nThe Internal Revenue Service, or IRS, is a Treasury bureau. A taxpayer files a federal income-tax return with the IRS.",
+        "zh": "财政部管理联邦政府的收支和债务，负责收税、支付政府款项，以及印制纸币和铸造硬币。\n\n国税局（IRS）是财政部的下属机构。纳税人向国税局申报联邦所得税。"
+      },
+      "sourceIds": [
+        "gov-usa-treasury",
+        "gov-treasury-role"
+      ],
+      "sources": [
+        {
+          "id": "gov-usa-treasury",
+          "title": {
+            "en": "USAGov: U.S. Department of the Treasury",
+            "zh": "美国政府指南：财政部"
+          },
+          "url": "https://www.usa.gov/agencies/u-s-department-of-the-treasury"
+        },
+        {
+          "id": "gov-treasury-role",
+          "title": {
+            "en": "Treasury: responsibilities and bureaus",
+            "zh": "财政部：职责与下属机构"
+          },
+          "url": "https://home.treasury.gov/about/general-information/role-of-the-treasury"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Treasury and the IRS",
+            "zh": "查看财政部及国税局的工作"
+          },
+          "path": "institutions?branch=executive&department=treasury"
+        }
+      ],
+      "followUpIds": [
+        "presidential-budget",
+        "fifteen-departments"
+      ]
+    },
+    {
+      "id": "justice-department-courts",
+      "question": {
+        "en": "Is the U.S. Justice Department the same as the courts?",
+        "zh": "美国司法部和法院是一回事吗？"
+      },
+      "aliases": {
+        "en": [
+          "Does the Justice Department decide court cases?",
+          "Are federal courts part of the Justice Department?",
+          "What is the difference between DOJ and the federal judiciary?",
+          "Who prosecutes a federal case and who judges it?"
+        ],
+        "zh": [
+          "美国法院归司法部管吗？",
+          "司法部可以直接判案吗？",
+          "美国司法部和联邦法院有什么区别？",
+          "联邦案件谁负责起诉，谁负责判决？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "Justice Department courts",
+          "DOJ prosecution",
+          "executive judiciary",
+          "prosecutor judge"
+        ],
+        "zh": [
+          "司法部法院区别",
+          "联邦检察官",
+          "起诉和判决",
+          "行政司法"
+        ]
+      },
+      "answer": {
+        "en": "They have different roles in different branches. The Justice Department is an executive department that enforces federal law and conducts federal prosecutions through its lawyers and law-enforcement agencies. Federal courts belong to the judiciary and decide cases within their jurisdiction.\n\nFor example, a federal prosecutor may bring a fraud case before a court. Bringing the accusation is not the same as the court deciding the case.",
+        "zh": "不是。司法部属于行政部门，通过检察官、律师和下属执法机构执行联邦法律、起诉联邦案件。联邦法院属于司法部分，审理自己有权受理的案件。\n\n例如，联邦检察官可以向法院起诉一起欺诈案，但提出指控和法院作出判决是两件事。司法部起诉，不等于被告已被法院认定有罪。"
+      },
+      "sourceIds": [
+        "gov-usa-justice",
+        "learn-branches",
+        "learn-courts"
+      ],
+      "sources": [
+        {
+          "id": "gov-usa-justice",
+          "title": {
+            "en": "USAGov: U.S. Department of Justice",
+            "zh": "美国政府指南：司法部"
+          },
+          "url": "https://www.usa.gov/agencies/u-s-department-of-justice"
+        },
+        {
+          "id": "learn-branches",
+          "title": {
+            "en": "Branches of the U.S. government",
+            "zh": "美国政府的三大分支"
+          },
+          "url": "https://www.usa.gov/branches-of-government"
+        },
+        {
+          "id": "learn-courts",
+          "title": {
+            "en": "Court Role and Structure",
+            "zh": "法院的职责与结构"
+          },
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Justice Department responsibilities",
+            "zh": "司法部做什么"
+          },
+          "path": "institutions?branch=executive&department=justice"
+        },
+        {
+          "label": {
+            "en": "How courts decide cases",
+            "zh": "法院怎样审理案件"
+          },
+          "path": "learn/courts"
+        }
+      ],
+      "followUpIds": [
+        "three-branches",
+        "nvidia-allegations-proven"
+      ],
+      "topicId": "agency-power"
+    },
+    {
+      "id": "fifteen-departments",
+      "question": {
+        "en": "Are the 15 executive departments the whole U.S. executive branch?",
+        "zh": "美国行政部门就只有15个部吗？"
+      },
+      "aliases": {
+        "en": [
+          "Why does the guide list 15 departments when there are many more agencies?",
+          "Is every federal agency one of the 15 executive departments?",
+          "Are there only 15 agencies in the executive branch?",
+          "Are agencies outside the 15 departments excluded from the executive branch?"
+        ],
+        "zh": [
+          "美国为什么只列15个部，还有其他机构呢？",
+          "所有联邦行政机构都算这15个部吗？",
+          "美国行政机构一共只有15家吗？",
+          "不属于15个部的机构，就不属于行政部门了吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "15 executive departments",
+          "Cabinet other agencies",
+          "executive branch composition",
+          "department heads"
+        ],
+        "zh": [
+          "15个行政部",
+          "内阁成员",
+          "其他行政机构",
+          "部门与机构"
+        ]
+      },
+      "answer": {
+        "en": "No. Federal law lists 15 executive departments, but the executive branch also includes other agencies. A department is not a synonym for every government agency.\n\nThe Cabinet advises the president and includes department heads as well as the vice president and other officials. It is therefore not simply another name for the list of 15 departments.",
+        "zh": "不只有这15个部。联邦法律列出15个行政部，行政部门还包括其他机构，不能把所有政府机构都算成一个“部”。\n\n内阁为总统提供建议，除了各部负责人，也包括副总统和其他官员。因此，内阁也不是这15个部的另一个名称。"
+      },
+      "sourceIds": [
+        "gov-usc-departments",
+        "gov-wh-executive",
+        "gov-wh-cabinet"
+      ],
+      "sources": [
+        {
+          "id": "gov-usc-departments",
+          "title": {
+            "en": "U.S. Code, Title 5, Section 101: Executive Departments",
+            "zh": "《美国法典》第5编第101条：行政部"
+          },
+          "url": "https://uscode.house.gov/us/usc/t5/partI-chapter1.html"
+        },
+        {
+          "id": "gov-wh-executive",
+          "title": {
+            "en": "White House: The Executive Branch",
+            "zh": "白宫：行政部门"
+          },
+          "url": "https://www.whitehouse.gov/government/executive-branch/"
+        },
+        {
+          "id": "gov-wh-cabinet",
+          "title": {
+            "en": "White House: The Cabinet",
+            "zh": "白宫：内阁现任成员"
+          },
+          "url": "https://www.whitehouse.gov/administration/cabinet/"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Departments and other executive institutions",
+            "zh": "查看15个行政部"
+          },
+          "path": "institutions?branch=executive"
+        }
+      ],
+      "followUpIds": [
+        "state-department-role",
+        "treasury-role",
+        "justice-department-courts"
+      ]
+    },
+    {
+      "id": "nvidia-hearing-result",
+      "question": {
+        "en": "What came out of the December 3, 2026 NVIDIA hearing?",
+        "zh": "2026年12月3日的英伟达听证会有什么结果？"
+      },
+      "aliases": {
+        "en": [
+          "What was the outcome of the Jensen Huang export-controls hearing?",
+          "What happened at the December 3 NVIDIA Senate hearing?",
+          "Did the NVIDIA hearing produce a decision?",
+          "Summarize the result of the Banking Committee’s NVIDIA hearing.",
+          "What was the result of the NVIDIA hearing?"
+        ],
+        "zh": [
+          "黄仁勋12月3日听证会最后怎么样了？",
+          "英伟达出口管制听证会有什么结论？",
+          "银行委员会这次听证会作出了什么决定？",
+          "2026年英伟达参议院听证会结果是什么？",
+          "英伟达听证会有什么结果？",
+          "黄仁勋听证会结果是什么？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "NVIDIA hearing outcome",
+          "Jensen Huang December 3 2026",
+          "Banking Committee export controls",
+          "preservation request"
+        ],
+        "zh": [
+          "英伟达听证结果",
+          "黄仁勋2026年12月3日",
+          "芯片出口管制",
+          "斯科特保存记录"
+        ]
+      },
+      "answer": {
+        "en": "The Banking Committee examined whether restricted buyers could still obtain or use advanced NVIDIA chips. Chairman Tim Scott asked NVIDIA to preserve customer-review, export-license and other records. Huang’s written testimony supported overseas sales and described measures intended to prevent chips from being rerouted.\n\nThe cited material records statements and an investigative step, not a final finding that NVIDIA violated the rules. The hearing did not enact a new law. This summary uses written testimony and published statements, not a review of the entire video or a full transcript.",
+        "zh": "银行委员会追问，受限制的买家是否仍能拿到或使用英伟达的先进芯片。主席蒂姆·斯科特要求英伟达保留客户审查、出口许可等记录。黄仁勋在书面证词中支持海外销售，并介绍了防止芯片被违规转卖的措施。\n\n现有材料记录了各方说法和一项调查步骤，没有给出认定英伟达违规的最终结论，也没有通过新法律。本回答依据书面证词和公开声明，没有把它们当成全场视频或完整逐字稿。"
+      },
+      "sourceIds": [
+        "huang-event",
+        "huang-testimony",
+        "huang-scott",
+        "huang-preservation"
+      ],
+      "sources": [
+        {
+          "id": "huang-event",
+          "title": {
+            "en": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+            "zh": "官方听证页面与证人名单"
+          },
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "id": "huang-testimony",
+          "title": {
+            "en": "Statement of Jensen Huang — US Senate Banking Committee — December 3, 2026",
+            "zh": "黄仁勋书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+        },
+        {
+          "id": "huang-scott",
+          "title": {
+            "en": "Sen. Tim Scott delivers opening remarks at U.S. export controls oversight hearing",
+            "zh": "斯科特开场发言"
+          },
+          "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-delivers-opening-remarks-at-u-s-export-controls-oversight-hearing/"
+        },
+        {
+          "id": "huang-preservation",
+          "title": {
+            "en": "Sen. Tim Scott issues record preservation letter to NVIDIA",
+            "zh": "斯科特要求英伟达保存记录"
+          },
+          "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "December 3 NVIDIA hearing",
+            "zh": "阅读12月3日英伟达听证简报"
+          },
+          "path": "briefing?hearing=huang-ai-exports-2026-12-03"
+        }
+      ],
+      "followUpIds": [
+        "nvidia-allegations-proven",
+        "nvidia-document-request",
+        "nvidia-next-hearing",
+        "hearing-results-evidence"
+      ],
+      "topicId": "ai-chip-exports",
+      "hearingId": "huang-ai-exports-2026-12-03"
+    },
+    {
+      "id": "nvidia-allegations-proven",
+      "question": {
+        "en": "Has the hearing established that NVIDIA broke export rules?",
+        "zh": "这场听证会已经证明英伟达违反出口规定了吗？"
+      },
+      "aliases": {
+        "en": [
+          "Is NVIDIA guilty?",
+          "Has NVIDIA been found guilty of export violations?",
+          "Did the hearing prove NVIDIA violated export controls?",
+          "Are the allegations against NVIDIA already proven?"
+        ],
+        "zh": [
+          "英伟达有罪吗？",
+          "英伟达被认定违反出口管制了吗？",
+          "对英伟达的指控已经证实了吗？",
+          "参议员质疑英伟达，是不是已经证明公司违法？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "NVIDIA guilty proven",
+          "export violation finding",
+          "allegations verdict",
+          "Huang testimony evidence"
+        ],
+        "zh": [
+          "英伟达有罪",
+          "认定违规",
+          "指控证实",
+          "违法结论"
+        ]
+      },
+      "answer": {
+        "en": "The records reviewed for this guide do not establish that. They contain senators’ questions and accusations, Huang’s written account, and a request to preserve company records. An accusation or a preservation request is not a final legal finding.\n\nThis answer is limited to the cited material reviewed by December 4, 2026. Whether a regulator or court has made a later finding requires a later official record; the hearing summary cannot supply that conclusion.",
+        "zh": "这些材料不足以作出这个结论。本站核对的记录包括议员的质疑和指控、黄仁勋的书面说法，以及要求公司保存记录的函件。指控或保存材料的要求，不等于认定违法的最终裁决。\n\n本回答只依据截至2026年12月4日已核对的所引资料。如果要确认监管机构或法院后来有没有作出结论，需要另查后续官方记录，不能从听证摘要推断。"
+      },
+      "sourceIds": [
+        "huang-event",
+        "huang-testimony",
+        "huang-warren",
+        "huang-preservation"
+      ],
+      "sources": [
+        {
+          "id": "huang-event",
+          "title": {
+            "en": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+            "zh": "官方听证页面与证人名单"
+          },
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "id": "huang-testimony",
+          "title": {
+            "en": "Statement of Jensen Huang — US Senate Banking Committee — December 3, 2026",
+            "zh": "黄仁勋书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+        },
+        {
+          "id": "huang-warren",
+          "title": {
+            "en": "Warren Opening Statement at Jensen Huang Hearing",
+            "zh": "沃伦开场发言"
+          },
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing"
+        },
+        {
+          "id": "huang-preservation",
+          "title": {
+            "en": "Sen. Tim Scott issues record preservation letter to NVIDIA",
+            "zh": "斯科特要求英伟达保存记录"
+          },
+          "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Statements and evidence at the hearing",
+            "zh": "查看各方说法及来源"
+          },
+          "path": "briefing?hearing=huang-ai-exports-2026-12-03"
+        },
+        {
+          "label": {
+            "en": "Charges and court decisions",
+            "zh": "区分指控与法院裁决"
+          },
+          "path": "learn/courts"
+        }
+      ],
+      "followUpIds": [
+        "nvidia-hearing-result",
+        "nvidia-document-request",
+        "justice-department-courts"
+      ],
+      "topicId": "ai-chip-exports",
+      "hearingId": "huang-ai-exports-2026-12-03"
+    },
+    {
+      "id": "nvidia-next-hearing",
+      "question": {
+        "en": "When is the next congressional hearing on NVIDIA’s AI chip exports?",
+        "zh": "下一场关于英伟达AI芯片出口的国会听证会是什么时候？"
+      },
+      "aliases": {
+        "en": [
+          "When will Jensen Huang testify to Congress again about chip exports?",
+          "Is there a confirmed date for another NVIDIA export-controls hearing?",
+          "Is December 10 the next NVIDIA hearing date?",
+          "What is the next scheduled NVIDIA chip hearing?",
+          "When is the next NVIDIA hearing?"
+        ],
+        "zh": [
+          "英伟达下次听证会什么时候开？",
+          "黄仁勋什么时候再就芯片出口去国会作证？",
+          "下一场英伟达出口管制听证会有确定日期吗？",
+          "12月10日是下一场黄仁勋听证会吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "next NVIDIA hearing date",
+          "Huang testify again",
+          "December 10 deadline",
+          "future hearing schedule"
+        ],
+        "zh": [
+          "英伟达下次听证时间",
+          "黄仁勋再次作证",
+          "12月10日期限",
+          "后续听证安排"
+        ]
+      },
+      "answer": {
+        "en": "The material reviewed for this guide confirms the December 3, 2026 hearing but does not provide a verified date for another hearing on this subject. That is a limit of these reviewed sources, not a claim that no later notice exists.\n\nThere is a separate dated action: Scott’s December 3 letter asks NVIDIA to confirm in writing by December 10, 2026 that it has issued the preservation directive. December 10 is a confirmation deadline, not a hearing date or a deadline to deliver all requested records. This answer was reviewed on December 4, 2026.",
+        "zh": "本站已核对的资料能确认2026年12月3日这场听证会，但不能确认下一场同主题听证会的日期。这只是现有资料的范围，不是在断言官方没有发布其他通知。\n\n有一项明确的后续期限：斯科特12月3日的函件要求英伟达最迟于2026年12月10日书面确认，已经发出保存材料的指令。12月10日是书面确认期限，不是听证日期，也不是交出全部材料的期限。本回答核对日期为2026年12月4日。"
+      },
+      "sourceIds": [
+        "huang-event",
+        "huang-preservation-letter"
+      ],
+      "sources": [
+        {
+          "id": "huang-event",
+          "title": {
+            "en": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+            "zh": "官方听证页面与证人名单"
+          },
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "id": "huang-preservation-letter",
+          "title": {
+            "en": "Tim Scott: December 3, 2026 document-preservation letter to NVIDIA",
+            "zh": "蒂姆·斯科特：2026年12月3日致英伟达的材料保存函"
+          },
+          "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "The confirmed December 3 hearing",
+            "zh": "查看已确认的12月3日听证会"
+          },
+          "path": "briefing?hearing=huang-ai-exports-2026-12-03"
+        }
+      ],
+      "followUpIds": [
+        "nvidia-document-request",
+        "nvidia-hearing-result"
+      ],
+      "topicId": "ai-chip-exports",
+      "hearingId": "huang-ai-exports-2026-12-03"
+    },
+    {
+      "id": "nvidia-document-request",
+      "question": {
+        "en": "What does Scott’s preservation letter ask NVIDIA to do?",
+        "zh": "斯科特的材料保存函要求英伟达做什么？"
+      },
+      "aliases": {
+        "en": [
+          "What records did Tim Scott ask NVIDIA to preserve?",
+          "Why was NVIDIA asked to keep company records?",
+          "What does the December 3 preservation letter ask NVIDIA to do?",
+          "What must NVIDIA confirm by December 10 under Scott’s letter?"
+        ],
+        "zh": [
+          "斯科特要求英伟达保留哪些材料？",
+          "12月3日的材料保存函要求英伟达做什么？",
+          "斯科特为什么要求英伟达留存文件？",
+          "英伟达要在12月10日前书面确认什么？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "NVIDIA preservation letter",
+          "customer checks export licenses",
+          "company-wide preservation directive",
+          "written confirmation"
+        ],
+        "zh": [
+          "英伟达材料保存函",
+          "客户审查出口许可",
+          "保存指令",
+          "书面确认"
+        ]
+      },
+      "answer": {
+        "en": "Scott’s December 3 letter seeks preservation of records including export-license files, customer and end-use checks, communications involving specified entities, and relevant board records. It asks NVIDIA to issue a company-wide preservation hold and suspend deletion or routine disposal of responsive records.\n\nThe letter asks for written confirmation by December 10, 2026 that NVIDIA has issued the preservation directive. That is a preservation and confirmation request, not a final finding that the company broke export rules.",
+        "zh": "斯科特12月3日的函件要求保留出口许可文件、客户和最终用途审查、涉及指定企业的通信，以及相关董事会记录等材料。函件要求公司向相关人员发出保存指令，并暂停删除或例行清理有关记录。\n\n英伟达须按函件要求，最迟于2026年12月10日书面确认已经发出保存指令。这是保存材料和书面确认的要求，不是认定公司违反出口规定的最终结论。"
+      },
+      "sourceIds": [
+        "huang-preservation-letter",
+        "huang-preservation"
+      ],
+      "sources": [
+        {
+          "id": "huang-preservation-letter",
+          "title": {
+            "en": "Tim Scott: December 3, 2026 document-preservation letter to NVIDIA",
+            "zh": "蒂姆·斯科特：2026年12月3日致英伟达的材料保存函"
+          },
+          "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+        },
+        {
+          "id": "huang-preservation",
+          "title": {
+            "en": "Sen. Tim Scott issues record preservation letter to NVIDIA",
+            "zh": "斯科特要求英伟达保存记录"
+          },
+          "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "The hearing and its records",
+            "zh": "听证会与后续材料要求"
+          },
+          "path": "briefing?hearing=huang-ai-exports-2026-12-03"
+        }
+      ],
+      "followUpIds": [
+        "nvidia-next-hearing",
+        "nvidia-allegations-proven"
+      ],
+      "topicId": "ai-chip-exports",
+      "hearingId": "huang-ai-exports-2026-12-03"
+    },
+    {
+      "id": "stablecoin-hearing-versus-law",
+      "question": {
+        "en": "Did the February 2025 digital-assets hearing pass the GENIUS Act?",
+        "zh": "2025年2月的数字资产听证会通过了GENIUS法案吗？"
+      },
+      "aliases": {
+        "en": [
+          "Was the GENIUS Act already law at the February 26 hearing?",
+          "Did the stablecoin hearing itself enact a law?",
+          "How is the February stablecoin hearing different from the July GENIUS law?",
+          "Was February 26, 2025 the date the GENIUS Act became law?"
+        ],
+        "zh": [
+          "2月26日稳定币听证会时GENIUS已经是法律了吗？",
+          "数字资产听证会本身就能把法案变成法律吗？",
+          "2025年2月听证和7月GENIUS成法有什么区别？",
+          "GENIUS是不是在稳定币听证会上正式通过的？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "February 26 2025 hearing",
+          "GENIUS proposal law",
+          "digital assets legislation",
+          "July 2025 enactment"
+        ],
+        "zh": [
+          "2025年2月26日听证",
+          "GENIUS当时提案",
+          "稳定币听证成法",
+          "7月立法"
+        ]
+      },
+      "answer": {
+        "en": "No. At the February 26, 2025 Digital Assets Subcommittee hearing, witnesses were discussing proposed legislation and regulatory approaches. The hearing itself did not enact the GENIUS Act.\n\nThe later legislative record shows Senate passage on June 17, House passage on July 17, and enactment as Public Law 119-27 on July 18, 2025. The hearing and the enacted law are different stages; the linked records do not establish that this one hearing caused the law to pass.",
+        "zh": "没有。2025年2月26日，参议院数字资产小组委员会听取的是立法建议和监管主张；听证会本身没有把GENIUS法案变成法律。\n\n后来的立法记录显示：参议院6月17日通过，众议院7月17日通过，法案于2025年7月18日成为第119-27号公法。两场报道对应不同阶段，不能仅凭它们主题相关，就认定这场听证会直接促成了法律。"
+      },
+      "sourceIds": [
+        "digital-digital-hearing",
+        "digital-digital-massad",
+        "event-genius-law",
+        "event-genius-house"
+      ],
+      "sources": [
+        {
+          "id": "digital-digital-hearing",
+          "title": {
+            "en": "Official hearing record and witness list",
+            "zh": "官方听证会记录与证人名单"
+          },
+          "url": "https://www.banking.senate.gov/hearings/exploring-bipartisan-legislative-frameworks-for-digital-assets"
+        },
+        {
+          "id": "digital-digital-massad",
+          "title": {
+            "en": "Timothy Massad — prepared testimony",
+            "zh": "Timothy Massad 书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/massad_testimony_2-26-25.pdf"
+        },
+        {
+          "id": "event-genius-law",
+          "title": {
+            "en": "GovInfo: Public Law 119-27 and legislative history",
+            "zh": "GovInfo：第119-27号公法及立法历程"
+          },
+          "url": "https://www.govinfo.gov/app/details/PLAW-119publ27"
+        },
+        {
+          "id": "event-genius-house",
+          "title": {
+            "en": "House Clerk: July 17, 2025 roll call 200",
+            "zh": "众议院书记官：2025年7月17日第200号记名表决"
+          },
+          "url": "https://clerk.house.gov/Votes/2025200?VoteType=YEA-AND-NAY"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "February 2025 digital-assets hearing",
+            "zh": "2025年2月数字资产听证会"
+          },
+          "path": "briefing?hearing=banking-digital-assets-2025-02-26"
+        },
+        {
+          "label": {
+            "en": "GENIUS Act enactment",
+            "zh": "GENIUS成为法律的过程"
+          },
+          "path": "event/genius-act-2025"
+        }
+      ],
+      "followUpIds": [
+        "genius-act-law-date",
+        "stablecoin-redemption",
+        "bill-becomes-law",
+        "congressional-hearing-purpose"
+      ],
+      "topicId": "stablecoins",
+      "hearingId": "banking-digital-assets-2025-02-26"
+    },
+    {
+      "id": "genius-act-law-date",
+      "question": {
+        "en": "When did the GENIUS Act become law?",
+        "zh": "GENIUS法案什么时候成为法律？"
+      },
+      "aliases": {
+        "en": [
+          "Is the GENIUS Act a law or still a proposal?",
+          "What is the GENIUS Act’s enactment date?",
+          "When did Congress pass the GENIUS stablecoin bill?",
+          "What is Public Law 119-27?"
+        ],
+        "zh": [
+          "GENIUS现在是法律还是提案？",
+          "GENIUS法案是哪天正式成法的？",
+          "GENIUS稳定币法案什么时候通过的？",
+          "第119-27号公法是哪部法律？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "GENIUS Act enactment",
+          "Public Law 119-27",
+          "July 18 2025",
+          "June 17 July 17 passage"
+        ],
+        "zh": [
+          "GENIUS成法日期",
+          "第119-27号公法",
+          "2025年7月18日",
+          "参众两院通过日期"
+        ]
+      },
+      "answer": {
+        "en": "The GENIUS Act became Public Law 119-27 on July 18, 2025. GovInfo’s legislative history records Senate passage on June 17 and House passage on July 17. The House vote was 308 in favor, 122 against and two not voting.\n\nThe law concerns payment stablecoins. Its enactment date does not by itself establish when every requirement applies; those dates depend on the relevant effective-date and implementation provisions.",
+        "zh": "GENIUS法案于2025年7月18日成为第119-27号公法。GovInfo的立法记录显示，参议院于6月17日通过，众议院于7月17日通过。众议院的票数是308票赞成、122票反对，另有2人未投票。\n\n这部法律涉及支付型稳定币。成法日期不等于所有要求都从那天开始适用；具体生效时间，还要看相应条款和执行规定。"
+      },
+      "sourceIds": [
+        "event-genius-law",
+        "event-genius-house"
+      ],
+      "sources": [
+        {
+          "id": "event-genius-law",
+          "title": {
+            "en": "GovInfo: Public Law 119-27 and legislative history",
+            "zh": "GovInfo：第119-27号公法及立法历程"
+          },
+          "url": "https://www.govinfo.gov/app/details/PLAW-119publ27"
+        },
+        {
+          "id": "event-genius-house",
+          "title": {
+            "en": "House Clerk: July 17, 2025 roll call 200",
+            "zh": "众议院书记官：2025年7月17日第200号记名表决"
+          },
+          "url": "https://clerk.house.gov/Votes/2025200?VoteType=YEA-AND-NAY"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "GENIUS Act: votes and enactment",
+            "zh": "GENIUS的表决与成法记录"
+          },
+          "path": "event/genius-act-2025"
+        }
+      ],
+      "followUpIds": [
+        "stablecoin-hearing-versus-law",
+        "bill-becomes-law"
+      ],
+      "topicId": "stablecoins"
+    },
+    {
+      "id": "stablecoin-redemption",
+      "question": {
+        "en": "Why did the stablecoin witnesses focus on users getting their money back?",
+        "zh": "稳定币听证会为什么特别关心用户能否兑回资金？"
+      },
+      "aliases": {
+        "en": [
+          "What did the February 2025 witnesses say about stablecoin redemption?",
+          "Why do stablecoin reserves matter in the hearing?",
+          "What risks did Massad raise about stablecoin repayments?",
+          "What user protections were proposed for stablecoin payments?"
+        ],
+        "zh": [
+          "2025年稳定币听证会怎样讨论用户拿回钱？",
+          "证人为什么强调稳定币储备资产？",
+          "马萨德对稳定币兑回提出了什么担忧？",
+          "听证会提出了哪些稳定币用户保护办法？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "stablecoin redemption reserves",
+          "Massad liquidity issuer failure",
+          "Massari payment protection",
+          "February 2025 testimony"
+        ],
+        "zh": [
+          "稳定币兑回",
+          "储备资产流动性",
+          "发行方倒闭",
+          "马萨德马萨里证词"
+        ]
+      },
+      "answer": {
+        "en": "In written testimony for the February 26, 2025 hearing, Timothy Massad focused on the assets backing stablecoins, money available for redemptions, and what happens if an issuer fails. Those issues affect whether an issuer can repay users when they ask to exchange their coins for money.\n\nJai Massari, speaking in a personal capacity, emphasized legal protections, reliable payment systems and rules suited to issuers. These were witnesses’ proposals at that hearing, not a guarantee that any particular stablecoin can be redeemed or a statement of every rule that applies today.",
+        "zh": "在2025年2月26日听证会的书面证词中，蒂莫西·马萨德关注稳定币背后有没有足够资产、用户兑回时能否及时付款，以及发行方倒闭后怎么办。这些问题关系到用户要求把币换回钱时，发行方能不能支付。\n\n贾伊·马萨里以个人身份发言，强调法律保护、可靠的支付系统，以及适合发行方的监管要求。这些是当时证人的建议，不能据此保证某种稳定币一定能兑回，也不能把它们直接当成今天全部适用的规则。"
+      },
+      "sourceIds": [
+        "digital-digital-hearing",
+        "digital-digital-massad",
+        "digital-digital-massari"
+      ],
+      "sources": [
+        {
+          "id": "digital-digital-hearing",
+          "title": {
+            "en": "Official hearing record and witness list",
+            "zh": "官方听证会记录与证人名单"
+          },
+          "url": "https://www.banking.senate.gov/hearings/exploring-bipartisan-legislative-frameworks-for-digital-assets"
+        },
+        {
+          "id": "digital-digital-massad",
+          "title": {
+            "en": "Timothy Massad — prepared testimony",
+            "zh": "Timothy Massad 书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/massad_testimony_2-26-25.pdf"
+        },
+        {
+          "id": "digital-digital-massari",
+          "title": {
+            "en": "Jai Massari — prepared testimony",
+            "zh": "Jai Massari 书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/massari_testimony_2-26-25.pdf"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Stablecoin witnesses and proposals",
+            "zh": "稳定币证人提出了什么"
+          },
+          "path": "briefing?hearing=banking-digital-assets-2025-02-26"
+        }
+      ],
+      "followUpIds": [
+        "stablecoin-hearing-versus-law",
+        "genius-act-law-date"
+      ],
+      "topicId": "stablecoins",
+      "hearingId": "banking-digital-assets-2025-02-26"
+    },
+    {
+      "id": "ai-infrastructure-hearing",
+      "question": {
+        "en": "What did companies ask for at the May 8, 2025 AI hearing?",
+        "zh": "2025年5月8日AI听证会上，企业提出了哪些需求？"
+      },
+      "aliases": {
+        "en": [
+          "What was discussed at the Commerce Committee’s May 2025 AI hearing?",
+          "What did Altman, Su and Smith say was needed to build AI?",
+          "What were the main infrastructure issues in the 2025 Commerce AI hearing?",
+          "Why did the AI witnesses talk about chips, electricity and skills?"
+        ],
+        "zh": [
+          "商务委员会2025年5月的AI听证会谈了什么？",
+          "奥尔特曼、苏姿丰和史密斯认为发展AI还需要什么？",
+          "那场2025年AI基础设施听证会有哪些重点？",
+          "证人为什么把芯片、电力和人才放在一起谈？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "May 8 2025 Commerce AI",
+          "Altman energy computing",
+          "Lisa Su compatibility",
+          "Brad Smith skills adoption"
+        ],
+        "zh": [
+          "2025年5月8日AI听证",
+          "奥尔特曼电力计算",
+          "苏姿丰产品兼容",
+          "史密斯人才普及"
+        ]
+      },
+      "answer": {
+        "en": "In written testimony for the Commerce Committee’s May 8, 2025 hearing, Sam Altman called for more computing capacity, chips, training data and energy. Lisa Su emphasized products from different suppliers working together, U.S. chip production and skilled workers. Brad Smith emphasized skills, wider use of AI and exports that account for security.\n\nThese were the companies’ arguments about what investment and policy should support. Their stated needs were not an independent assessment, and the testimony alone does not show that the proposed projects were funded or completed.",
+        "zh": "在参议院商务委员会2025年5月8日听证会的书面证词中，奥尔特曼提出需要更多计算能力、芯片、训练数据和能源。苏姿丰强调不同厂商的产品要能配合使用，并支持美国芯片生产和人才培养。史密斯则强调使用AI的技能、技术普及，以及兼顾安全的出口。\n\n这些是企业要求增加投入或调整政策的理由，不等于独立评估的结论。证词本身也不能证明相关项目已经获得拨款或建成。"
+      },
+      "sourceIds": [
+        "ai-ai-hearing",
+        "ai-ai-altman",
+        "ai-ai-su",
+        "ai-ai-smith"
+      ],
+      "sources": [
+        {
+          "id": "ai-ai-hearing",
+          "title": {
+            "en": "Official hearing record and witness list",
+            "zh": "官方听证会记录与证人名单"
+          },
+          "url": "https://www.commerce.senate.gov/meetings/winning-the-ai-race-strengthening-u-s-capabilities-in-computing-and-innovation/"
+        },
+        {
+          "id": "ai-ai-altman",
+          "title": {
+            "en": "Sam Altman — prepared testimony",
+            "zh": "Sam Altman 书面证词"
+          },
+          "url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/5E6FFBDC-13B0-4BD5-9117-EAF6A1D18B82/Sam%20Altman%20-%205-8-25%20Senate%20Commerce%20Committee%20Testimony.pdf"
+        },
+        {
+          "id": "ai-ai-su",
+          "title": {
+            "en": "Lisa Su — prepared testimony",
+            "zh": "Lisa Su 书面证词"
+          },
+          "url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/5E6FFBDC-13B0-4BD5-9117-EAF6A1D18B82/AMD%20CEO%20Lisa%20Su%20Senate%20Commerce%20Committee%20Prepared%20Remarks%20May%202025.pdf"
+        },
+        {
+          "id": "ai-ai-smith",
+          "title": {
+            "en": "Brad Smith — prepared testimony",
+            "zh": "Brad Smith 书面证词"
+          },
+          "url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/5E6FFBDC-13B0-4BD5-9117-EAF6A1D18B82/Brad%20Smith%20Senate%20Commerce%20Committee%20Written%20Testimony%205.6.pdf"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "May 2025 AI hearing",
+            "zh": "阅读2025年5月AI听证简报"
+          },
+          "path": "briefing?hearing=commerce-ai-race-2025-05-08"
+        }
+      ],
+      "followUpIds": [
+        "ai-hearing-funding",
+        "nvidia-hearing-result"
+      ],
+      "hearingId": "commerce-ai-race-2025-05-08"
+    },
+    {
+      "id": "ai-hearing-funding",
+      "question": {
+        "en": "Did the May 2025 AI hearing approve funding for the companies’ plans?",
+        "zh": "2025年5月的AI听证会批准了企业计划所需的拨款吗？"
+      },
+      "aliases": {
+        "en": [
+          "Did Congress fund the projects discussed at the May 8 AI hearing?",
+          "Did the Commerce AI hearing pass a funding law?",
+          "Were the AI investment plans approved at that hearing?",
+          "Was funding authorized at the May 8, 2025 Commerce AI hearing?"
+        ],
+        "zh": [
+          "5月8日AI听证会是不是已经给项目拨款？",
+          "国会在那场商务委员会AI听证会上通过拨款了吗？",
+          "企业在2025年AI听证会提出的投资计划获批了吗？",
+          "2025年5月8日商务委员会AI听证会批准了项目经费吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "AI hearing funding decision",
+          "May 2025 appropriation",
+          "investment plan completed",
+          "Commerce testimony proposals"
+        ],
+        "zh": [
+          "AI听证拨款",
+          "2025年5月投资计划",
+          "项目是否建成",
+          "证词不是拨款"
+        ]
+      },
+      "answer": {
+        "en": "The cited hearing material does not establish a congressional funding decision, an enacted funding law or completion of the proposed investments. It records companies’ requests and explanations at the May 8, 2025 hearing.\n\nTo establish that a particular project received federal funding, look for the relevant appropriation or other official funding decision. A witness’s investment plan is also different from evidence that construction or delivery was completed.",
+        "zh": "仅凭这里引用的听证材料，不能确认国会已为这些计划拨款、通过拨款法律，或投资项目已经建成。材料记录的是企业在2025年5月8日提出的需求和解释。\n\n要确认某个项目是否获得联邦资金，需要查相应的拨款法律或其他正式拨款决定。企业宣布投资计划，也不等于建设或交付已经完成。"
+      },
+      "sourceIds": [
+        "ai-ai-hearing",
+        "ai-ai-altman",
+        "ai-ai-su",
+        "ai-ai-smith",
+        "learn-budget"
+      ],
+      "sources": [
+        {
+          "id": "ai-ai-hearing",
+          "title": {
+            "en": "Official hearing record and witness list",
+            "zh": "官方听证会记录与证人名单"
+          },
+          "url": "https://www.commerce.senate.gov/meetings/winning-the-ai-race-strengthening-u-s-capabilities-in-computing-and-innovation/"
+        },
+        {
+          "id": "ai-ai-altman",
+          "title": {
+            "en": "Sam Altman — prepared testimony",
+            "zh": "Sam Altman 书面证词"
+          },
+          "url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/5E6FFBDC-13B0-4BD5-9117-EAF6A1D18B82/Sam%20Altman%20-%205-8-25%20Senate%20Commerce%20Committee%20Testimony.pdf"
+        },
+        {
+          "id": "ai-ai-su",
+          "title": {
+            "en": "Lisa Su — prepared testimony",
+            "zh": "Lisa Su 书面证词"
+          },
+          "url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/5E6FFBDC-13B0-4BD5-9117-EAF6A1D18B82/AMD%20CEO%20Lisa%20Su%20Senate%20Commerce%20Committee%20Prepared%20Remarks%20May%202025.pdf"
+        },
+        {
+          "id": "ai-ai-smith",
+          "title": {
+            "en": "Brad Smith — prepared testimony",
+            "zh": "Brad Smith 书面证词"
+          },
+          "url": "https://www.commerce.senate.gov/wp-content/uploads/meetings/5E6FFBDC-13B0-4BD5-9117-EAF6A1D18B82/Brad%20Smith%20Senate%20Commerce%20Committee%20Written%20Testimony%205.6.pdf"
+        },
+        {
+          "id": "learn-budget",
+          "title": {
+            "en": "The federal budget process",
+            "zh": "联邦预算程序"
+          },
+          "url": "https://www.usa.gov/federal-budget-process"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Company proposals at the AI hearing",
+            "zh": "查看AI听证会中的企业建议"
+          },
+          "path": "briefing?hearing=commerce-ai-race-2025-05-08"
+        }
+      ],
+      "followUpIds": [
+        "ai-infrastructure-hearing",
+        "presidential-budget",
+        "congressional-hearing-purpose"
+      ],
+      "hearingId": "commerce-ai-race-2025-05-08"
+    },
+    {
+      "id": "bank-oversight-hearing",
+      "question": {
+        "en": "What did regulators discuss at the February 26, 2026 bank-oversight hearing?",
+        "zh": "2026年2月26日银行监管听证会讨论了什么？"
+      },
+      "aliases": {
+        "en": [
+          "What were the main points of the 2026 prudential regulators hearing?",
+          "What did Bowman, Hill and Hauptman tell the Banking Committee?",
+          "What issues were raised about banks and credit unions in February 2026?",
+          "Which bank and credit-union risks did the regulators describe at that hearing?"
+        ],
+        "zh": [
+          "2026年审慎监管机构听证会有哪些重点？",
+          "鲍曼、希尔和豪普特曼向银行委员会汇报了什么？",
+          "2026年2月听证会提到了银行和信用社的哪些风险？",
+          "那场银行监管听证会提到了哪些金融风险？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "February 26 2026 bank oversight",
+          "Bowman Hill Hauptman",
+          "prudential regulators",
+          "credit unions overdue loans"
+        ],
+        "zh": [
+          "2026年2月26日银行听证",
+          "鲍曼希尔豪普特曼",
+          "审慎监管",
+          "信用社逾期贷款"
+        ]
+      },
+      "answer": {
+        "en": "Officials from the Federal Reserve, FDIC, OCC and NCUA submitted written updates for the hearing. Michelle Bowman argued that supervision should reflect a bank’s size and business. Travis Hill emphasized significant financial risks and described a planned office for appeals against supervisory decisions.\n\nKyle Hauptman described credit unions as broadly strong while noting rising overdue loans and strain in commercial property. These were the officials’ accounts at the hearing date, not a guarantee of later conditions or evidence that every proposed change took effect.",
+        "zh": "美联储、联邦存款保险公司、货币监理署和国家信用社管理局的官员为听证会提交了书面汇报。米歇尔·鲍曼主张按银行规模和业务安排监管；特拉维斯·希尔强调重大财务风险，并介绍了设立监管申诉办公室的计划。\n\n凯尔·豪普特曼认为信用社整体状况较好，同时提醒逾期贷款占比上升、商业房地产仍承压。这些是官员对听证会当时情况的说法，不是对后来走势的保证，也不能证明所有建议都已实施。"
+      },
+      "sourceIds": [
+        "bank-oversight-hearing",
+        "bank-oversight-bowman",
+        "bank-oversight-hill",
+        "bank-oversight-hauptman"
+      ],
+      "sources": [
+        {
+          "id": "bank-oversight-hearing",
+          "title": {
+            "en": "Official hearing record and witness list",
+            "zh": "官方听证会记录与证人名单"
+          },
+          "url": "https://www.banking.senate.gov/hearings/02/19/2026/update-from-the-prudential-regulators-rightsizing-regulation-to-promote-american-opportunity"
+        },
+        {
+          "id": "bank-oversight-bowman",
+          "title": {
+            "en": "Michelle Bowman — prepared testimony",
+            "zh": "Michelle Bowman 书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/bowman_testimony_2-26-26.pdf"
+        },
+        {
+          "id": "bank-oversight-hill",
+          "title": {
+            "en": "Travis Hill — prepared testimony",
+            "zh": "Travis Hill 书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/hill_testimony_2-26-261.pdf"
+        },
+        {
+          "id": "bank-oversight-hauptman",
+          "title": {
+            "en": "Kyle Hauptman — prepared testimony",
+            "zh": "Kyle Hauptman 书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/hauptman_testimony_2-26-26.pdf"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "February 2026 bank oversight",
+            "zh": "阅读2026年2月银行监管听证简报"
+          },
+          "path": "briefing?hearing=banking-prudential-oversight-2026-02-26"
+        }
+      ],
+      "followUpIds": [
+        "bank-oversight-changes-in-force"
+      ],
+      "hearingId": "banking-prudential-oversight-2026-02-26"
+    },
+    {
+      "id": "bank-oversight-changes-in-force",
+      "question": {
+        "en": "Did all the bank-rule changes discussed at the February 2026 hearing take effect?",
+        "zh": "2026年2月听证会提出的银行规则调整，都已经生效了吗？"
+      },
+      "aliases": {
+        "en": [
+          "Did the prudential regulators hearing put the proposed changes into force?",
+          "Are the proposals from the February 26 bank hearing already binding rules?",
+          "Did the 2026 bank oversight hearing change the rules immediately?",
+          "How can I tell which proposals from that bank hearing became effective?"
+        ],
+        "zh": [
+          "银行监管听证会一开完，那些建议就算新规则了吗？",
+          "2月26日提出的银行监管调整已经全部实施了吗？",
+          "2026年那场银行听证会有没有直接改变规定？",
+          "怎么判断那场听证会里的银行规则建议后来是否生效？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "bank oversight proposals effective",
+          "February 2026 rule status",
+          "planned appeals office",
+          "agency final rule announcement"
+        ],
+        "zh": [
+          "银行监管建议生效",
+          "2026年2月规则状态",
+          "申诉办公室计划",
+          "机构公告最终规则"
+        ]
+      },
+      "answer": {
+        "en": "The hearing does not establish that all the changes took effect. The written testimony mixed work already under way with further proposals; for example, Hill described the appeals office as a plan.\n\nEach measure needs its own agency announcement or rule, including the effective date, to establish its status. The February 26, 2026 testimony alone cannot tell us which proposals are in force by the guide’s December 4, 2026 review date.",
+        "zh": "不能这样判断。书面证词既介绍了已在开展的工作，也提出了新建议。例如，希尔把申诉办公室介绍为一项计划。听证会本身不会让所有建议一起生效。\n\n要确认某项调整的状态，应查看对应机构的公告或规则，以及其中的生效日期。只看2026年2月26日的证词，不能确定哪些建议到本站2026年12月4日核对时已经适用。"
+      },
+      "sourceIds": [
+        "bank-oversight-hearing",
+        "bank-oversight-bowman",
+        "bank-oversight-hill",
+        "learn-rulemaking"
+      ],
+      "sources": [
+        {
+          "id": "bank-oversight-hearing",
+          "title": {
+            "en": "Official hearing record and witness list",
+            "zh": "官方听证会记录与证人名单"
+          },
+          "url": "https://www.banking.senate.gov/hearings/02/19/2026/update-from-the-prudential-regulators-rightsizing-regulation-to-promote-american-opportunity"
+        },
+        {
+          "id": "bank-oversight-bowman",
+          "title": {
+            "en": "Michelle Bowman — prepared testimony",
+            "zh": "Michelle Bowman 书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/bowman_testimony_2-26-26.pdf"
+        },
+        {
+          "id": "bank-oversight-hill",
+          "title": {
+            "en": "Travis Hill — prepared testimony",
+            "zh": "Travis Hill 书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/hill_testimony_2-26-261.pdf"
+        },
+        {
+          "id": "learn-rulemaking",
+          "title": {
+            "en": "5 U.S.C. § 553: Rule making",
+            "zh": "《美国法典》第5编第553条：规则制定"
+          },
+          "url": "https://uscode.house.gov/us/usc/t5/s553/"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Bank regulators’ plans and existing measures",
+            "zh": "监管机构已开展的工作与计划"
+          },
+          "path": "briefing?hearing=banking-prudential-oversight-2026-02-26"
+        }
+      ],
+      "followUpIds": [
+        "bank-oversight-hearing",
+        "executive-order-limits",
+        "after-a-hearing"
+      ],
+      "hearingId": "banking-prudential-oversight-2026-02-26"
+    },
+    {
+      "id": "congressional-hearing-purpose",
+      "question": {
+        "en": "What is a congressional hearing for?",
+        "zh": "国会听证会是做什么的？"
+      },
+      "aliases": {
+        "en": [
+          "What does a congressional hearing do?",
+          "Why does Congress hold hearings?",
+          "What is the purpose of a Senate or House hearing?",
+          "Can a congressional hearing itself make a law?"
+        ],
+        "zh": [
+          "美国国会为什么要开听证会？",
+          "听证会有什么用？",
+          "参议院和众议院的听证会是干什么的？",
+          "开完听证会就能产生新法律吗？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "congressional hearing purpose",
+          "committee witnesses",
+          "legislation oversight",
+          "hearing versus law"
+        ],
+        "zh": [
+          "国会听证会作用",
+          "委员会证人",
+          "立法监督",
+          "听证不等于成法"
+        ]
+      },
+      "answer": {
+        "en": "A committee uses a hearing to gather information. Members hear witnesses with different views, study proposed legislation or investigate government conduct and other subjects connected to Congress’s legislative work. The hearing creates a record of testimony and questions.\n\nA hearing does not itself enact a law. Ordinary federal legislation still needs the House and Senate to approve identical text and complete the remaining constitutional steps. Hearing testimony can inform those decisions, but it is not a substitute for them.",
+        "zh": "委员会开听证会，是为了收集信息。议员听取不同证人的意见，研究法案，也会调查政府或其他与国会立法有关的事务。证人的陈述和议员的问题会留下记录。\n\n听证会本身不会产生一部新法律。一般联邦法案仍须由众议院和参议院通过完全相同的文本，再完成宪法规定的其余步骤。听证材料可以帮助议员作决定，但不能替代这些立法步骤。"
+      },
+      "sourceIds": [
+        "house-committee-process",
+        "senate-investigations-overview",
+        "learn-laws"
+      ],
+      "sources": [
+        {
+          "id": "house-committee-process",
+          "title": {
+            "en": "U.S. House: hearings, markup and committee action",
+            "zh": "美国众议院：听证、法案修改与委员会表决"
+          },
+          "url": "https://www.house.gov/the-house-explained/the-legislative-process/in-committee"
+        },
+        {
+          "id": "senate-investigations-overview",
+          "title": {
+            "en": "U.S. Senate: congressional investigations — historical overview",
+            "zh": "美国参议院：国会调查的作用与权限"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/investigations/overview.htm"
+        },
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Committees and the two chambers",
+            "zh": "委员会与国会两院"
+          },
+          "path": "learn/house-senate"
+        },
+        {
+          "label": {
+            "en": "Hearings in the library",
+            "zh": "查看听证会记录"
+          },
+          "path": "events?kind=hearing"
+        }
+      ],
+      "followUpIds": [
+        "hearing-results-evidence",
+        "after-a-hearing",
+        "bill-becomes-law"
+      ]
+    },
+    {
+      "id": "hearing-results-evidence",
+      "question": {
+        "en": "How can I tell a hearing’s result from an allegation or proposal?",
+        "zh": "怎么分清听证会的结果、指控和建议？"
+      },
+      "aliases": {
+        "en": [
+          "How do I know what a hearing actually decided?",
+          "Does a claim made at a hearing count as a finding?",
+          "How do I separate hearing evidence from a speaker’s allegations?",
+          "What counts as an outcome rather than a proposal at a hearing?"
+        ],
+        "zh": [
+          "听证会上有人这么说，就算查实了吗？",
+          "怎样判断听证会到底作出了什么决定？",
+          "听证会上的主张和正式结果有什么区别？",
+          "怎么判断听证会上提出的建议是否已经成为规定？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "hearing result allegation proposal",
+          "attributed claim",
+          "recorded action",
+          "legal effect evidence"
+        ],
+        "zh": [
+          "听证结果与指控",
+          "谁提出的说法",
+          "正式行动记录",
+          "建议是否生效"
+        ]
+      },
+      "answer": {
+        "en": "Start with the document and the action it records. A witness asking Congress to change a law is making a proposal. A senator accusing someone of misconduct is making a claim. A recorded committee vote or a written request for information is a specific action; name who took it and when.\n\nDo not turn “alleged” into “proved,” or a suggestion into an effective rule. To establish legal status, check the relevant law, final regulation or court decision, including its date and scope. A forceful hearing exchange is not itself a judicial finding.",
+        "zh": "先看文件记录了谁做了什么。证人要求国会改法，是提出建议；议员指控某人有问题，是提出一项说法。如果委员会进行了有记录的表决，或正式发出了资料要求，就应列明这些行动，并写清由谁、在哪天作出。\n\n不要把“某人指控”改写成“已经证明”，也不要把“提出建议”写成“规定已经生效”。要判断法律状态，应查相应的法律、最终规章或法院裁决，并核对日期和适用范围。听证会上质问得很激烈，也不等于法院已经作出认定。"
+      },
+      "sourceIds": [
+        "house-committee-process",
+        "senate-investigations-overview",
+        "learn-laws",
+        "learn-rulemaking",
+        "learn-court-glossary"
+      ],
+      "sources": [
+        {
+          "id": "house-committee-process",
+          "title": {
+            "en": "U.S. House: hearings, markup and committee action",
+            "zh": "美国众议院：听证、法案修改与委员会表决"
+          },
+          "url": "https://www.house.gov/the-house-explained/the-legislative-process/in-committee"
+        },
+        {
+          "id": "senate-investigations-overview",
+          "title": {
+            "en": "U.S. Senate: congressional investigations — historical overview",
+            "zh": "美国参议院：国会调查的作用与权限"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/investigations/overview.htm"
+        },
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        },
+        {
+          "id": "learn-rulemaking",
+          "title": {
+            "en": "5 U.S.C. § 553: Rule making",
+            "zh": "《美国法典》第5编第553条：规则制定"
+          },
+          "url": "https://uscode.house.gov/us/usc/t5/s553/"
+        },
+        {
+          "id": "learn-court-glossary",
+          "title": {
+            "en": "Glossary of Legal Terms",
+            "zh": "法院法律术语表"
+          },
+          "url": "https://www.uscourts.gov/glossary"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "Read a vote or official action",
+            "zh": "怎样分清说法与正式行动"
+          },
+          "path": "learn/reading-news"
+        },
+        {
+          "label": {
+            "en": "Court orders and judgments",
+            "zh": "法院命令与判决"
+          },
+          "path": "learn/courts"
+        }
+      ],
+      "followUpIds": [
+        "congressional-hearing-purpose",
+        "after-a-hearing",
+        "preliminary-injunction"
+      ]
+    },
+    {
+      "id": "after-a-hearing",
+      "question": {
+        "en": "What can happen after a congressional hearing?",
+        "zh": "国会听证会结束后，可能还有哪些后续？"
+      },
+      "aliases": {
+        "en": [
+          "What happens after a Senate hearing ends?",
+          "Does one congressional hearing guarantee another?",
+          "What are the possible next steps after a hearing?",
+          "Must Congress schedule a follow-up hearing?"
+        ],
+        "zh": [
+          "听证会之后还会做什么？",
+          "开完一次听证会就一定有下一场吗？",
+          "国会听证结束后下一步是什么？",
+          "听证会后是不是必须再安排一次作证？"
+        ]
+      },
+      "keywords": {
+        "en": [
+          "after a hearing",
+          "possible next steps",
+          "follow-up hearing notice",
+          "committee markup inquiry"
+        ],
+        "zh": [
+          "听证后续",
+          "下一步可能行动",
+          "不保证再开听证",
+          "委员会审议调查"
+        ]
+      },
+      "answer": {
+        "en": "The next step depends on the committee’s work. In an investigation, it may seek more documents or testimony. After a legislative hearing, it may consider amendments and vote on whether to advance a bill, or choose not to proceed. Committee action still does not guarantee passage by either full chamber.\n\nAnother hearing is not guaranteed. To confirm that one has been scheduled, look for the committee’s official notice with its date and subject. A deadline for a witness to answer a letter or preserve records is a different kind of follow-up; it is not a hearing date.",
+        "zh": "后续取决于委员会准备继续做什么。调查中，委员会可能再索取材料或听取证词。如果是在研究法案，委员会可能审议修改意见、投票决定是否送交后续审议，也可能不再处理。委员会继续推进，也不保证全院最终通过。\n\n下一场听证会不是必然会有的。要确认是否已经安排，应看委员会发布的正式通知，核对日期和主题。要求证人答复函件或保存材料的期限，是另一种后续要求，不能当成听证日期。"
+      },
+      "sourceIds": [
+        "house-committee-process",
+        "senate-investigations-overview",
+        "learn-laws"
+      ],
+      "sources": [
+        {
+          "id": "house-committee-process",
+          "title": {
+            "en": "U.S. House: hearings, markup and committee action",
+            "zh": "美国众议院：听证、法案修改与委员会表决"
+          },
+          "url": "https://www.house.gov/the-house-explained/the-legislative-process/in-committee"
+        },
+        {
+          "id": "senate-investigations-overview",
+          "title": {
+            "en": "U.S. Senate: congressional investigations — historical overview",
+            "zh": "美国参议院：国会调查的作用与权限"
+          },
+          "url": "https://www.senate.gov/about/powers-procedures/investigations/overview.htm"
+        },
+        {
+          "id": "learn-laws",
+          "title": {
+            "en": "How laws are made",
+            "zh": "法律如何制定"
+          },
+          "url": "https://www.usa.gov/how-laws-are-made"
+        }
+      ],
+      "related": [
+        {
+          "label": {
+            "en": "From committee work to law",
+            "zh": "委员会之后还有哪些立法步骤"
+          },
+          "path": "learn/bill-law"
+        },
+        {
+          "label": {
+            "en": "Hearings and official records",
+            "zh": "听证会及官方记录"
+          },
+          "path": "events?kind=hearing"
+        }
+      ],
+      "followUpIds": [
+        "hearing-results-evidence",
+        "bill-becomes-law",
+        "congressional-hearing-purpose"
+      ]
+    }
+  ]
+}

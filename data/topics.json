@@ -1,0 +1,807 @@
+{
+  "reviewedAt": "2026-12-04",
+  "topics": [
+    {
+      "id": "ai-chip-exports",
+      "status": "developing",
+      "title": {
+        "en": "Can restricted buyers still get U.S. AI chips?",
+        "zh": "被限制的买家，为什么仍可能拿到美国AI芯片？"
+      },
+      "summary": {
+        "en": "At the December 3 Senate hearing, lawmakers questioned whether NVIDIA’s customer checks can stop restricted chips reaching China. Huang defended the company’s safeguards. The dispute concerns both chips resold through third countries and access to chips in overseas data centers.",
+        "zh": "12月3日的参议院听证会追问的是：英伟达核查客户的办法，能不能阻止受限制的芯片流向中国？黄仁勋为公司的防范措施作了说明。争议既涉及经第三国转卖的芯片，也涉及从远处使用海外数据中心里的芯片。"
+      },
+      "latest": {
+        "en": "Scott asked NVIDIA to preserve export-related records and confirm by December 10 that it had issued a preservation directive. That is a document-preservation deadline, not a date for another hearing or a finding that the company broke the law.",
+        "zh": "斯科特要求英伟达保存出口相关材料，并最迟于12月10日书面确认已发出保存指令。这是确认保存材料的期限，不是下一场听证会的日期，也不等于认定公司违法。"
+      },
+      "updatedAt": "2026-12-03",
+      "hearingIds": [
+        "huang-ai-exports-2026-12-03"
+      ],
+      "eventIds": [],
+      "questions": [
+        {
+          "en": "What did NVIDIA know about buyers and the eventual destination of its chips?",
+          "zh": "英伟达对买家身份、芯片最终去向掌握了多少信息？"
+        },
+        {
+          "en": "Do the controls cover using a chip remotely as well as buying the chip itself?",
+          "zh": "除了买走芯片，远程使用海外芯片是否也受到管控？"
+        },
+        {
+          "en": "Which statements are backed by records, and which remain allegations or company assurances?",
+          "zh": "哪些说法已有记录支持，哪些仍是议员的指控或公司的保证？"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "ai-records-request",
+          "date": "2026-11-11",
+          "kind": "statement",
+          "title": {
+            "en": "Warren and Coons seek government records",
+            "zh": "沃伦与库恩斯要求政府保存材料"
+          },
+          "body": {
+            "en": "The senators asked the White House and the Commerce and State departments to preserve records concerning NVIDIA export decisions and brief Congress. Their request opened questions; it did not settle them.",
+            "zh": "两位参议员要求白宫、商务部和国务院保存英伟达出口决策相关记录，并向国会说明情况。提出这些要求，不代表相关疑问已经查清。"
+          },
+          "sourceIds": [
+            "ai-warren-coons-records"
+          ]
+        },
+        {
+          "id": "ai-huang-hearing",
+          "date": "2026-12-03",
+          "kind": "hearing",
+          "title": {
+            "en": "Huang appears before the Banking Committee",
+            "zh": "黄仁勋出席参议院银行委员会听证会"
+          },
+          "body": {
+            "en": "The committee examined U.S. export controls with NVIDIA’s president and CEO as its witness. The published opening statements and Huang’s prepared testimony set out competing accounts of the company’s responsibilities.",
+            "zh": "委员会请英伟达总裁兼首席执行官黄仁勋作证，审视美国的出口管控。议员开场陈述和黄仁勋的书面证词，对公司应承担什么责任提出了不同说法。"
+          },
+          "sourceIds": [
+            "ai-hearing",
+            "ai-huang-testimony",
+            "ai-scott-opening",
+            "ai-warren-opening"
+          ]
+        },
+        {
+          "id": "ai-preservation-letter",
+          "date": "2026-12-03",
+          "kind": "statement",
+          "title": {
+            "en": "Scott asks NVIDIA to retain records",
+            "zh": "斯科特要求英伟达保留相关记录"
+          },
+          "body": {
+            "en": "His signed letter covers export licenses, customer screening, checks on how chips would be used, and cloud-partner agreements. It asks the company to suspend automatic deletion and confirm that a preservation instruction was issued.",
+            "zh": "他的签署函列出出口许可、客户审查、芯片用途核查和云服务合作协议等材料，要求暂停自动删除，并书面确认已发出保存指令。"
+          },
+          "sourceIds": [
+            "ai-scott-letter"
+          ]
+        }
+      ],
+      "perspectives": [
+        {
+          "actor": {
+            "en": "Tim Scott · committee chair",
+            "zh": "蒂姆·斯科特｜委员会主席"
+          },
+          "position": {
+            "en": "Scott says national security must come before sales. He questions whether third-country sales and remote access let restricted buyers obtain computing power despite U.S. controls. Those concerns are not findings of a violation.",
+            "zh": "斯科特主张国家安全应优先于销售。他担心，受限制的买家仍能通过第三国转买芯片，或远程使用海外芯片，获得运算能力。这些是他提出的疑问，并非已认定的违法事实。"
+          },
+          "sourceIds": [
+            "ai-scott-opening"
+          ]
+        },
+        {
+          "actor": {
+            "en": "Elizabeth Warren · ranking Democrat",
+            "zh": "伊丽莎白·沃伦｜委员会民主党首席成员"
+          },
+          "position": {
+            "en": "Warren calls for stronger controls and challenges NVIDIA’s public assurances and the Commerce Department’s enforcement. Her opening statement makes accusations; the hearing materials do not by themselves prove them.",
+            "zh": "沃伦要求加强管控，质疑英伟达的公开保证，也批评商务部的执法。她在开场陈述中提出的是指控，不能仅凭这份陈述就认定指控属实。"
+          },
+          "sourceIds": [
+            "ai-warren-opening"
+          ]
+        },
+        {
+          "actor": {
+            "en": "Jensen Huang · NVIDIA president and CEO",
+            "zh": "黄仁勋｜英伟达总裁兼首席执行官"
+          },
+          "position": {
+            "en": "In prepared testimony, Huang argues for wider use of U.S. technology while giving the United States first access to the most advanced chips. He describes new compliance roles and detection tools, and says he believes NVIDIA did not sell restricted chips to customers it believed would divert them to China. These are his claims.",
+            "zh": "黄仁勋在书面证词中主张，让更多国家使用美国技术，同时让美国优先获得最先进的芯片。他介绍了新的合规职位和检测工具，并称他相信，公司没有向其认为会把受限芯片转卖至中国的客户出售这些芯片。这是他的说法。"
+          },
+          "sourceIds": [
+            "ai-huang-testimony"
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Associated Press",
+          "title": {
+            "en": "Senators question Huang over chip controls",
+            "zh": "参议员追问黄仁勋的芯片管控责任"
+          },
+          "publishedAt": "2026-12-03",
+          "url": "https://apnews.com/article/e590c3898a1126c8bdd5f3ecacbaf9df",
+          "type": "reporting",
+          "focus": {
+            "en": "AP reports the questioning and Huang’s responses at the hearing. It provides an account of the exchanges beyond the prepared statements linked here.",
+            "zh": "美联社报道现场的追问与黄仁勋的回应，可与本页引用的事先准备的书面陈述对照阅读。"
+          }
+        },
+        {
+          "publisher": "BBC News 中文",
+          "title": {
+            "en": "Huang’s testimony on chips reaching China",
+            "zh": "黄仁勋就芯片流向中国作证"
+          },
+          "publishedAt": "2026-12-04",
+          "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad",
+          "type": "reporting",
+          "focus": {
+            "en": "BBC’s Chinese-language report follows the hearing’s questions about smuggling and company responsibility. Its account of spoken answers is media reporting, distinct from the official written testimony.",
+            "zh": "BBC中文梳理听证会关于芯片走私和公司责任的追问。文中对现场回答的转述属于媒体报道，与官方发布的书面证词有所区别。"
+          }
+        }
+      ],
+      "outlook": [
+        {
+          "kind": "scheduled",
+          "date": "2026-12-10",
+          "title": {
+            "en": "Deadline to confirm a preservation instruction",
+            "zh": "书面确认保存指令的期限"
+          },
+          "body": {
+            "en": "Scott’s December 3 letter asks NVIDIA to confirm by December 10 that it has instructed relevant personnel to preserve records. This does not establish that NVIDIA has already complied or require all records to be delivered on that date.",
+            "zh": "斯科特12月3日的信要求英伟达最迟于12月10日确认，已通知相关人员保存材料。信件本身不能证明公司已经照办，也没有要求这一天交付全部材料。"
+          },
+          "sourceIds": [
+            "ai-scott-letter"
+          ]
+        },
+        {
+          "kind": "possible",
+          "title": {
+            "en": "Further scrutiny of customer checks",
+            "zh": "继续追查客户审查是否有效"
+          },
+          "body": {
+            "en": "If the committee follows up on the records it asked NVIDIA to retain, those records could help test the company’s account of buyer screening. This is a possible line of oversight, not an announced conclusion or new hearing.",
+            "zh": "如果委员会继续追查要求英伟达保留的记录，这些材料可能帮助核对公司关于客户审查的说法。这是后续调查可能关注的问题，不是已经宣布的结论或新听证会。"
+          },
+          "sourceIds": [
+            "ai-scott-letter"
+          ]
+        },
+        {
+          "kind": "unknown",
+          "title": {
+            "en": "The next hearing is not confirmed here",
+            "zh": "本页尚无下一场听证会的确切日期"
+          },
+          "body": {
+            "en": "The official sources collected here do not confirm a date for the next hearing or a completed finding on the disputed sales. A new notice, report, or enforcement action would need separate verification.",
+            "zh": "本页收录的官方材料没有确认下一场听证会日期，也没有提供对争议销售行为的最终认定。若出现新的通知、调查报告或执法行动，需要另行核实。"
+          },
+          "sourceIds": [
+            "ai-hearing",
+            "ai-scott-letter"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "This is a selected record through December 4, 2026, not a live feed. It does not establish every senator’s attendance or reproduce a complete oral transcript.",
+          "zh": "本页整理截至2026年12月4日核对的一组材料，不是实时消息流，也不提供全部参会名单或完整口头问答记录。"
+        },
+        {
+          "en": "Official statements establish what each speaker said. They do not independently verify accusations, company assurances, or the final destination of every chip.",
+          "zh": "官方陈述能证明发言者说过什么，但不能独立证明指控、公司的保证或每一批芯片的最终去向。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ai-hearing",
+          "title": {
+            "en": "Banking Committee: Protecting America’s AI Advantage—Oversight of U.S. Export Controls",
+            "zh": "参议院银行委员会：保护美国AI优势——审视美国出口管控"
+          },
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "ai-huang-testimony",
+          "title": {
+            "en": "Jensen Huang: prepared testimony",
+            "zh": "黄仁勋书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "ai-scott-opening",
+          "title": {
+            "en": "Tim Scott: opening remarks at the export-controls hearing",
+            "zh": "蒂姆·斯科特：出口管控听证会开场陈述"
+          },
+          "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-delivers-opening-remarks-at-u-s-export-controls-oversight-hearing/",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "ai-warren-opening",
+          "title": {
+            "en": "Warren: opening statement at the Jensen Huang hearing",
+            "zh": "沃伦：黄仁勋听证会开场陈述"
+          },
+          "url": "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "ai-scott-letter",
+          "title": {
+            "en": "Tim Scott: signed document-preservation letter to NVIDIA",
+            "zh": "蒂姆·斯科特：致英伟达的材料保存函"
+          },
+          "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "ai-warren-coons-records",
+          "title": {
+            "en": "Warren and Coons: request to preserve NVIDIA-related government records",
+            "zh": "沃伦与库恩斯：要求政府保存英伟达相关记录"
+          },
+          "url": "https://www.banking.senate.gov/newsroom/minority/senators-warren-and-coons-direct-lutnick-rubio-and-miller-to-preserve-nvidia-records-following-reports-of-foreign-intelligence-operation-targeting-ceo-jensen-huang",
+          "publishedAt": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "id": "stablecoins",
+      "status": "developing",
+      "title": {
+        "en": "Stablecoins: from a new law to rules for issuers",
+        "zh": "稳定币：法律通过后，发行方要遵守什么规则？"
+      },
+      "summary": {
+        "en": "Payment stablecoins aim to hold a fixed value, often one U.S. dollar. Congress debated safeguards in February 2025 and enacted the GENIUS Act that July. The next stage is implementation: which firms may issue them, what backs the tokens, and how holders get their money back.",
+        "zh": "支付型稳定币力求维持固定价值，常见目标是每枚等于1美元。国会在2025年2月讨论保障措施，同年7月通过GENIUS法案。此后要落实的是具体规则：哪些公司能发行、拿什么资产作保障，以及持有人怎样兑回钱。"
+      },
+      "latest": {
+        "en": "The OCC published its final implementation rule in October 2026 for issuers and activities under its authority. The notice sets January 18, 2027 as the effective date. Publication and entry into force are separate steps.",
+        "zh": "美国货币监理署（OCC）在2026年10月公布最终实施规则，适用于其管辖的发行方和相关业务。公告写明2027年1月18日生效；公布规则与规则开始生效，是两个不同的时间点。"
+      },
+      "updatedAt": "2026-10-23",
+      "hearingIds": [
+        "banking-digital-assets-2025-02-26"
+      ],
+      "eventIds": [
+        "genius-act-2025"
+      ],
+      "questions": [
+        {
+          "en": "What assets must an issuer hold so customers can redeem their tokens?",
+          "zh": "发行方必须持有哪些资产，才能让用户把稳定币兑回钱？"
+        },
+        {
+          "en": "Who supervises the issuer, and what happens if it fails?",
+          "zh": "谁负责监管发行方？公司倒闭时，用户怎么办？"
+        },
+        {
+          "en": "Which rules have been published, and when do they take effect?",
+          "zh": "哪些具体规则已经公布，分别什么时候生效？"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "stablecoins-hearing",
+          "date": "2025-02-26",
+          "kind": "hearing",
+          "title": {
+            "en": "Senators hear proposals for digital-asset rules",
+            "zh": "参议院听取数字资产立法意见"
+          },
+          "body": {
+            "en": "The Banking Committee’s digital-assets subcommittee heard testimony on legislative frameworks. Massari and Massad both supported rules for stablecoins, while emphasizing different safeguards and design choices.",
+            "zh": "银行委员会的数字资产小组委员会听取立法建议。马萨里与马萨德都支持为稳定币制定规则，但各自强调的保障措施和监管设计有所不同。"
+          },
+          "sourceIds": [
+            "stablecoins-hearing",
+            "stablecoins-massari",
+            "stablecoins-massad"
+          ]
+        },
+        {
+          "id": "stablecoins-genius-law",
+          "date": "2025-07-18",
+          "kind": "law",
+          "title": {
+            "en": "The GENIUS Act becomes law",
+            "zh": "GENIUS法案签署成法"
+          },
+          "body": {
+            "en": "The GENIUS Act became Public Law 119-27, establishing a regulatory framework for payment stablecoins. It moved the issue from proposed legislation to a law that agencies would implement.",
+            "zh": "GENIUS法案成为第119-27号公法，为支付型稳定币建立监管制度。议题由讨论立法方案，进入监管机构落实法律的阶段。"
+          },
+          "sourceIds": [
+            "stablecoins-law",
+            "stablecoins-occ-bulletin"
+          ]
+        },
+        {
+          "id": "stablecoins-occ-proposal",
+          "date": "2026-03-02",
+          "kind": "rule",
+          "title": {
+            "en": "OCC proposal appears in the Federal Register",
+            "zh": "OCC实施规则草案刊登"
+          },
+          "body": {
+            "en": "The OCC’s proposed implementation rule appeared in the Federal Register. It was a proposal inviting comments, not the final rule subsequently published in October.",
+            "zh": "OCC拟订的实施规则刊登于《联邦公报》。这是征求意见的草案，与后来10月公布的最终规则不同。"
+          },
+          "sourceIds": [
+            "stablecoins-occ-bulletin",
+            "stablecoins-occ-rule"
+          ]
+        },
+        {
+          "id": "stablecoins-occ-final",
+          "date": "2026-10-23",
+          "kind": "rule",
+          "title": {
+            "en": "OCC final rule is published",
+            "zh": "OCC公布最终实施规则"
+          },
+          "body": {
+            "en": "The Federal Register published the OCC’s final rule, including reserve assets, redemption, risk management and supervision for entities within its jurisdiction. Its stated effective date is January 18, 2027.",
+            "zh": "《联邦公报》刊登OCC最终规则，内容包括其管辖范围内的储备资产、赎回、风险管理和监管要求。公告规定的生效日期是2027年1月18日。"
+          },
+          "sourceIds": [
+            "stablecoins-occ-rule",
+            "stablecoins-occ-bulletin"
+          ]
+        }
+      ],
+      "perspectives": [
+        {
+          "actor": {
+            "en": "Jai Massari · February 2025 witness",
+            "zh": "贾伊·马萨里｜2025年2月听证会证人"
+          },
+          "position": {
+            "en": "Massari argues that stablecoins need clear rules suited to their payment function so people can use them with confidence. Her written testimony gives her personal views, not an official position of Lightspark.",
+            "zh": "马萨里认为，稳定币需要符合支付业务特点的明确规则，用户才敢放心使用。她在证词中说明，这些是她的个人观点，不代表Lightspark公司的正式立场。"
+          },
+          "sourceIds": [
+            "stablecoins-massari"
+          ]
+        },
+        {
+          "actor": {
+            "en": "Timothy Massad · former CFTC chair",
+            "zh": "蒂莫西·马萨德｜前商品期货交易委员会主席"
+          },
+          "position": {
+            "en": "In February 2025, Massad stressed reserves, funds to absorb losses, cash available for redemptions, and safeguards if an issuer fails. His comments concerned proposals then under discussion, not a review of the final July law.",
+            "zh": "马萨德在2025年2月强调，发行方需要储备资产、吸收损失的资金、应付赎回的现金，以及倒闭时的处理办法。他当时评论的是讨论中的方案，不能直接当成对7月最终法律的评价。"
+          },
+          "sourceIds": [
+            "stablecoins-massad"
+          ]
+        },
+        {
+          "actor": {
+            "en": "Scott Bessent · Treasury secretary at enactment",
+            "zh": "斯科特·贝森特｜法案成法时的财政部长"
+          },
+          "position": {
+            "en": "At the July 2025 signing, Bessent argued that regulated stablecoins could strengthen the dollar’s international role and increase demand for U.S. Treasuries. These were his expected benefits, not demonstrated results of the law.",
+            "zh": "2025年7月法案签署时，贝森特认为，受监管的稳定币能够加强美元的国际地位，并增加对美国国债的需求。这些是他预期的好处，不是法律已经实现的效果。"
+          },
+          "sourceIds": [
+            "stablecoins-bessent"
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Associated Press",
+          "title": {
+            "en": "Trump signs the stablecoin law",
+            "zh": "特朗普签署稳定币法律"
+          },
+          "publishedAt": "2025-07-18",
+          "url": "https://apnews.com/article/94fa3c85e32ec6fd5a55576cf46e58ea",
+          "type": "reporting",
+          "focus": {
+            "en": "AP covers the signing and the crypto industry’s push for federal rules. It captures the political setting of enactment rather than the later details of implementation.",
+            "zh": "美联社报道法案签署及加密货币行业推动联邦立法的过程，重点是成法时的政治背景，而非之后的实施细则。"
+          }
+        },
+        {
+          "publisher": "中央社 CNA",
+          "title": {
+            "en": "Stablecoin law signed; industry hopes for wider use",
+            "zh": "稳定币法案签署，业界期待扩大应用"
+          },
+          "publishedAt": "2025-07-19",
+          "url": "https://www.cna.com.tw/news/aopl/202507190046.aspx",
+          "type": "reporting",
+          "focus": {
+            "en": "CNA’s Chinese-language report, drawing on Reuters, covers the signing and hopes for mainstream payments. Industry expectations in that report should not be read as evidence that adoption has already followed.",
+            "zh": "中央社引述路透报道，介绍法案签署及业界对日常支付应用的期待。报道中的预期，不等于这些应用后来已经实现。"
+          }
+        }
+      ],
+      "outlook": [
+        {
+          "kind": "scheduled",
+          "date": "2027-01-18",
+          "title": {
+            "en": "OCC rule’s stated effective date",
+            "zh": "OCC规则公告所列的生效日"
+          },
+          "body": {
+            "en": "The October 2026 final rule states that it takes effect on January 18, 2027. This page records that published schedule; it does not treat the rule as already in force on the review date.",
+            "zh": "2026年10月的最终规则写明，将于2027年1月18日生效。本页记录的是公告中的安排，不把它写成在本页核对日期已经生效。"
+          },
+          "sourceIds": [
+            "stablecoins-occ-rule"
+          ]
+        },
+        {
+          "kind": "confirmed",
+          "title": {
+            "en": "Financial-crime rules are addressed separately",
+            "zh": "反洗钱等要求另有规则程序"
+          },
+          "body": {
+            "en": "The OCC’s October 21 bulletin says Bank Secrecy Act, anti-money-laundering and sanctions regulations are to be addressed separately with Treasury. That bulletin alone does not establish the status or completion date of every related rule.",
+            "zh": "OCC的10月21日公告说明，《银行保密法》、反洗钱和制裁相关要求将与财政部协调，另行制定规则。仅凭这份公告，不能确认所有相关规则目前进行到哪一步或何时完成。"
+          },
+          "sourceIds": [
+            "stablecoins-occ-bulletin"
+          ]
+        },
+        {
+          "kind": "possible",
+          "title": {
+            "en": "Implementation may test redemption safeguards",
+            "zh": "兑回钱的保障，需要在实施中检验"
+          },
+          "body": {
+            "en": "As issuers seek approval under the framework, a useful question is how their reserves and redemption arrangements meet the rules. The existence of a law or rule does not by itself show how every issuer will perform.",
+            "zh": "发行方按制度申请许可时，可以继续看它们的储备资产和赎回安排如何满足规则。法律和规则已经公布，并不能直接说明每家发行方今后都会怎样经营。"
+          },
+          "sourceIds": [
+            "stablecoins-occ-bulletin",
+            "stablecoins-massad"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The later development selected here is the OCC’s October 2026 rule. This is not a complete inventory of rules from all federal and state authorities.",
+          "zh": "本页选取的后续进展是OCC在2026年10月公布的规则，没有完整收录所有联邦及州监管机构的规则。"
+        },
+        {
+          "en": "The media links cover the 2025 signing. The October 2026 update rests on official publications, and the February 2025 witness views retain their original date and context.",
+          "zh": "媒体链接报道的是2025年的法案签署；2026年10月的更新依据官方公告。2025年2月证人的意见保留其当时的时间和背景。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "stablecoins-hearing",
+          "title": {
+            "en": "Banking Committee: Exploring Bipartisan Legislative Frameworks for Digital Assets",
+            "zh": "参议院银行委员会：探讨数字资产的两党立法方案"
+          },
+          "url": "https://www.banking.senate.gov/hearings/exploring-bipartisan-legislative-frameworks-for-digital-assets",
+          "publishedAt": "2025-02-26"
+        },
+        {
+          "id": "stablecoins-massari",
+          "title": {
+            "en": "Jai Massari: written statement",
+            "zh": "贾伊·马萨里书面证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/massari_testimony_2-26-25.pdf",
+          "publishedAt": "2025-02-26"
+        },
+        {
+          "id": "stablecoins-massad",
+          "title": {
+            "en": "Timothy G. Massad: testimony",
+            "zh": "蒂莫西·马萨德证词"
+          },
+          "url": "https://www.banking.senate.gov/imo/media/doc/massad_testimony_2-26-25.pdf",
+          "publishedAt": "2025-02-26"
+        },
+        {
+          "id": "stablecoins-law",
+          "title": {
+            "en": "GovInfo: Public Law 119-27, GENIUS Act",
+            "zh": "美国政府出版局：第119-27号公法，GENIUS法案"
+          },
+          "url": "https://www.govinfo.gov/app/details/PLAW-119publ27",
+          "publishedAt": "2025-07-18"
+        },
+        {
+          "id": "stablecoins-bessent",
+          "title": {
+            "en": "Treasury: Bessent statement on enactment of the GENIUS Act",
+            "zh": "美国财政部：贝森特就GENIUS法案成法发表声明"
+          },
+          "url": "https://home.treasury.gov/news/press-releases/sb0197",
+          "publishedAt": "2025-07-18"
+        },
+        {
+          "id": "stablecoins-occ-bulletin",
+          "title": {
+            "en": "OCC Bulletin 2026-50: GENIUS Act Regulations—Final Rule",
+            "zh": "OCC第2026-50号公告：GENIUS法案最终实施规则"
+          },
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html",
+          "publishedAt": "2026-10-21"
+        },
+        {
+          "id": "stablecoins-occ-rule",
+          "title": {
+            "en": "Federal Register: OCC final rule implementing the GENIUS Act, 91 FR 67000",
+            "zh": "《联邦公报》：OCC实施GENIUS法案的最终规则，91 FR 67000"
+          },
+          "url": "https://www.occ.gov/news-issuances/federal-register/2026/91fr67000.pdf",
+          "publishedAt": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "agency-power",
+      "status": "background",
+      "title": {
+        "en": "When a law is unclear, who decides what it means?",
+        "zh": "法律没写清楚时，由谁解释？"
+      },
+      "summary": {
+        "en": "In Loper Bright, the Supreme Court ended the Chevron rule that sometimes required judges to accept an agency’s reasonable reading of an unclear law. Courts must now decide the legal question independently. The decision did not erase all agency powers or automatically cancel existing regulations.",
+        "zh": "最高法院在Loper Bright案中推翻了“切弗伦原则”：法院不再因为法律含糊，就必须接受行政机构的合理解释，而要自行判断法律含义。这项裁决没有取消行政机构的全部权力，也没有自动废除所有现行规则。"
+      },
+      "latest": {
+        "en": "The later step included here is an April 9, 2025 White House memorandum directing agencies to review rules against Loper Bright and other decisions. This topic is a dated background account, not a claim that no further cases or rules have followed.",
+        "zh": "本页收录的较晚进展，是白宫2025年4月9日的备忘录：要求行政机构根据Loper Bright等判决审查现有规则。本页提供一段制度背景，并不表示此后没有其他案件或规则变化。"
+      },
+      "updatedAt": "2025-04-09",
+      "hearingIds": [],
+      "eventIds": [
+        "loper-bright-2024"
+      ],
+      "questions": [
+        {
+          "en": "Does the law actually give the agency the power it is using?",
+          "zh": "法律是否真的授予了这个行政机构正在行使的权力？"
+        },
+        {
+          "en": "Is a report describing a court ruling, an agency’s decision, or a political demand?",
+          "zh": "一篇报道说的是法院判决、行政机构的决定，还是政治人物提出的要求？"
+        },
+        {
+          "en": "Did the court reject a specific rule, or change how courts review rules?",
+          "zh": "法院否定的是某条具体规则，还是改变了审查规则的方法？"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "agency-arguments",
+          "date": "2024-01-17",
+          "kind": "hearing",
+          "title": {
+            "en": "The Court hears arguments on Chevron",
+            "zh": "最高法院听取关于切弗伦原则的辩论"
+          },
+          "body": {
+            "en": "Loper Bright and its companion case reached the Supreme Court over whether Chevron should be overruled or clarified. The dispute arose from a fisheries rule requiring certain industry-funded monitoring.",
+            "zh": "Loper Bright案及相关案件进入最高法院，争论是否应推翻或澄清切弗伦原则。案件起因是一项渔业监管规则，涉及由业者出资的监测安排。"
+          },
+          "sourceIds": [
+            "agency-loper-opinion"
+          ]
+        },
+        {
+          "id": "agency-loper-ruling",
+          "date": "2024-06-28",
+          "kind": "ruling",
+          "title": {
+            "en": "Loper Bright overturns Chevron",
+            "zh": "Loper Bright裁决推翻切弗伦原则"
+          },
+          "body": {
+            "en": "The Court held that judges must independently decide whether an agency acted within its legal authority. An unclear statute alone no longer requires deference. Courts must still respect a lawful delegation of authority by Congress.",
+            "zh": "法院裁定，法官必须独立判断行政机构是否在法律授权范围内行事。不能只因为法律表述含糊，就必须接受机构的解释；但国会依法授予机构的权力，法院仍须尊重。"
+          },
+          "sourceIds": [
+            "agency-loper-opinion"
+          ]
+        },
+        {
+          "id": "agency-white-house-review",
+          "date": "2025-04-09",
+          "kind": "statement",
+          "title": {
+            "en": "White House directs a review of existing rules",
+            "zh": "白宫要求审查现有行政规则"
+          },
+          "body": {
+            "en": "A presidential memorandum told agencies to prioritize reviewing regulations under Loper Bright and other Supreme Court decisions, and to repeal rules they identified as unlawful. The memorandum itself did not invalidate every regulation.",
+            "zh": "总统备忘录要求各机构优先依据Loper Bright等最高法院判决审查现有规则，并着手废除其认定不合法的规则。这份备忘录本身没有使所有行政规则失效。"
+          },
+          "sourceIds": [
+            "agency-white-house-memo"
+          ]
+        }
+      ],
+      "perspectives": [
+        {
+          "actor": {
+            "en": "Chief Justice John Roberts · majority opinion",
+            "zh": "首席大法官约翰·罗伯茨｜多数意见"
+          },
+          "position": {
+            "en": "Roberts’s opinion says deciding legal meaning is the court’s responsibility. Agency expertise may help, but ambiguity alone does not transfer that responsibility to the agency.",
+            "zh": "罗伯茨撰写的多数意见认为，解释法律是法院的责任。行政机构的专业判断可以提供帮助，但不能仅因法律不够明确，就把解释责任交给机构。"
+          },
+          "sourceIds": [
+            "agency-loper-opinion"
+          ]
+        },
+        {
+          "actor": {
+            "en": "Justice Elena Kagan · dissent",
+            "zh": "大法官埃琳娜·卡根｜反对意见"
+          },
+          "position": {
+            "en": "Kagan argues that agencies usually have the expertise and experience to fill gaps in the laws Congress asks them to administer. She warns that the new approach shifts decisions involving science and policy to judges. This is her dissent, not the Court’s holding.",
+            "zh": "卡根认为，国会交给行政机构执行的法律留有空白时，机构通常更有专业知识和经验去处理。她担心新办法会把涉及科学和政策的判断交给法官。这是她的反对意见，不是法院的最终裁决。"
+          },
+          "sourceIds": [
+            "agency-loper-opinion"
+          ]
+        },
+        {
+          "actor": {
+            "en": "Trump administration · April 2025 memorandum",
+            "zh": "特朗普政府｜2025年4月备忘录"
+          },
+          "position": {
+            "en": "The administration used Loper Bright and other decisions to direct a review and repeal effort. Its description of rules as unlawful states the administration’s position; the status of a particular rule requires checking the actual agency action and any court decision.",
+            "zh": "政府援引Loper Bright等判决，推动审查和废除规则。政府把某项规则称为违法，首先是政府的立场；要判断某条规则是否仍有效，还需查具体行政行动及相关法院判决。"
+          },
+          "sourceIds": [
+            "agency-white-house-memo"
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "publisher": "Associated Press",
+          "title": {
+            "en": "Justices debate the power of federal regulators",
+            "zh": "大法官辩论联邦监管机构的权力"
+          },
+          "publishedAt": "2024-01-17",
+          "url": "https://apnews.com/article/e0c83212c892887860f7800c1ae1e02b",
+          "type": "reporting",
+          "focus": {
+            "en": "AP’s report from the argument stage describes the justices’ questions and the competing arguments over expertise and judicial control. It predates the June ruling and should be read as a record of that earlier debate.",
+            "zh": "美联社在口头辩论阶段报道大法官的提问，以及专业判断与司法审查之间的争论。文章早于6月裁决，记录的是当时尚未定案的讨论。"
+          }
+        },
+        {
+          "publisher": "端传媒 Initium Media",
+          "title": {
+            "en": "What the Supreme Court’s 2024 decisions could change",
+            "zh": "美国最高法院2024年的多项裁决，会带来什么影响？"
+          },
+          "publishedAt": "2024-07-14",
+          "url": "https://theinitium.com/20240715-whatsnew-international-us-supreme-court-zh-hans/",
+          "type": "analysis",
+          "focus": {
+            "en": "Initium places Loper Bright among several major 2024 decisions and offers a critical interpretation of the Court’s expanding role. Its judgments about consequences are analysis, separate from the holding in the official opinion.",
+            "zh": "端传媒把Loper Bright放在2024年多项重要裁决中讨论，批评法院扩大自身作用。对后果的判断属于媒体分析，应与官方判决的具体内容分开阅读。"
+          }
+        }
+      ],
+      "outlook": [
+        {
+          "kind": "confirmed",
+          "title": {
+            "en": "Earlier decisions are not automatically erased",
+            "zh": "过去的判决不会因此自动推翻"
+          },
+          "body": {
+            "en": "The majority expressly said it was not calling prior decisions relying on Chevron into question. Their use of that method alone is not enough to overturn them.",
+            "zh": "多数意见明确说明，这次裁决并不直接否定过去依赖切弗伦原则作出的判决。仅凭旧判决使用过这一方法，不足以将其推翻。"
+          },
+          "sourceIds": [
+            "agency-loper-opinion"
+          ]
+        },
+        {
+          "kind": "possible",
+          "title": {
+            "en": "A later dispute would turn on the particular law",
+            "zh": "后续争议要看具体法律怎么写"
+          },
+          "body": {
+            "en": "If a rule is challenged, a court must examine the statute and the authority it gives the agency. Loper Bright supplies a method of review; it does not predetermine which side wins every later case.",
+            "zh": "如果某条规则受到诉讼挑战，法院需要查看具体法律及其授予机构的权限。Loper Bright改变了审查方法，但没有提前决定以后每个案件由谁胜诉。"
+          },
+          "sourceIds": [
+            "agency-loper-opinion"
+          ]
+        },
+        {
+          "kind": "unknown",
+          "title": {
+            "en": "No universal outcome for all regulations",
+            "zh": "不能据此推断所有监管规则的命运"
+          },
+          "body": {
+            "en": "The opinion and the April 2025 memorandum do not provide a single outcome for every rule. This collection does not track each subsequent repeal, lawsuit or appeal.",
+            "zh": "这份判决和2025年4月备忘录，没有为每条规则给出统一结果。本页也没有逐一追踪此后的所有废规行动、诉讼和上诉。"
+          },
+          "sourceIds": [
+            "agency-loper-opinion",
+            "agency-white-house-memo"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "This topic is labeled background. Its latest selected official development is April 9, 2025; that is a coverage boundary, not a statement that the wider issue stopped developing.",
+          "zh": "本议题标为背景材料，选取的最后一项官方进展是2025年4月9日。这只是本页的收录范围，不表示整个议题此后停止发展。"
+        },
+        {
+          "en": "The media examples address different stages and use different forms: AP’s argument-stage reporting and Initium’s later analysis. Neither replaces the official opinion when explaining the holding.",
+          "zh": "两篇媒体文章关注不同阶段、采用不同写法：美联社报道口头辩论，端传媒提供后续分析。解释法院究竟裁定了什么，仍以官方判决为依据。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "agency-loper-opinion",
+          "title": {
+            "en": "Supreme Court: Loper Bright Enterprises v. Raimondo, opinion and dissent",
+            "zh": "美国最高法院：Loper Bright Enterprises诉Raimondo案判决及反对意见"
+          },
+          "url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf",
+          "publishedAt": "2024-06-28"
+        },
+        {
+          "id": "agency-white-house-memo",
+          "title": {
+            "en": "White House: Directing the Repeal of Unlawful Regulations",
+            "zh": "白宫：指示废除不合法规则的备忘录"
+          },
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/04/directing-the-repeal-of-unlawful-regulations/",
+          "publishedAt": "2025-04-09"
+        }
+      ]
+    }
+  ]
+}

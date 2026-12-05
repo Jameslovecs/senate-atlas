@@ -5,6 +5,7 @@ import { committeeId } from "../src/model.js";
 const read = async (p) => JSON.parse(await readFile(p, "utf8"));
 import { validateHearings } from "../src/hearing-model.js";
 import { validateCivics } from "../src/civics-model.js";
+import { validateDiscovery } from "../src/discovery-model.js";
 import { validateMedia, validateCabinetPortraits } from "../src/media.js";
 const baseMedia = await read("data/media.json");
 const cabinetMedia = await read("data/cabinet-portraits.json");
@@ -14,6 +15,9 @@ const [house, government, learning, events] = await Promise.all([
 validateCabinetPortraits(cabinetMedia, government.departments);
 const media = { ...baseMedia, assets: [...baseMedia.assets, ...cabinetMedia.assets], missing: [...baseMedia.missing, ...cabinetMedia.missing] };
 const hearings = await read("data/hearings.json");
+const [topics, questions, outcomes] = await Promise.all(["data/topics.json", "data/questions.json", "data/hearing-outcomes.json"].map(read));
+if (outcomes.length !== hearings.length || new Set(outcomes.map((o) => o.hearingId)).size !== hearings.length || outcomes.some((o) => !hearings.some((h) => h.id === o.hearingId))) throw Error("Expected one outcome record for each hearing");
+for (const hearing of hearings) hearing.outcome = outcomes.find((o) => o.hearingId === hearing.id);
 const photoByPerson = new Map(media.assets.filter((a) => a.kind === "portrait").map((a) => [a.personId, a]));
 for (const person of [...house.members, ...government.justices, ...government.executiveLeaders]) {
   const photo = photoByPerson.get(person.id);
@@ -108,7 +112,8 @@ for (const m of all)
   }
 const dataset = {
   meta: {
-    schemaVersion: 4,
+    schemaVersion: 5,
+    discoveryReviewed: topics.reviewedAt,
     civicsReviewed: learning.reviewedAt,
     hearingReviewed: hearings.map((h) => h.reviewedAt).sort().at(-1),
     hearingCount: hearings.length,
@@ -166,6 +171,8 @@ const dataset = {
   learning,
   events,
   media,
+  topics,
+  questions,
 };
 validateMedia(media, new Set([...all, ...house.members, ...government.justices, ...government.executiveLeaders, ...hearings.flatMap((h) => h.participants), ...government.departments.map((d) => ({ id: "cabinet-" + d.id }))].map((p) => p.id)));
 for (const asset of media.assets) {
@@ -173,6 +180,7 @@ for (const asset of media.assets) {
   if (!info.isFile() || info.size < 1000) throw Error("Missing or empty image: " + asset.id);
 }
 validateCivics(dataset);
+validateDiscovery(dataset);
 validateHearings(hearings, all, new Set(committeeMap.keys()));
 if (all.length !== 100 || new Set(all.map((m) => m.id)).size !== 100)
   throw Error(
@@ -198,6 +206,9 @@ const sourceFiles = [
   "civics.css",
   "media.js",
   "reader.css",
+  "discovery.js",
+  "discovery-model.js",
+  "discovery.css",
 ];
 const sourceContents = new Map(await Promise.all(sourceFiles.map(async (file) => [file, await readFile("src/" + file, "utf8")])));
 // GitHub Pages caches static files. Version the whole UI bundle so returning

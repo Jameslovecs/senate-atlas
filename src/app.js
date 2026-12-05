@@ -11,6 +11,8 @@ import {
 } from "./model.js";
 import { renderHearingRoom } from "./hearings.js";
 import { renderCivicView, civicLabels, civicTitle } from "./civics.js";
+import { renderDiscoveryView, discoveryTitle } from "./discovery.js";
+import { cleanFollowState, toggleFollow, markTopicRead, cleanNotebook, addNotebookQuestion, topicMarkdown, questionLimit } from "./discovery-model.js";
 import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js";
 import {
   selectHearing,
@@ -52,6 +54,11 @@ let data,
   limit = 12,
   completed = [],
   answers = {},
+  follows = { ids: [], seen: {} },
+  notebook = [],
+  questionQuery = "",
+  questionSubmitted = false,
+  printOpened = [],
   toastTimer;
 const storage = {
   read(k, f) {
@@ -64,7 +71,8 @@ const storage = {
   write(k, v) {
     try {
       localStorage.setItem("atlas:" + k, JSON.stringify(v));
-    } catch {}
+      return true;
+    } catch { return false; }
   },
 };
 lang = storage.read("lang", "en") === "zh" ? "zh" : "en";
@@ -92,8 +100,8 @@ function toast(text) {
   toastTimer = setTimeout(() => $("#toast").classList.remove("visible"), 3500);
 }
 function header() {
-  const active = view === "briefing" || view.startsWith("event/") ? "events" : /^(directory|profile\/|house\/|saved|compare)/.test(view) ? "people" : /^(justice\/|committee)/.test(view) ? "institutions" : view.split("/")[0];
-  return `<header class="site-header civic-header"><div class="header-inner"><a class="brand" href="${url("home")}" aria-label="Civic Atlas"><span class="logo-mark">Ca.</span><span>${lang === "zh" ? "美国政治指南" : "Civic Atlas"}<small>${lang === "zh" ? "CIVIC ATLAS · 人物、事件与常识" : "THE U.S. POLITICS GUIDE"}</small></span></a><nav aria-label="${lang === "zh" ? "主导航" : "Main navigation"}">${["home", "learn", "institutions", "people", "events", "search"].map((v) => `<a ${active === v ? 'aria-current="page"' : ""} href="${url(v)}">${civicLabels[lang][v]}</a>`).join("")}</nav><div class="header-tools"><button class="language-toggle" data-action="language" aria-label="${t("language")}">${icon("globe")}<span>${lang === "en" ? "中文" : "EN"}</span></button></div></div></header>`;
+  const active = (view === "briefing" || view === "events" || view.startsWith("event/") || view.startsWith("topic/")) ? "topics" : /^(directory|profile\/|house\/|saved|compare)/.test(view) ? "people" : /^(justice\/|committee)/.test(view) ? "institutions" : view.split("/")[0];
+  return `<header class="site-header civic-header"><div class="header-inner"><a class="brand" href="${url("home")}" aria-label="Civic Atlas"><span class="logo-mark">Ca.</span><span>${lang === "zh" ? "美国政治指南" : "Civic Atlas"}<small>${lang === "zh" ? "CIVIC ATLAS · 人物、事件与常识" : "THE U.S. POLITICS GUIDE"}</small></span></a><nav aria-label="${lang === "zh" ? "主导航" : "Main navigation"}">${["home", "learn", "institutions", "people", "topics", "ask"].map((v) => `<a ${active === v ? 'aria-current="page"' : ""} href="${url(v)}">${civicLabels[lang][v]}</a>`).join("")}</nav><div class="header-tools"><a class="header-search" href="${url("search")}" aria-label="${civicLabels[lang].search}">${icon("search")}</a><button class="language-toggle" data-action="language" aria-label="${t("language")}">${icon("globe")}<span>${lang === "en" ? "中文" : "EN"}</span></button></div></div></header>`;
 }
 function footer() {
   return `<footer class="site-footer"><div><a class="footer-brand" href="${url("home")}">Civic Atlas <span>美国政治指南</span></a><p>${lang === "zh" ? "弄懂美国政治的基本规则，认识新闻里的人，看懂具体事件。" : "Learn the basics, meet the people, and understand a real political event."}</p><p class="fine">${lang === "zh" ? "原 Senate Atlas。资料按标明日期保存；并非实时新闻流。" : "Formerly Senate Atlas. Sources are dated snapshots, not a live news feed."}</p></div><div class="footer-links"><a href="${url("glossary")}">${civicLabels[lang].glossary}</a><a href="${url("about")}">${civicLabels[lang].about}</a><a href="${url("photos")}">${civicLabels[lang].photos}</a><a href="${url("saved")}">${lang === "zh" ? "收藏的参议员" : "Saved senators"}</a><a href="https://github.com/Jameslovecs/senate-atlas" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/Jameslovecs/senate-atlas/issues/new" target="_blank" rel="noopener">${t("reportIssue")}</a><span class="fine">${t("noAccount")}</span></div></footer>`;
@@ -300,7 +308,16 @@ function render() {
   document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
   $(".skip-link").textContent = t("skip");
   storage.write("lang", lang);
-  let content = renderCivicView({ data, lang, view, params, completed, answers });
+  if (view.startsWith("topic/")) {
+    const topic = data.topics.topics.find((t) => t.id === view.split("/")[1]);
+    if (topic && follows.seen[topic.id] !== topic.updatedAt) {
+      follows = markTopicRead(follows, topic);
+      storage.write("topics", follows);
+    }
+  }
+  let content = renderDiscoveryView({ data, lang, view, params, follows, notebook, query: questionQuery, submitted: questionSubmitted });
+  const discovery = content !== null;
+  if (!discovery) content = renderCivicView({ data, lang, view, params, completed, answers });
   const civic = content !== null;
   if (civic) { /* Civic routes are rendered by the guide module. */ }
   else if (view === "directory" || view === "saved" || view.startsWith("committee/"))
@@ -321,7 +338,7 @@ function render() {
   updateCompareTray();
   document.title =
     (civic
-      ? civicTitle(view, data, lang) + " — "
+      ? (discovery ? discoveryTitle(view, data, lang) : civicTitle(view, data, lang)) + " — "
       : view.startsWith("profile/")
       ? (member(view.split("/")[1])?.name || t("profile")) + " — "
       : view.startsWith("committee/")
@@ -386,6 +403,14 @@ function download(text, name, type = "text/markdown;charset=utf-8") {
   setTimeout(() => URL.revokeObjectURL(href), 1000);
 }
 document.addEventListener("click", async (e) => {
+  const jump = e.target.closest("[data-section-jump]");
+  if (jump) {
+    e.preventDefault();
+    const target = document.getElementById(jump.dataset.sectionJump);
+    target?.focus({ preventScroll: true });
+    target?.scrollIntoView({ block: "start", behavior: "smooth" });
+    return;
+  }
   if (e.target.closest(".skip-link")) {
     e.preventDefault();
     $("#main")?.focus();
@@ -406,6 +431,48 @@ document.addEventListener("click", async (e) => {
     lang = lang === "en" ? "zh" : "en";
     history.replaceState(null, "", url(view, params));
     render();
+  } else if (action === "follow-topic") {
+    const topic = data.topics.topics.find((t) => t.id === id);
+    if (!topic) return;
+    follows = toggleFollow(follows, topic);
+    const persisted = storage.write("topics", follows);
+    render();
+    document.querySelector(`[data-action="follow-topic"][data-id="${id}"]`)?.focus({ preventScroll: true });
+    toast(!persisted ? (lang === "zh" ? "浏览器未能保存关注列表，刷新后可能丢失。" : "The browser could not save your list. Changes may be lost on reload.") : follows.ids.includes(id) ? (lang === "zh" ? "已加入我的关注，保存在当前浏览器。" : "Added to your reading list in this browser.") : (lang === "zh" ? "已取消关注。" : "Topic unfollowed."));
+  } else if (action === "save-question") {
+    if (!questionSubmitted || !questionQuery.trim() || questionQuery.length > questionLimit) return;
+    if (notebook.length >= 20 && !notebook.some((q) => q.text === questionQuery.trim())) {
+      toast(lang === "zh" ? "最多保存20个问题。请先在“我的关注”中下载或删除旧问题。" : "You can save up to 20 questions. Download or remove an older note in My reading list first.");
+      return;
+    }
+    const now = new Date(), today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, "0"), String(now.getDate()).padStart(2, "0")].join("-");
+    notebook = addNotebookQuestion(notebook, questionQuery, today, crypto.randomUUID());
+    const persisted = storage.write("questions", notebook);
+    toast(!persisted ? (lang === "zh" ? "浏览器未能保存问题。请在“我的关注”中下载备份。" : "The browser could not save this question. Download your notes from My reading list.") : (lang === "zh" ? "已保存。可在“我的关注”里找到；不会提交给编辑。" : "Saved in My reading list. This does not send the question to an editor."));
+  } else if (action === "remove-question") {
+    notebook = notebook.filter((q) => q.id !== id);
+    const persisted = storage.write("questions", notebook);
+    render();
+    $(".question-notebook")?.setAttribute("tabindex", "-1");
+    $(".question-notebook")?.focus({ preventScroll: true });
+    toast(!persisted ? (lang === "zh" ? "未能更新浏览器里的保存记录，刷新后该问题可能再次出现。" : "The browser could not update saved notes. This question may reappear on reload.") : (lang === "zh" ? "问题已删除。" : "Question removed."));
+  } else if (action === "open-question") {
+    const note = notebook.find((q) => q.id === id);
+    if (!note) return;
+    questionQuery = note.text;
+    questionSubmitted = true;
+    location.hash = url("ask");
+  } else if (action === "download-topic") {
+    const topic = data.topics.topics.find((t) => t.id === id);
+    if (topic) download(topicMarkdown(topic, data.topics.reviewedAt, lang), `civic-atlas-${id}-${lang}.md`);
+  } else if (action === "download-notebook") {
+    download([lang === "zh" ? "# 留待再查的问题" : "# Questions to return to", "", ...notebook.flatMap((q) => [`## ${q.savedAt}`, q.text, ""])].join("\n"), "civic-atlas-my-questions.md");
+  } else if (action === "share-answer") {
+    if (!data.questions.questions.some((q) => q.id === id)) return;
+    try {
+      await navigator.clipboard.writeText("https://jameslovecs.github.io/senate-atlas/" + url("ask", { question: id }));
+      toast(t("copied"));
+    } catch { toast(t("copyFailed")); }
   } else if (action === "save") {
     saved = toggleId(saved, id);
     storage.write("saved", saved);
@@ -494,6 +561,19 @@ function submitCivicForm(form) {
   location.hash = url(form.dataset.civicForm, values);
 }
 document.addEventListener("submit", (e) => {
+  if (e.target.matches("[data-question-form]")) {
+    e.preventDefault();
+    const values = new FormData(e.target), scope = String(values.get("scope") || "all");
+    questionQuery = String(values.get("question") || "").trim();
+    questionSubmitted = true;
+    const [kind, id] = scope.split(":");
+    const context = kind === "topic" && data.topics.topics.some((t) => t.id === id) ? { topic: id } : kind === "hearing" && data.hearings.some((h) => h.id === id) ? { hearing: id } : {};
+    history.replaceState(null, "", url("ask", context));
+    render();
+    $("#question-result")?.focus({ preventScroll: true });
+    $("#question-result")?.scrollIntoView({ block: "start", behavior: "smooth" });
+    return;
+  }
   if (!e.target.matches("[data-civic-form]")) return;
   e.preventDefault();
   submitCivicForm(e.target);
@@ -535,6 +615,7 @@ window.addEventListener("hashchange", () => {
   else if (view === "institutions" && params.department) target = document.getElementById("department-" + params.department);
   else if (view === "institutions" && params.person) target = document.getElementById("leader-" + params.person);
   else if (view === "glossary" && params.term) target = document.getElementById("term-" + params.term);
+  else if (view === "ask" && (params.question || questionSubmitted)) target = $("#question-result");
   if (target) {
     target.setAttribute("tabindex", "-1");
     target.scrollIntoView({ block: "start", behavior: "instant" });
@@ -544,9 +625,15 @@ window.addEventListener("hashchange", () => {
     $("#main")?.focus({ preventScroll: true });
   }
 });
-window.addEventListener("afterprint", () =>
-  document.body.classList.remove("printing-hearing"),
-);
+window.addEventListener("beforeprint", () => {
+  printOpened = $$(".hearing-outcome details:not([open]), .topic-article .discovery-sources:not([open])");
+  for (const details of printOpened) details.open = true;
+});
+window.addEventListener("afterprint", () => {
+  document.body.classList.remove("printing-hearing");
+  for (const details of printOpened) if (details.isConnected) details.open = false;
+  printOpened = [];
+});
 try {
   const res = await fetch("./data.json", { cache: "no-cache" });
   if (!res.ok) throw Error("data");
@@ -555,6 +642,8 @@ try {
   saved = validateStoredIds(storage.read("saved", []), known);
   compared = validateStoredIds(storage.read("compared", []), known).slice(0, 3);
   completed = learningProgress(storage.read("learning", []), data.learning.lessons);
+  follows = cleanFollowState(storage.read("topics", {}), data.topics.topics);
+  notebook = cleanNotebook(storage.read("questions", []));
   render();
 } catch (error) {
   $("#app").innerHTML =

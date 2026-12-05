@@ -6,6 +6,8 @@ Civic Atlas is a dependency-free static application. Node builds the site; the b
 
 The launch task is public-source research, filtering, comparison, and briefing export. A reviewed JSON snapshot supports those tasks without API latency, paid AI calls, user accounts, or secrets. Static files can be hosted on GitHub Pages and moved to another host without migration work.
 
+The topic and question expansion keeps this architecture. `src/discovery-model.js` implements bounded answer retrieval, follow-state validation, a local question notebook, content validation and exports. `src/discovery.js` renders topic trackers, questions and hearing outcomes; `src/discovery.css` supplies their responsive layouts. `data/questions.json`, `data/topics.json` and `data/hearing-outcomes.json` are validated at build time and included in schema version 5 of `dist/data.json`. See [DISCOVERY.md](DISCOVERY.md) for the editorial update process and deliberately limited Q&A behavior.
+
 ## Application layers
 
 - `src/model.js`: pure filtering, normalization, share-route handling, saved-ID validation, URL safety, and Markdown export.

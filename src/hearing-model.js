@@ -1,4 +1,5 @@
 import { route } from "./model.js";
+import { outcomeMarkdown } from "./discovery-model.js";
 
 export const hearingText = (value, lang = "en") =>
   value?.[lang] || value?.en || "";
@@ -47,6 +48,7 @@ export function hearingBriefMarkdown(hearing, lang = "en") {
     "",
     text(hearing.readerGuide?.whatHappened || hearing.summary),
     "",
+    ...(hearing.outcome ? [outcomeMarkdown(hearing.outcome, lang), ""] : []),
   ];
   if (hearing.readerGuide) {
     for (const [key, en, cn] of [

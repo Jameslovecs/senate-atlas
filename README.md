@@ -7,6 +7,9 @@
 
 ## What works
 
+- **Ask the guide:** type a question in English or Chinese, or pick one of 33 reviewed questions. Answers include primary sources, a review date, related reading and follow-up questions. Ambiguous searches offer choices; questions outside the library are explicitly left unanswered. Save a question for later research in a browser-only notebook.
+- **Topic trackers:** AI chip exports, stablecoin rules, and federal agencies' powers. Each combines a dated timeline, attributed positions, selected English/Chinese media coverage, and clearly labeled confirmed actions, announced dates, possible paths and unknowns. Follow topics locally, see editorial updates since your last visit, and download a sourced topic brief.
+- **Hearing results up front:** all four hearing pages now show the recorded outcome, whether a decision was made, known follow-up dates and the limits of what is verified. Results and next steps are also included in the downloadable hearing brief.
 - **30-minute starter guide:** six five-minute lessons, knowledge checks with explanations, browser-saved progress, and a downloadable full guide in English or Chinese.
 - **Three-branch explorer:** Congress, the presidency, and federal courts, with six interactive decision scenarios covering legislation, executive orders, litigation, shutdowns, appointments, and impeachment.
 - **Congress directory:** 100 senators and 439 current House members. Search names, Chinese summaries, state/territory, party, chamber, voting role, and House district. The House snapshot distinguishes 433 occupied voting seats, two vacancies, and six additional nonvoting members.
@@ -25,8 +28,10 @@ English is the default for a new browser. The language switch and `lang=zh` link
 2. Open **Three branches**, choose a branch, then choose a scenario such as a Supreme Court appointment.
 3. Open **People** and search `CA-11`, `Pelosi`, or `佩洛西`. Open the resulting House profile.
 4. Search the site for `Treasury` or `财政部` and open the department result.
-5. Open **Events**, select the Huang hearing or a historical explainer, and follow its primary sources.
-6. Switch to Chinese and share the resulting URL. No registration is required.
+5. Open **Topics & events**, follow a topic, then open **My reading list**. Reload to verify that it remains saved. **Hearings & cases** still contains all existing event briefings.
+6. Open **Ask** and try `英伟达听证会有什么结果？` or `What was the result of the NVIDIA hearing?`. Try an unrelated question to see the honest no-answer state, then save it and find it in **My reading list**.
+7. Open the NVIDIA hearing and check the results panel: December 10 is a requested preservation-confirmation deadline, not another hearing or a deadline to produce all documents.
+8. Switch to Chinese and share a topic or reviewed-answer link. No registration is required. Typed questions are not put into share URLs.
 
 ## Run locally
 
@@ -74,9 +79,13 @@ Reviewed **December 4, 2026**:
 | Government | 9 justices, President/VP, 15 departments | Official pages checked December 4, 2026 |
 | Learning | 6 lessons, 6 scenarios, 12 terms | Reviewed December 4, 2026 |
 | Events | 4 hearings; 2 historical explainers | Individual event dates displayed |
+| Questions | 33 reviewed answers in both languages | Reviewed December 4, 2026 |
+| Topic tracking | 3 topics, 6 media links, 4 hearing-outcome records | Selected developments and review dates are displayed separately |
 | Policy evidence | 12 records covering 6 senators | Original publication dates displayed |
 
 This is a reviewed snapshot, not an automatic political intelligence or live news feed. House policy positions have **not** been individually reviewed. Party affiliation, a committee assignment, and a justice's appointing president do not substitute for policy evidence. Missing coverage does not imply neutrality.
+
+The question tool is local retrieval, **not an open-ended generative AI service**. No model key, paid service, server-side question collection, automated news ingestion, cross-device synchronization or notification service is enabled. Saved questions are private browser notes; they are not editorial submissions or a promise of an answer. Future content updates require source checking and a new deployment. See [topic and Q&A maintenance](docs/DISCOVERY.md).
 
 Ten House members lack a matched full biography. Darline Graham's Senate biography remains unverified. Missing committee assignments are explicitly labeled. Historical biographies and portraits do not establish a current office.
 

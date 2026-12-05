@@ -1,0 +1,245 @@
+[
+  {
+    "hearingId": "huang-ai-exports-2026-12-03",
+    "reviewedAt": "2026-12-04",
+    "result": {
+      "en": "The concrete follow-up was a records-preservation request. Tim Scott asked NVIDIA to protect export-control and related records; the request does not establish that the company complied or that an allegation was proved.",
+      "zh": "最明确的后续行动是要求保存记录。蒂姆·斯科特要求英伟达保留出口管制等相关材料；这封信本身不能证明公司已经照办，也不代表有关指控已被证实。"
+    },
+    "decisionStatus": {
+      "en": "The published hearing record and letter show an oversight inquiry, not a final legal ruling or an adopted export rule.",
+      "zh": "已公布的听证资料和信函体现的是监督调查，并非最终法律裁决，也没有通过新的出口规定。"
+    },
+    "followUpStatus": {
+      "en": "Scott requested written confirmation by December 10 that NVIDIA had issued a preservation directive. A date for another hearing was not verified in the sources checked on December 4.",
+      "zh": "斯科特要求英伟达在12月10日前书面确认已发出记录保存指令。12月4日核查的来源中，尚未确认下一次相关听证会的日期。"
+    },
+    "nextSteps": [
+      {
+        "kind": "scheduled",
+        "title": {"en": "December 10: requested preservation confirmation", "zh": "12月10日：按要求确认已采取保存措施"},
+        "body": {
+          "en": "The signed letter asks NVIDIA to confirm in writing that it issued a company-wide preservation hold and suspended routine deletion. This is a requested confirmation deadline, not a deadline to deliver all underlying records or an announced hearing.",
+          "zh": "签署信函要求英伟达书面确认，已在全公司范围下达记录保存指令并停止例行删除。这个期限针对保存措施的确认，不是交出全部原始材料的期限，也不是下一场听证会日期。"
+        },
+        "date": "2026-12-10",
+        "sourceIds": ["preservation-letter"]
+      },
+      {
+        "kind": "possible",
+        "title": {"en": "If questions remain: documents or more testimony", "zh": "如果疑问未解：可能继续索取材料或听取证词"},
+        "body": {
+          "en": "Editorial assessment: if responses or later evidence leave gaps, senators could seek document production or further testimony. These are possible oversight routes; the preservation letter does not announce either step.",
+          "zh": "编辑判断：如果回复或后续证据仍有缺口，参议员可能要求提交文件，或继续听取证词。这些是可能的监督路径，保存记录的信函并未宣布上述安排。"
+        },
+        "sourceIds": ["preservation-letter", "committee-functions"]
+      },
+      {
+        "kind": "unknown",
+        "title": {"en": "Next hearing: no verified date", "zh": "下一次听证会：尚无已核实日期"},
+        "body": {
+          "en": "The December 4 check of the hearing page, Scott's release and letter, and the Banking Committee calendar did not identify an announced continuation. This finding is limited to those published sources.",
+          "zh": "12月4日核查了本场听证页面、斯科特的新闻稿及信函、银行委员会听证日程，未找到已宣布的续场安排。这一结论仅限于上述公开来源。"
+        },
+        "sourceIds": ["hearing", "preservation-release", "preservation-letter", "banking-calendar"]
+      }
+    ],
+    "sources": [
+      {"id": "hearing", "title": {"en": "Banking Committee: December 3 export-control hearing", "zh": "银行委员会：12月3日出口管制听证会"}, "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls", "publishedAt": "2026-12-03"},
+      {"id": "preservation-letter", "title": {"en": "Scott's signed NVIDIA preservation letter, pages 1–2", "zh": "斯科特签署的英伟达记录保存信函，第1至2页"}, "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf", "publishedAt": "2026-12-03"},
+      {"id": "preservation-release", "title": {"en": "Scott announces the records-preservation request", "zh": "斯科特公布记录保存要求"}, "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/", "publishedAt": "2026-12-03"},
+      {"id": "banking-calendar", "title": {"en": "Banking Committee hearing calendar, checked December 4", "zh": "银行委员会听证日程，12月4日核查"}, "url": "https://www.banking.senate.gov/hearings"},
+      {"id": "committee-functions", "title": {"en": "U.S. Senate: committee oversight and investigative functions", "zh": "美国参议院：委员会的监督和调查职能"}, "url": "https://www.senate.gov/about/origins-foundations/committee-system/committee-functions.htm"}
+    ]
+  },
+  {
+    "hearingId": "banking-prudential-oversight-2026-02-26",
+    "reviewedAt": "2026-12-04",
+    "result": {
+      "en": "Four regulators put their supervision and reform plans on record. A later related agency decision was the Federal Reserve's September 30 adoption of changes to stress-test transparency and capital-buffer calculations.",
+      "zh": "四家监管机构公开说明了监管和改革计划。此后，一个相关的正式政策进展是：美联储在9月30日通过了压力测试透明度和资本缓冲计算方面的调整。"
+    },
+    "decisionStatus": {
+      "en": "The February 26 hearing page reports testimony, not a committee vote adopting those reforms. The September rules were separate Federal Reserve decisions.",
+      "zh": "2月26日听证页面公布的是证词，没有记载委员会表决通过这些改革。9月的规则由美联储另行作出决定。"
+    },
+    "followUpStatus": {
+      "en": "Bowman reported the finalized stress-test changes to House Financial Services on December 1. Other capital reforms remained prospective in that testimony; no future Senate continuation date was verified.",
+      "zh": "鲍曼在12月1日向众议院金融服务委员会汇报了已通过的压力测试调整。她在该次证词中仍将其他资本改革列为后续事项；尚未核实参议院下一场相关听证会的日期。"
+    },
+    "nextSteps": [
+      {
+        "kind": "confirmed",
+        "title": {"en": "Rules finalized; implementation has several stages", "zh": "规则已通过，分阶段实施"},
+        "body": {
+          "en": "On September 30 the Fed finalized annual public input on stress-test scenarios and material model changes. The release identifies models for the 2027 test and says averaging two annual test results for capital buffers begins in 2028.",
+          "zh": "美联储9月30日通过规则，要求每年就压力测试情景和重大模型变化征求公众意见。公告明确了2027年测试采用的模型，并表示从2028年起以两次年度测试结果的平均值计算相关资本缓冲。"
+        },
+        "date": "2026-09-30",
+        "sourceIds": ["stress-test-final-rules"]
+      },
+      {
+        "kind": "confirmed",
+        "title": {"en": "Related House oversight already took place", "zh": "相关众议院监督听证已经举行"},
+        "body": {
+          "en": "Bowman's December 1 testimony updated House Financial Services on stress testing and supervision. It is a later House appearance, not the next scheduled session of this Senate hearing.",
+          "zh": "鲍曼12月1日的证词向众议院金融服务委员会更新了压力测试和监管工作。这是后来举行的众议院听证，并不是本场参议院听证会的下一场日程。"
+        },
+        "date": "2026-12-01",
+        "sourceIds": ["bowman-december"]
+      },
+      {
+        "kind": "possible",
+        "title": {"en": "Watch for final capital-rule texts", "zh": "关注资本规则最终文本"},
+        "body": {
+          "en": "Bowman said on December 1 that she expected Basel III and global-systemic-bank surcharge reforms to be finalized shortly. Editorial assessment: if issued, the final text and effective dates—not this expectation—will show what banks must change. No specific publication date was given.",
+          "zh": "鲍曼12月1日表示，预计巴塞尔III和全球系统重要性银行附加资本改革将很快定稿。编辑判断：如果正式发布，应以最终文本及生效日期判断银行需要调整什么，不能把这项预期当作已落地规定。证词未给出具体发布日期。"
+        },
+        "sourceIds": ["bowman-december"]
+      },
+      {
+        "kind": "unknown",
+        "title": {"en": "Next Senate hearing: no verified date", "zh": "下一场参议院听证：尚无已核实日期"},
+        "body": {
+          "en": "The hearing page, Banking Committee calendar and cited Fed updates checked on December 4 did not identify an announced future continuation of this Senate session. That does not rule out other or later oversight hearings.",
+          "zh": "12月4日核查的本场听证页面、银行委员会日程和所列美联储更新，没有确认这场参议院听证会的后续日期。这不排除其他监督听证，或日后另行公布安排。"
+        },
+        "sourceIds": ["hearing", "banking-calendar", "bowman-december"]
+      }
+    ],
+    "sources": [
+      {"id": "hearing", "title": {"en": "Banking Committee: February 26 prudential-regulator hearing", "zh": "银行委员会：2月26日审慎监管机构听证会"}, "url": "https://www.banking.senate.gov/hearings/02/19/2026/update-from-the-prudential-regulators-rightsizing-regulation-to-promote-american-opportunity", "publishedAt": "2026-02-26"},
+      {"id": "bowman-february", "title": {"en": "Bowman's February 26 supervision and regulation testimony", "zh": "鲍曼2月26日关于监督与监管的证词"}, "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20260226a.htm", "publishedAt": "2026-02-26"},
+      {"id": "stress-test-final-rules", "title": {"en": "Fed finalizes stress-test and capital-buffer changes", "zh": "美联储通过压力测试与资本缓冲调整"}, "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm", "publishedAt": "2026-09-30"},
+      {"id": "bowman-december", "title": {"en": "Bowman's December 1 testimony to House Financial Services", "zh": "鲍曼12月1日向众议院金融服务委员会作证"}, "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm", "publishedAt": "2026-12-01"},
+      {"id": "banking-calendar", "title": {"en": "Banking Committee hearing calendar, checked December 4", "zh": "银行委员会听证日程，12月4日核查"}, "url": "https://www.banking.senate.gov/hearings"}
+    ]
+  },
+  {
+    "hearingId": "commerce-ai-race-2025-05-08",
+    "reviewedAt": "2026-12-04",
+    "result": {
+      "en": "Technology executives presented proposals on AI computing, infrastructure and innovation. A concrete later policy step was Cruz's introduction of the SANDBOX Act on September 10, 2025; the May hearing itself did not enact it.",
+      "zh": "科技企业负责人就AI算力、基础设施和创新提出了建议。此后一个明确的政策行动是：克鲁兹在2025年9月10日提出《SANDBOX法案》。5月的听证会本身并没有把它变成法律。"
+    },
+    "decisionStatus": {
+      "en": "The hearing record shows testimony rather than a legislative vote. The cited S.2750 record verifies introduction and referral to Commerce; it is not evidence of enactment or a complete current bill-status history.",
+      "zh": "听证资料记录的是作证，而非立法表决。所引S.2750文本能够确认法案已提出并交商务委员会审议，但不能据此认定已经成为法律，也不能据此判断其完整的最新进度。"
+    },
+    "followUpStatus": {
+      "en": "A related AI Action Plan hearing was held on September 10, 2025. It has already happened. A future continuation of the May hearing was not verified in the official sources checked on December 4, 2026.",
+      "zh": "相关的AI行动计划听证会已于2025年9月10日举行，这不是未来日程。2026年12月4日核查的官方来源中，尚未确认5月这场听证会下一次续场的安排。"
+    },
+    "nextSteps": [
+      {
+        "kind": "confirmed",
+        "title": {"en": "SANDBOX proposal introduced after the hearing", "zh": "听证之后提出了SANDBOX法案"},
+        "body": {
+          "en": "Cruz introduced S.2750 on September 10, 2025. Its proposed process would let AI developers seek modifications or waivers of federal rules through agency review coordinated by OSTP. The introduced text records referral to Commerce.",
+          "zh": "克鲁兹在2025年9月10日提出S.2750。草案拟让AI开发者申请调整或豁免部分联邦规定，由白宫科技政策办公室协调相关机构审查。提出时的正式文本记载了交商务委员会审议的程序。"
+        },
+        "date": "2025-09-10",
+        "sourceIds": ["sandbox-announcement", "sandbox-introduced-text"]
+      },
+      {
+        "kind": "confirmed",
+        "title": {"en": "Related AI Action Plan hearing already held", "zh": "相关AI行动计划听证已经举行"},
+        "body": {
+          "en": "The Commerce subcommittee examined America's AI Action Plan on September 10, 2025, with OSTP Director Michael Kratsios. This is a verified later hearing on related policy, not an announced future session with the May witnesses.",
+          "zh": "商务委员会下属小组在2025年9月10日就美国AI行动计划举行听证，白宫科技政策办公室主任迈克尔·克拉齐奥斯出席。这是已核实的后续相关听证，并非已安排5月那批证人再次出席。"
+        },
+        "date": "2025-09-10",
+        "sourceIds": ["ai-action-plan-hearing"]
+      },
+      {
+        "kind": "possible",
+        "title": {"en": "If Congress pursues legislation: watch for votes", "zh": "如果继续立法：关注审议和表决"},
+        "body": {
+          "en": "Editorial assessment: a committee markup and votes are meaningful milestones to watch if lawmakers advance this approach. A hearing or bill introduction alone does not guarantee those steps, and no date for them is asserted here.",
+          "zh": "编辑判断：如果议员继续推动这一路径，委员会逐条审议和表决将是值得关注的实质节点。举行听证或提出法案，并不保证一定进入这些步骤；这里不推测具体日期。"
+        },
+        "sourceIds": ["sandbox-introduced-text", "committee-functions"]
+      },
+      {
+        "kind": "unknown",
+        "title": {"en": "Next hearing: no verified future continuation", "zh": "下一次听证：尚未核实未来续场安排"},
+        "body": {
+          "en": "The December 4, 2026 review covered the original hearing, the cited follow-up releases, the current Commerce meetings archive and focused official-site searches. It did not verify an announced future continuation of this hearing; the archive check was not exhaustive.",
+          "zh": "2026年12月4日核查了原听证页面、所列后续新闻稿、商务委员会当前会议列表，并检索了官网相关内容；未核实到这场听证会已宣布的未来续场。此次核查没有穷尽全部历史页面。"
+        },
+        "sourceIds": ["hearing", "ai-action-plan-hearing", "sandbox-announcement", "commerce-calendar"]
+      }
+    ],
+    "sources": [
+      {"id": "hearing", "title": {"en": "Commerce Committee: May 8 Winning the AI Race hearing", "zh": "商务委员会：5月8日“赢得AI竞赛”听证会"}, "url": "https://www.commerce.senate.gov/meetings/winning-the-ai-race-strengthening-u-s-capabilities-in-computing-and-innovation/", "publishedAt": "2025-05-08"},
+      {"id": "sandbox-announcement", "title": {"en": "Cruz introduces an AI framework and the SANDBOX Act", "zh": "克鲁兹提出AI政策框架与SANDBOX法案"}, "url": "https://www.commerce.senate.gov/press/rep/release/sen-cruz-unveils-ai-policy-framework-to-strengthen-american-ai-leadership/", "publishedAt": "2025-09-10"},
+      {"id": "sandbox-introduced-text", "title": {"en": "GovInfo: S.2750 as introduced, September 10, 2025", "zh": "GovInfo：S.2750于2025年9月10日提出时的文本"}, "url": "https://www.govinfo.gov/content/pkg/BILLS-119s2750is/html/BILLS-119s2750is.htm", "publishedAt": "2025-09-10"},
+      {"id": "ai-action-plan-hearing", "title": {"en": "Commerce Committee: September 10 AI Action Plan hearing remarks", "zh": "商务委员会：9月10日AI行动计划听证致辞"}, "url": "https://www.commerce.senate.gov/press/rep/release/sen-cruz-ai-policy-should-harness-the-power-of-american-ingenuity/", "publishedAt": "2025-09-10"},
+      {"id": "commerce-calendar", "title": {"en": "Commerce Committee meetings archive, checked December 4", "zh": "商务委员会会议列表，12月4日核查"}, "url": "https://www.commerce.senate.gov/meetings/"},
+      {"id": "committee-functions", "title": {"en": "U.S. Senate: hearings, markups and committee functions", "zh": "美国参议院：听证、逐条审议与委员会职能"}, "url": "https://www.senate.gov/about/origins-foundations/committee-system/committee-functions.htm"}
+    ]
+  },
+  {
+    "hearingId": "banking-digital-assets-2025-02-26",
+    "reviewedAt": "2026-12-04",
+    "result": {
+      "en": "The hearing gathered views on digital-asset legislation. A separate later legislative process produced the GENIUS Act, enacted July 18, 2025, for payment stablecoins. That is a real policy outcome, not a law passed at the February hearing or a complete settlement of crypto regulation.",
+      "zh": "本场听证征集了数字资产立法意见。经此后另行进行的立法程序，《GENIUS法案》于2025年7月18日成为法律，针对支付稳定币建立制度。这是实质政策进展，但不是2月听证会当场通过法律，也不代表全部加密资产监管问题已经解决。"
+    },
+    "decisionStatus": {
+      "en": "The hearing was evidence-gathering. The later stablecoin law is enacted; the Fed's September 2026 implementing texts cited here are proposals, with a November 30 comment deadline.",
+      "zh": "听证会本身用于听取意见。后来的稳定币法律已经制定；这里引用的美联储2026年9月实施文本仍属于规则提案，其意见征集截止日为11月30日。"
+    },
+    "followUpStatus": {
+      "en": "Attention has moved to implementation. The reviewed Fed rulemaking's public-comment deadline had passed by December 4; the sources checked did not establish a final-rule publication date or a next committee hearing date.",
+      "zh": "关注点已转向实施细则。到12月4日，本次核查的美联储规则提案已过公开征求意见期限；所查来源尚未确认其最终规则发布日期或委员会下一场相关听证会日期。"
+    },
+    "nextSteps": [
+      {
+        "kind": "confirmed",
+        "title": {"en": "Stablecoin law enacted after the hearing", "zh": "听证之后，稳定币法律已制定"},
+        "body": {
+          "en": "The GENIUS Act became Public Law 119-27 on July 18, 2025. Its subject is payment stablecoins; this milestone should not be read as approval of every digital-asset proposal discussed at the hearing.",
+          "zh": "《GENIUS法案》于2025年7月18日成为第119-27号公法，主题是支付稳定币。不能把这一进展理解为听证会上讨论的所有数字资产建议都已获批准。"
+        },
+        "date": "2025-07-18",
+        "sourceIds": ["genius-law", "hearing"]
+      },
+      {
+        "kind": "confirmed",
+        "title": {"en": "Fed proposal's comment deadline has passed", "zh": "美联储提案的征求意见期限已过"},
+        "body": {
+          "en": "The Fed issued proposed stablecoin rules on September 24, 2026. Its R-1899 docket lists November 30 as the closing date for comments. This is a completed comment-period milestone, not an invitation to submit within an open window.",
+          "zh": "美联储于2026年9月24日发布稳定币规则提案。R-1899案卷列出的意见截止日是11月30日。这个征求意见阶段的期限已经过去，不应再把它当作仍在开放的提交窗口。"
+        },
+        "date": "2026-11-30",
+        "sourceIds": ["fed-stablecoin-proposals", "fed-comment-docket"]
+      },
+      {
+        "kind": "possible",
+        "title": {"en": "If the Fed finalizes its proposal: check the final obligations", "zh": "如果美联储完成定稿：核对最终义务"},
+        "body": {
+          "en": "Editorial assessment: a final rule would be the next substantive document to check for reserve, capital and risk-management requirements affecting Fed-supervised issuers. The proposal is the basis for that watch point, not proof that a final rule has been issued.",
+          "zh": "编辑判断：若最终规则发布，应重点核对其对美联储监管的发行人提出的储备、资本和风险管理要求。现有提案说明了为什么要关注这些问题，不能证明最终规则已经发布。"
+        },
+        "sourceIds": ["fed-stablecoin-proposals", "fed-comment-docket"]
+      },
+      {
+        "kind": "unknown",
+        "title": {"en": "Next hearing: no verified future date", "zh": "下一场听证：尚无已核实的未来日期"},
+        "body": {
+          "en": "The December 4 check of the original hearing page, Banking Committee calendar and cited implementation sources did not verify an announced future continuation. Agency rulemaking deadlines are not committee hearing dates.",
+          "zh": "12月4日核查的原听证页面、银行委员会日程及所列实施资料中，尚未确认已宣布的未来续场。监管机构制定规则的期限，不等于委员会听证会日期。"
+        },
+        "sourceIds": ["hearing", "banking-calendar", "fed-comment-docket"]
+      }
+    ],
+    "sources": [
+      {"id": "hearing", "title": {"en": "Banking Committee: February 26 digital-assets hearing", "zh": "银行委员会：2月26日数字资产听证会"}, "url": "https://www.banking.senate.gov/hearings/exploring-bipartisan-legislative-frameworks-for-digital-assets", "publishedAt": "2025-02-26"},
+      {"id": "genius-law", "title": {"en": "GovInfo: GENIUS Act, Public Law 119-27", "zh": "GovInfo：《GENIUS法案》，第119-27号公法"}, "url": "https://www.govinfo.gov/app/details/PLAW-119publ27", "publishedAt": "2025-07-18"},
+      {"id": "fed-stablecoin-proposals", "title": {"en": "Fed proposes rules for supervised payment-stablecoin issuers", "zh": "美联储就其监管的支付稳定币发行人提出规则"}, "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm", "publishedAt": "2026-09-24"},
+      {"id": "fed-comment-docket", "title": {"en": "Fed R-1899 proposal docket: comments closed November 30", "zh": "美联储R-1899提案案卷：11月30日截止征求意见"}, "url": "https://www.federalreserve.gov/apps/forms/proposals/FR-2026-0033-01"},
+      {"id": "banking-calendar", "title": {"en": "Banking Committee hearing calendar, checked December 4", "zh": "银行委员会听证日程，12月4日核查"}, "url": "https://www.banking.senate.gov/hearings"}
+    ]
+  }
+]
