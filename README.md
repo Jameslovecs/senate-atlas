@@ -7,6 +7,8 @@
 
 ## What works
 
+- **Private traffic dashboard:** the owner can see page-view totals, daily trends, popular pages, language breakdowns and CSV exports after ChatGPT sign-in. Counts begin when analytics is enabled; they are not unique visitors. The public guide shows no counter. See [analytics setup and privacy](docs/ANALYTICS.md).
+
 - **Ask the guide:** type a question in English or Chinese, or pick one of 33 reviewed questions. Answers include primary sources, a review date, related reading and follow-up questions. Ambiguous searches offer choices; questions outside the library are explicitly left unanswered. Save a question for later research in a browser-only notebook.
 - **Topic trackers:** AI chip exports, stablecoin rules, and federal agencies' powers. Each combines a dated timeline, attributed positions, selected English/Chinese media coverage, and clearly labeled confirmed actions, announced dates, possible paths and unknowns. Follow topics locally, see editorial updates since your last visit, and download a sourced topic brief.
 - **Hearing results up front:** all four hearing pages now show the recorded outcome, whether a decision was made, known follow-up dates and the limits of what is verified. Results and next steps are also included in the downloadable hearing brief.
@@ -36,7 +38,7 @@ English is the default for a new browser. The language switch and `lang=zh` link
 
 ## Run locally
 
-Requirements: **Node.js 22 or newer**. There are no npm dependencies to install.
+Requirements: **Node.js 22.13 or newer**. The guide and ordinary build need no npm dependencies. Optional development dependencies generate database migrations.
 
 ```sh
 git clone https://github.com/Jameslovecs/senate-atlas.git
@@ -66,7 +68,7 @@ To deploy a fork:
 3. Update canonical links, issue links, and export attribution for your owner/repository. Search `Jameslovecs`, `jameslovecs`, and `senate-atlas` in `src/`, `public/`, and docs.
 4. Push to `main` or run **Test and deploy** in Actions.
 
-No personal access token or repository secret is required. Workflow actions are pinned to commit SHAs. The site also works on any static host by uploading `dist/`. The optional `.openai/hosting.json` records the original Sites mirror's project identifier; it is not a credential.
+No personal access token or repository secret is required. Workflow actions are pinned to commit SHAs. The site also works on any static host by uploading `dist/`. `.openai/hosting.json` configures the existing Sites Worker and its D1 analytics database. The public guide remains on GitHub Pages. Analytics setup and its owner-only dashboard are described in [ANALYTICS.md](docs/ANALYTICS.md).
 
 ## Coverage and maintenance
 
@@ -122,7 +124,7 @@ See [architecture](docs/ARCHITECTURE.md), [deployment](docs/DEPLOYMENT.md), [hea
 
 ## Privacy and cost
 
-No account, advertising, analytics script, external AI call, backend database, or paid service is required. Language, learning progress, saved senators, and comparisons stay in browser local storage. Hosting providers may retain ordinary request logs. The site holds no X credentials and never publishes automatically; its sharing control opens an editable X composer.
+Readers need no account or paid service. A small local script sends aggregate page-view events to the project’s existing Sites backend; only the owner can read the statistics. No advertising, external AI call, visitor fingerprint or persistent visitor identifier is used. Language, learning progress, saved senators, and comparisons stay in browser local storage. The counter omits IP addresses, search text and typed questions; hosting providers may retain ordinary request logs. Readers can disable counting on Sources & method. The site holds no X credentials and never publishes automatically; its sharing control opens an editable X composer.
 
 No paid services were enabled. A purchased domain is optional.
 

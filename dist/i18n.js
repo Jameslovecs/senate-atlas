@@ -175,9 +175,9 @@ export const messages = {
     dataDownload: "Download source dataset",
     openSource: "Source code on GitHub",
     reportIssue: "Report a correction",
-    privacyTitle: "No account. No tracking scripts.",
+    privacyTitle: "No account. Aggregate page counts.",
     privacyBody:
-      "Favorites, compare selections, and language preferences are stored in your browser. The hosting provider may retain standard access logs.",
+      "Favorites, compare selections, and language preferences are stored in your browser. Aggregate page-view counts are visible only to the owner. Search text and typed questions are not sent to the counter. Hosting providers may retain standard access logs.",
     glossaryTitle: "A little congressional context",
     footer:
       "An independent public-information project. Not affiliated with the U.S. Senate.",
@@ -374,9 +374,9 @@ export const messages = {
     dataDownload: "下载来源数据",
     openSource: "GitHub 源代码",
     reportIssue: "报告资料问题",
-    privacyTitle: "无需注册，不含追踪脚本。",
+    privacyTitle: "无需注册，仅汇总浏览次数。",
     privacyBody:
-      "收藏、对比选择和语言偏好保存在浏览器中。托管服务商可能保留常规访问日志。",
+      "收藏、对比选择和语言偏好保存在浏览器中。浏览量按页面汇总，仅站长可见；不向计数器发送搜索词或提问内容。托管服务商可能保留常规访问日志。",
     glossaryTitle: "一点国会背景知识",
     footer: "独立公共信息项目，与美国参议院无隶属关系。",
     builtFor: "为好奇的观众、研究者与听证会参与者而建。",

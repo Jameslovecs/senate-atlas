@@ -18,6 +18,9 @@ for (const file of [
   "state-map.js",
   "state-map-model.js",
   "state-map.css",
+  "analytics.js",
+  "server/index.js",
+  ".openai/hosting.json",
   "i18n.js",
   "style.css",
   "favicon.svg",
@@ -27,7 +30,14 @@ for (const file of [
   await access("dist/" + file);
 assert.match(html, /type="module"/);
 assert.match(html, /Content-Security-Policy/);
-assert.doesNotMatch(html, /https?:\/\/.*(?:analytics|googletagmanager)/);
+assert.doesNotMatch(html, /googletagmanager|google-analytics|plausible\.io/);
+assert.match(html, /connect-src 'self' https:\/\/senate-context-ranran\.jamesbonds520\.chatgpt\.site;/);
+const hosting = JSON.parse(await readFile(".openai/hosting.json", "utf8"));
+assert.equal(hosting.d1, "DB");
+assert.equal(hosting.static, undefined);
+const worker = await readFile("dist/server/index.js", "utf8");
+assert.doesNotMatch(worker, /\/\* build:(?:pages|assets) \*\//);
+assert.doesNotMatch(worker, /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/i);
 for (const m of data.members) {
   if (m.photo) {
     const info = await stat("dist/" + m.photo);

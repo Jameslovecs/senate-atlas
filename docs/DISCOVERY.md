@@ -39,7 +39,7 @@ Do not use a party affiliation to invent a policy stance. Do not interpret a doc
 
 `atlas:topics` stores known followed topic IDs and last-read update dates. `atlas:questions` stores up to 20 explicitly saved questions, each at most 500 characters. State is validated when loaded; duplicates and invalid records are discarded. Unsaved questions live only in page memory. The notebook supports revisit, deletion and a local Markdown download.
 
-These lists do not sync, send notifications or submit questions to editors. Clearing browser storage clears the lists. The UI reports storage-write failures. No cookies, analytics, external model calls or secrets are added. The only normal data request is for the site's public `data.json`; clicking an external source opens that publisher's website.
+These lists do not sync, send notifications or submit questions to editors. Clearing browser storage clears the lists. The UI reports storage-write failures. No visitor cookies, external model calls or secrets are added. The guide requests its public `data.json`; the later analytics feature also sends aggregate page-view events to the existing Sites backend. Those events never include typed questions, search text or saved interests. Clicking an external source opens that publisher’s website. See [ANALYTICS.md](ANALYTICS.md).
 
 ## Tests
 

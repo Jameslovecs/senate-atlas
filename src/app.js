@@ -12,6 +12,7 @@ import {
 import { renderHearingRoom } from "./hearings.js";
 import { renderCivicView, civicLabels, civicTitle } from "./civics.js";
 import { stateMapRoute, mapStateLabel } from "./state-map-model.js";
+import { trackPageView, analyticsDisabled, ANALYTICS_OPTOUT } from "./analytics.js";
 import { renderDiscoveryView, discoveryTitle } from "./discovery.js";
 import { cleanFollowState, toggleFollow, markTopicRead, cleanNotebook, addNotebookQuestion, topicMarkdown, questionLimit } from "./discovery-model.js";
 import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js";
@@ -350,6 +351,14 @@ function render() {
             ? (localized(selectHearing(data.hearings, params)?.shortTitle) ||
                 t("briefing")) + " — "
             : t(view) + " — ") + "Civic Atlas";
+  trackPageView(view, params, lang);
+  const optout = $("#analytics-optout");
+  if (optout) {
+    let disabled = false;
+    try { disabled = analyticsDisabled(window.localStorage, navigator); } catch {}
+    optout.textContent = lang === "zh" ? (disabled ? "当前浏览器不参与计数" : "停止计数当前浏览器的访问") : (disabled ? "This browser is excluded" : "Exclude this browser from counting");
+    optout.disabled = disabled;
+  }
 }
 function updateFilters() {
   params = {
@@ -404,6 +413,11 @@ function download(text, name, type = "text/markdown;charset=utf-8") {
   setTimeout(() => URL.revokeObjectURL(href), 1000);
 }
 document.addEventListener("click", async (e) => {
+  if (e.target.closest("#analytics-optout")) {
+    try { localStorage.setItem(ANALYTICS_OPTOUT, "1"); render(); toast(lang === "zh" ? "以后在当前浏览器的访问不再计数。" : "Future visits from this browser are excluded."); }
+    catch { toast(lang === "zh" ? "浏览器不允许保存设置。可启用浏览器的请勿跟踪功能。" : "The browser could not save this setting. You can enable Do Not Track instead."); }
+    return;
+  }
   const mapLink = e.target.closest("a[data-map-state], a.state-shortcut");
   if (mapLink && mapLink.getAttribute("href") === location.hash) {
     e.preventDefault();

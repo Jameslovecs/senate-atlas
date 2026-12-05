@@ -1,6 +1,6 @@
-import { civicStates, territories, regionName } from "./civics-model.js?v=1a34205f9a9a";
-import { stateDelegation, stateMapRoute, mapStateLabel, smallMapStates } from "./state-map-model.js?v=1a34205f9a9a";
-import { route, safeUrl } from "./model.js?v=1a34205f9a9a";
+import { civicStates, territories, regionName } from "./civics-model.js?v=2cba48fd759a";
+import { stateDelegation, stateMapRoute, mapStateLabel, smallMapStates } from "./state-map-model.js?v=2cba48fd759a";
+import { route, safeUrl } from "./model.js?v=2cba48fd759a";
 
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 export function statePicker(lang, selected = "", compact = false) {

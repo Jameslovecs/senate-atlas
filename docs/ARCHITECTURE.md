@@ -1,6 +1,6 @@
 # Architecture
 
-Civic Atlas is a dependency-free static application. Node builds the site; the browser runs native JavaScript modules. There is no server-side application or database.
+Civic Atlas serves its guide as a static application. Node builds the site; the browser runs native JavaScript modules. The public guide remains static. A separate Worker on the existing Sites origin records aggregate page views in D1 and serves an owner-only dashboard.
 
 ## Why static
 
@@ -56,7 +56,7 @@ Browser local storage contains language, bookmarked senator IDs, comparison IDs,
 
 ## Security controls
 
-All data rendered as HTML is escaped. External links are restricted to HTTP(S) and use `noopener noreferrer`. Hearing sources and relationships are validated at build time; every substantive item must resolve to official HTTPS sources. X sharing opens an encoded, editable intent URL and does not automatically publish. A Content Security Policy restricts scripts, connections, and assets to the same origin; no inline scripts or external analytics are used.
+All data rendered as HTML is escaped. External links are restricted to HTTP(S) and use `noopener noreferrer`. Hearing sources and relationships are validated at build time; every substantive item must resolve to official HTTPS sources. X sharing opens an encoded, editable intent URL and does not automatically publish. A Content Security Policy restricts scripts and assets to the same origin. Connections additionally allow only the existing Sites origin for aggregate page counts. No external analytics vendor or inline script is used. The dashboard authorizes every response through the platform-verified owner identity. See [ANALYTICS.md](ANALYTICS.md).
 
 The repository needs no secrets. `.env`, private-key patterns, local dependency folders, and raw/candidate datasets are ignored. GitHub Actions uses the built-in ephemeral token with scoped job permissions. Third-party workflow actions are pinned to commit SHAs.
 

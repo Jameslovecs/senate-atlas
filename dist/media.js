@@ -1,4 +1,4 @@
-import { safeUrl } from "./model.js?v=1a34205f9a9a";
+import { safeUrl } from "./model.js?v=2cba48fd759a";
 
 const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const local = (value, lang) => value?.[lang] || value?.en || "";

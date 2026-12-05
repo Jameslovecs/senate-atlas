@@ -7,6 +7,7 @@ import { validateHearings } from "../src/hearing-model.js";
 import { validateCivics } from "../src/civics-model.js";
 import { validateDiscovery } from "../src/discovery-model.js";
 import { validateStateMap } from "../src/state-map-model.js";
+import { buildAnalytics } from "./build-analytics.mjs";
 import { validateMedia, validateCabinetPortraits } from "../src/media.js";
 const baseMedia = await read("data/media.json");
 const cabinetMedia = await read("data/cabinet-portraits.json");
@@ -216,6 +217,7 @@ const sourceFiles = [
   "state-map.js",
   "state-map-model.js",
   "state-map.css",
+  "analytics.js",
 ];
 const sourceContents = new Map(await Promise.all(sourceFiles.map(async (file) => [file, await readFile("src/" + file, "utf8")])));
 // GitHub Pages caches static files. Version the whole UI bundle so returning
@@ -232,6 +234,7 @@ for (const [file, source] of sourceContents) {
 await writeFile("dist/data.json", JSON.stringify(dataset));
 await writeFile("dist/.nojekyll", "");
 await cp("dist/index.html", "dist/404.html");
+await buildAnalytics(dataset);
 console.log(
   `Built ${all.length} profiles, ${dataset.meta.biographyCount} biographies, ${policies.length} policy records, ${hearings.length} hearing briefings. No API keys or runtime dependencies.`,
 );

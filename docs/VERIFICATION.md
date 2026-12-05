@@ -1,5 +1,13 @@
 # Product verification
 
+## Private analytics — December 4, 2026
+
+- All 51 automated tests pass. New tests cover private-field stripping, page/reload counting, duplicate suppression, privacy signals, opt-out, hidden tabs and excluded local previews.
+- SQLite integration tests apply the generated migration and exercise the production queries: atomic receipt deduplication, daily UTC aggregation, historical totals and receipt expiry.
+- Every read endpoint and dashboard asset rejects anonymous or non-owner identities. Missing owner configuration fails closed. Public collection accepts only configured origins, small valid payloads and published page IDs.
+- Local browser: verified 7/30/90-day filters, both languages, phone layout at 390 × 844, and daily CSV export with seven data rows. Synthetic preview data is clearly labeled and never sent to production.
+- Browser opt-out remained active after reload, and the public guide still rendered correctly. No browser errors or horizontal overflow occurred in the checked flows.
+
 ## U.S. map and state delegations — December 4, 2026
 
 - All 45 tests pass. New checks cover every state in both languages, two senators per state, numeric House district order across pages, explicit vacancies, D.C./territory voting roles, and safe map geometry with pinned source provenance.
