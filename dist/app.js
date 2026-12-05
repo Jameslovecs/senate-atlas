@@ -1,4 +1,4 @@
-import { messages, partyKey, glossary } from "./i18n.js?v=09cdcb9c11d0";
+import { messages, partyKey, glossary } from "./i18n.js?v=1a34205f9a9a";
 import {
   committeeId,
   filterMembers,
@@ -8,17 +8,18 @@ import {
   validateStoredIds,
   safeUrl,
   sortMembers,
-} from "./model.js?v=09cdcb9c11d0";
-import { renderHearingRoom } from "./hearings.js?v=09cdcb9c11d0";
-import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=09cdcb9c11d0";
-import { renderDiscoveryView, discoveryTitle } from "./discovery.js?v=09cdcb9c11d0";
-import { cleanFollowState, toggleFollow, markTopicRead, cleanNotebook, addNotebookQuestion, topicMarkdown, questionLimit } from "./discovery-model.js?v=09cdcb9c11d0";
-import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=09cdcb9c11d0";
+} from "./model.js?v=1a34205f9a9a";
+import { renderHearingRoom } from "./hearings.js?v=1a34205f9a9a";
+import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=1a34205f9a9a";
+import { stateMapRoute, mapStateLabel } from "./state-map-model.js?v=1a34205f9a9a";
+import { renderDiscoveryView, discoveryTitle } from "./discovery.js?v=1a34205f9a9a";
+import { cleanFollowState, toggleFollow, markTopicRead, cleanNotebook, addNotebookQuestion, topicMarkdown, questionLimit } from "./discovery-model.js?v=1a34205f9a9a";
+import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=1a34205f9a9a";
 import {
   selectHearing,
   hearingBriefMarkdown,
   hearingPermalink,
-} from "./hearing-model.js?v=09cdcb9c11d0";
+} from "./hearing-model.js?v=1a34205f9a9a";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (v) =>
@@ -214,7 +215,7 @@ function profileView(id) {
     ["election history", "elections"],
   ].filter(([k]) => m.sections[k]);
   const other = data.members.find((p) => p.state === m.state && p.id !== m.id);
-  return `<section class="profile-page"><a class="back-link" href="${url("directory")}">${t("back")}</a><div class="profile-hero">${portrait(m, "large")}<div class="profile-identity">${party(m)}<h1>${esc(m.name)}</h1><p>${esc(stateName(m))} · ${m.state} <span> / ${esc(m.class)}</span></p><div class="profile-tags">${m.backgroundTags.map((tag) => `<span>${esc(localized(tag))}</span>`).join("")}</div></div><div class="profile-actions">${saveButton(m)}${compareButton(m)}<button class="button outline small" data-action="share">${icon("link")}${t("share")}</button></div></div><div class="profile-layout"><div class="profile-content"><section class="summary-panel"><p class="eyebrow">${t("summary")}</p><p class="profile-summary">${esc(localized(m.summary))}</p><p class="fine">${t("summaryNote")}</p></section><section class="profile-section"><div class="section-label"><h2>${t("biography")}</h2><span>${t("sourceEdition")}: ${data.meta.bioEdition}</span></div>${sections.map(([k, title]) => `<div class="bio-row"><h3>${t(title)}</h3><p lang="en">${esc(m.sections[k])}</p></div>`).join("") || `<p class="notice">${t("bioMissing")}</p>`}${m.bio ? `<details class="original-bio"><summary>${t("original")}</summary><p class="fine">${t("originalNote")}</p><p lang="en">${esc(m.bio)}</p>${external(m.biographySource, t("sourceDocument"))}</details>` : ""}</section><section class="profile-section" id="positions"><div class="section-label"><h2>${t("positions")}</h2><span>${policies.length} ${t("policyRecords").toLowerCase()}</span></div><p class="section-description">${t("positionNote")}</p>${policies.map(policyCard).join("") || `<p class="notice">${t("noPositions")}</p>`}</section></div><aside class="profile-sidebar"><section class="side-panel"><h2>${t("committeeRoles")}</h2><p class="fine">${t("roleNote")}</p><ul class="role-list">${m.committees.map((c) => `<li><a href="${url("committee/" + c.id)}">${esc(localized(committee(c.id)?.name))}</a><span>${t(c.role)}</span></li>`).join("") || `<li>${t("committeeMissing")}</li>`}</ul></section><section class="side-panel"><h2>${t("sources")}</h2>${sourceList(m)}<p class="fine">${t("dataCaution")}</p>${external(m.website, t("officialSite"), "button outline full")}</section>${other ? `<section class="side-panel"><p class="eyebrow">${t("otherSenator")}</p><a class="related-person" href="${url("profile/" + other.id)}">${portrait(other)}<span><strong>${esc(other.name)}</strong><small>${t(other.party)} · ${other.state}</small></span></a></section>` : ""}</aside></div></section>`;
+  return `<section class="profile-page"><a class="back-link" href="${url("directory")}">${t("back")}</a><div class="profile-hero">${portrait(m, "large")}<div class="profile-identity">${party(m)}<h1>${esc(m.name)}</h1><p>${esc(stateName(m))} · ${m.state} <span> / ${esc(m.class)}</span></p><div class="profile-tags">${m.backgroundTags.map((tag) => `<span>${esc(localized(tag))}</span>`).join("")}</div></div><div class="profile-actions"><a class="button outline small" href="${stateMapRoute(m.state, lang)}">${lang === "zh" ? "查看该州参众议员" : "See this state’s delegation"}</a>${saveButton(m)}${compareButton(m)}<button class="button outline small" data-action="share">${icon("link")}${t("share")}</button></div></div><div class="profile-layout"><div class="profile-content"><section class="summary-panel"><p class="eyebrow">${t("summary")}</p><p class="profile-summary">${esc(localized(m.summary))}</p><p class="fine">${t("summaryNote")}</p></section><section class="profile-section"><div class="section-label"><h2>${t("biography")}</h2><span>${t("sourceEdition")}: ${data.meta.bioEdition}</span></div>${sections.map(([k, title]) => `<div class="bio-row"><h3>${t(title)}</h3><p lang="en">${esc(m.sections[k])}</p></div>`).join("") || `<p class="notice">${t("bioMissing")}</p>`}${m.bio ? `<details class="original-bio"><summary>${t("original")}</summary><p class="fine">${t("originalNote")}</p><p lang="en">${esc(m.bio)}</p>${external(m.biographySource, t("sourceDocument"))}</details>` : ""}</section><section class="profile-section" id="positions"><div class="section-label"><h2>${t("positions")}</h2><span>${policies.length} ${t("policyRecords").toLowerCase()}</span></div><p class="section-description">${t("positionNote")}</p>${policies.map(policyCard).join("") || `<p class="notice">${t("noPositions")}</p>`}</section></div><aside class="profile-sidebar"><section class="side-panel"><h2>${t("committeeRoles")}</h2><p class="fine">${t("roleNote")}</p><ul class="role-list">${m.committees.map((c) => `<li><a href="${url("committee/" + c.id)}">${esc(localized(committee(c.id)?.name))}</a><span>${t(c.role)}</span></li>`).join("") || `<li>${t("committeeMissing")}</li>`}</ul></section><section class="side-panel"><h2>${t("sources")}</h2>${sourceList(m)}<p class="fine">${t("dataCaution")}</p>${external(m.website, t("officialSite"), "button outline full")}</section>${other ? `<section class="side-panel"><p class="eyebrow">${t("otherSenator")}</p><a class="related-person" href="${url("profile/" + other.id)}">${portrait(other)}<span><strong>${esc(other.name)}</strong><small>${t(other.party)} · ${other.state}</small></span></a></section>` : ""}</aside></div></section>`;
 }
 function committeesView() {
   return `<section class="page-intro"><p class="eyebrow">THE COMMITTEES</p><h1>${t("committeeTitle")}</h1><p class="lead">${t("committeeBody")}</p>${metaLine()}</section><section class="committee-grid">${data.committees
@@ -403,6 +404,13 @@ function download(text, name, type = "text/markdown;charset=utf-8") {
   setTimeout(() => URL.revokeObjectURL(href), 1000);
 }
 document.addEventListener("click", async (e) => {
+  const mapLink = e.target.closest("a[data-map-state], a.state-shortcut");
+  if (mapLink && mapLink.getAttribute("href") === location.hash) {
+    e.preventDefault();
+    $("#state-delegation")?.focus({ preventScroll: true });
+    $("#state-delegation")?.scrollIntoView({ block: "start", behavior: "smooth" });
+    return;
+  }
   const jump = e.target.closest("[data-section-jump]");
   if (jump) {
     e.preventDefault();
@@ -560,7 +568,20 @@ function submitCivicForm(form) {
   const values = Object.fromEntries(new FormData(form));
   location.hash = url(form.dataset.civicForm, values);
 }
+function submitStatePicker(form) {
+  const next = stateMapRoute(String(new FormData(form).get("state") || ""), lang);
+  if (location.hash === next) {
+    const target = $("#state-delegation") || $("#state-map");
+    target?.focus({ preventScroll: true });
+    target?.scrollIntoView({ block: "start", behavior: "smooth" });
+  } else location.hash = next;
+}
 document.addEventListener("submit", (e) => {
+  if (e.target.matches("[data-state-picker]")) {
+    e.preventDefault();
+    submitStatePicker(e.target);
+    return;
+  }
   if (e.target.matches("[data-question-form]")) {
     e.preventDefault();
     const values = new FormData(e.target), scope = String(values.get("scope") || "all");
@@ -582,6 +603,10 @@ document.addEventListener("input", (e) => {
   if (e.target.id === "search") updateFilters();
 });
 document.addEventListener("change", (e) => {
+  if (e.target.matches('[data-state-picker] select')) {
+    submitStatePicker(e.target.closest("form"));
+    return;
+  }
   if (e.target.matches('[data-civic-form] select')) {
     submitCivicForm(e.target.closest("form"));
     return;
@@ -595,6 +620,10 @@ document.addEventListener("change", (e) => {
     ].includes(e.target.id)
   )
     updateFilters();
+});
+for (const eventName of ["mouseover", "focusin"]) document.addEventListener(eventName, (e) => {
+  const state = e.target.closest("[data-map-state]");
+  if (state && data && $("#map-hover-label")) $("#map-hover-label").textContent = mapStateLabel(data, state.dataset.mapState, lang);
 });
 window.addEventListener("hashchange", () => {
   if (!data) return;
@@ -616,6 +645,7 @@ window.addEventListener("hashchange", () => {
   else if (view === "institutions" && params.person) target = document.getElementById("leader-" + params.person);
   else if (view === "glossary" && params.term) target = document.getElementById("term-" + params.term);
   else if (view === "ask" && (params.question || questionSubmitted)) target = $("#question-result");
+  else if (view === "people" && params.state) target = previousView === "people" && previous.state === params.state && previous.page !== params.page ? $("#state-house-list") : $("#state-delegation");
   if (target) {
     target.setAttribute("tabindex", "-1");
     target.scrollIntoView({ block: "start", behavior: "instant" });

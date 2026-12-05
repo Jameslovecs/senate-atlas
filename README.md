@@ -13,6 +13,7 @@
 - **30-minute starter guide:** six five-minute lessons, knowledge checks with explanations, browser-saved progress, and a downloadable full guide in English or Chinese.
 - **Three-branch explorer:** Congress, the presidency, and federal courts, with six interactive decision scenarios covering legislation, executive orders, litigation, shutdowns, appointments, and impeachment.
 - **Congress directory:** 100 senators and 439 current House members. Search names, Chinese summaries, state/territory, party, chamber, voting role, and House district. The House snapshot distinguishes 433 occupied voting seats, two vacancies, and six additional nonvoting members.
+- **Congress by state:** click any of the 50 states on the U.S. map to see its senators followed by House members in district order. Alaska and Hawaii have insets; small states have large text shortcuts. A bilingual dropdown also covers D.C. and the five territories, with their distinct voting roles explained. State views are shareable and show vacant districts explicitly.
 - **People and institutions:** nine Supreme Court justices, President and Vice President, and 15 executive departments with portraits of all 15 verified current leaders, bilingual names and titles, responsibilities, concrete examples, and official sources.
 - **Real photographs:** 426 House portraits, all nine justices, President/VP, Jensen Huang, and three building exteriors, alongside the existing Senate portraits. Every new photograph has a public source and license credit. Images load locally without third-party tracking.
 - **Event context:** four hearing briefings and two historical worked examples: the GENIUS Act's enactment and the Loper Bright decision. Every event has an explicit date and primary sources.
@@ -26,7 +27,7 @@ English is the default for a new browser. The language switch and `lang=zh` link
 
 1. Open **Start here**, read lesson one, answer the quiz, and mark it complete. Reload to check your progress.
 2. Open **Three branches**, choose a branch, then choose a scenario such as a Supreme Court appointment.
-3. Open **People** and search `CA-11`, `Pelosi`, or `佩洛西`. Open the resulting House profile.
+3. Open **People** and click California on the map: its two senators appear first, followed by its 52 House members across three pages. Choose another state with the map or dropdown, or search `CA-11`, `Pelosi`, or `佩洛西`. Open a profile and use its delegation link to return to that state.
 4. Search the site for `Treasury` or `财政部` and open the department result.
 5. Open **Topics & events**, follow a topic, then open **My reading list**. Reload to verify that it remains saved. **Hearings & cases** still contains all existing event briefings.
 6. Open **Ask** and try `英伟达听证会有什么结果？` or `What was the result of the NVIDIA hearing?`. Try an unrelated question to see the honest no-answer state, then save it and find it in **My reading list**.
@@ -101,6 +102,8 @@ python3 scripts/refresh-house.py --retrieved YYYY-MM-DD
 ```
 
 Python 3.10+ is required for refresh scripts. House refresh accepts optional extracted Congressional Directory text; without it, reviewed biographies are preserved only for unchanged identities. See [data maintenance](docs/DATA.md) and [the civics editorial workflow](docs/CIVICS.md).
+
+The state map is bundled locally and requires no map service, API key or paid tier. Its generalized 2017 Census state boundaries do not describe congressional districts. Current members still come from the dated Senate and House rosters. To reproduce the pinned geometry, run `node scripts/refresh-us-map.mjs 2026-12-04`; see [map sources and reproduction](docs/research/us-map-sources.md). Builds reject missing or duplicate states and malformed geometry.
 
 ## Project layout
 

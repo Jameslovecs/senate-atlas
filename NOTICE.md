@@ -28,3 +28,7 @@ The 456 photographs in `public/media/` are **not covered by the application's MI
 - Supreme Court exterior: Mathieu Landretti, CC BY-SA 4.0.
 
 These are copies of source photographs/thumbnails. CSS crops only affect their on-screen presentation; the checked-in image bytes were not edited. Building photos are clearly labeled as exterior reference views, not scenes from a selected event. Follow each image's own license when redistributing it. Unavailable portraits remain explicit placeholders and never use a different person's photograph.
+
+## U.S. state map
+
+State outlines derive from the U.S. Census Bureau's 2017 cartographic boundaries through [us-atlas 3.0.1](https://github.com/topojson/us-atlas). Credit: **U.S. Census Bureau; us-atlas / Copyright 2013–2019 Michael Bostock**. The us-atlas geometry is distributed under the ISC license, not the application's MIT license. The complete ISC notice is retained in `data/us-map.json`, the built dataset, and [the map source record](docs/research/us-map-sources.md). The map is a generalized state selector, not a congressional district boundary or address lookup service.

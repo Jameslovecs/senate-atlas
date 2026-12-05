@@ -26,12 +26,15 @@ Schema version 3 retains the original `members` array for the 100-member Senate 
 
 ## URLs
 
+Schema version 6 adds `usMap`: 50 locally bundled SVG state paths, pinned source hashes, map geometry edition and license. `src/state-map-model.js` validates this asset and groups the existing rosters by state; `src/state-map.js` renders accessible state links and the selected delegation. Each state view keeps senators above House members, paginates House members separately in numeric district order, and lists vacancies outside the occupied-member count. Map selection clears other filters; optional filtering inside a delegation still composes normally. D.C. and the territories have separate controls and no Senate seats. No geolocation, third-party map script or new runtime request is used.
+
 The app uses hash routes so deep links work on a GitHub Pages project subpath without server rewrites:
 
 - `#home?lang=zh` (new default route is `home`)
 - `#learn/branches?lang=en`
 - `#institutions?branch=executive&department=treasury&lang=zh`
 - `#people?chamber=house&state=CA&district=11&lang=en`
+- `#people?state=CA&lang=zh` (full state delegation; shareable map selection)
 - `#house/P000197?lang=zh`
 - `#justice/roberts?lang=en`
 - `#event/loper-bright-2024?lang=zh`

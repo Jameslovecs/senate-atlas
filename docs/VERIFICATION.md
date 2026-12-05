@@ -1,5 +1,14 @@
 # Product verification
 
+## U.S. map and state delegations — December 4, 2026
+
+- All 45 tests pass. New checks cover every state in both languages, two senators per state, numeric House district order across pages, explicit vacancies, D.C./territory voting roles, and safe map geometry with pinned source provenance.
+- Browser: clicked California, opened House page two, and verified districts 25–48 while both senators remained available. Opened Nancy Pelosi and Alex Padilla profiles and followed their new delegation links back to California.
+- Browser: switched to Alaska using the dropdown; verified two senators and one statewide House seat. Selected Rhode Island using its large text shortcut and Hawaii by keyboard. Choosing a state cleared the previous party filter and opened the full delegation.
+- Browser: Florida showed FL-20 as vacant; D.C. showed no senators and Eleanor Holmes Norton with the final-House-vote limitation. English/Chinese switching retained the selected region.
+- Responsive checks at 390 × 844 and 320 × 740 found no page-level horizontal overflow. Browser error/warning logs were empty during these flows. Map selection and the native state dropdown both work without a map service or API key.
+- The map contains state outlines, not congressional district boundaries. Membership reflects the roster dates displayed on the page; a state choice does not determine a visitor's residential district.
+
 ## Automated checks
 
 Run `npm run check` and `node scripts/verify-build.mjs` after `npm run build`.
