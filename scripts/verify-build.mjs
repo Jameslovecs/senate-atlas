@@ -60,4 +60,12 @@ for (const asset of data.media.assets) {
 assert.equal(data.house.members.filter((m) => m.photo).length, 426);
 assert.equal(data.government.justices.filter((m) => m.photo).length, 9);
 assert.equal(data.government.executiveLeaders.filter((m) => m.photo).length, 2);
-console.log("Static assets, 441 credited photos, identity mapping, policy counts and CSP checks passed.");
+assert.equal(data.media.assets.length, 456);
+assert.equal(data.government.departments.filter((d) => d.leaderPhoto).length, 15);
+for (const d of data.government.departments) {
+  const asset = data.media.assets.find((a) => a.id === d.leaderPhotoAssetId);
+  assert.equal(asset.name, d.leaderName);
+  assert.equal(asset.path, d.leaderPhoto);
+  assert.equal(asset.identitySourceUrl, d.leaderIdentitySource);
+}
+console.log("Static assets, 456 credited photos, 15 department-leader matches, policy counts and CSP checks passed.");

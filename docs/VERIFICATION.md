@@ -93,3 +93,13 @@ The site remains free and has no runtime dependencies. Print/PDF output remains 
 - Public release: GitHub Actions passed all 30 tests. Anonymous HTTPS requests returned 200 for the page, dataset, new modules/styles, and representative House, Court, witness, and all three venue photographs. Their bytes matched the tested local build. The live hearing page also rendered the updated Chinese copy and photographs in the browser.
 
 Thirteen House members and twelve other hearing witnesses still have no reviewed photo. The UI shows labeled initials rather than substituting another person. Native print/PDF output retains the earlier browser-specific verification limitation; Markdown download is verified.
+
+
+## December 4, 2026 — department portraits and reporting style
+
+- Added 15 official department-leader portraits (789 KB total). Exact names match the current government roster. Every asset has an original image URL, identity source, credit, public-domain terms and bilingual caption. All 15 files were visually inspected.
+- All 31 automated tests passed, including a new check that rejects a predecessor's portrait even when the office ID is unchanged. The complete 456-image collection passed local JPEG/source checks; the static build verified all 15 department mappings.
+- Browser at 1280px: opened all 15 department cards and confirmed 15 of 15 portraits loaded. Portraits remain visible in collapsed summaries.
+- Browser at 390px: checked long English department names, Chinese cards, homepage, hearing brief and historical-event article. No horizontal overflow was observed. Bessent's Chinese alias search returned Treasury; the result opened the correct card. Language switching retained the department selection. The card's credit link opened the matching photograph with its source and license.
+- Browser: downloaded the Chinese Huang brief and inspected the saved Markdown for edited headings, the lead, evidence notes and official links. Followed the stablecoin hearing's later-event link to the GENIUS Act article. Checked the court appointment explanation and an English AI-hearing lead. No console errors were recorded during these flows.
+- The final copy review updated hearing review dates to December 4 and balanced mobile hearing-title wrapping. Full video/transcript review remains outside the coverage of these sourced briefs, as disclosed on site.

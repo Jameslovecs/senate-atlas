@@ -4,15 +4,15 @@
     "committeeId": "SSBK",
     "date": "2026-12-03",
     "time": "10:00 AM · listed time",
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-04",
     "featured": true,
     "title": {
       "en": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
       "zh": "保护美国的 AI 优势：检查芯片出口限制是否有效"
     },
     "shortTitle": {
-      "en": "Jensen Huang on AI chip exports",
-      "zh": "黄仁勋谈 AI 芯片出口"
+      "en": "Senators question NVIDIA’s chip exports",
+      "zh": "参议员追问英伟达芯片出口"
     },
     "committeeName": {
       "en": "Senate Banking Committee",
@@ -29,13 +29,16 @@
       }
     ],
     "summary": {
-      "en": "Senators questioned how NVIDIA keeps advanced chips from reaching restricted buyers. Huang's written testimony set out the company's sales strategy and steps it says it takes to follow export rules.",
-      "zh": "参议员关心的是：美国限制出售的先进芯片，会不会绕道卖给受限制的买家？黄仁勋的书面证词说明了英伟达的销售主张，以及公司声称正在采取的防范措施。"
+      "en": "The Banking Committee examined whether restricted buyers could still obtain or use advanced NVIDIA chips. Chairman Tim Scott asked the company to preserve customer-review and export-license records. Huang’s written testimony defended overseas sales and described measures intended to prevent chips from being rerouted.",
+      "zh": "参议院银行委员会追问：受限制的买家是否仍能拿到或使用英伟达的先进芯片？主席蒂姆·斯科特要求公司保留客户审查和出口许可等记录。黄仁勋在书面证词中支持海外销售，并介绍了防止芯片被违规转卖的措施。"
     },
     "summarySourceIds": [
       "event",
       "testimony",
-      "scott"
+      "scott",
+      "preservation",
+      "warren",
+      "cramer"
     ],
     "committeeContext": {
       "text": {
@@ -51,8 +54,8 @@
     "takeaways": [
       {
         "title": {
-          "en": "Can restricted buyers still get the chips?",
-          "zh": "受限制的买家还能拿到芯片吗？"
+          "en": "Scott raised resale and remote-access concerns",
+          "zh": "斯科特要求调查芯片转手和远程使用"
         },
         "body": {
           "en": "Scott raised reports of chips reaching buyers through third countries, and of people using chips in overseas data centers over the internet.",
@@ -64,8 +67,8 @@
       },
       {
         "title": {
-          "en": "Should overseas sales face tighter limits?",
-          "zh": "海外销售要不要收得更紧？"
+          "en": "Cramer argued for strict limits on China sales",
+          "zh": "克拉默主张严格限制对华销售"
         },
         "body": {
           "en": "Cramer argued that sales revenue was not enough reason to send advanced technology to China.",
@@ -77,8 +80,8 @@
       },
       {
         "title": {
-          "en": "What do company records show?",
-          "zh": "公司的记录能说明什么？"
+          "en": "NVIDIA was asked to preserve customer and license records",
+          "zh": "英伟达被要求保留客户审查和许可记录"
         },
         "body": {
           "en": "Scott asked NVIDIA to preserve records, including material on customer checks and export licenses, so the committee could examine what happened.",
@@ -342,8 +345,8 @@
           "zh": "黄仁勋支持把美国技术卖到全球，同时优先满足美国买家对先进芯片的需求，也支持向外界开放 AI 模型。他介绍了公司新增的负责遵守出口规定的主管、董事会监督和防止芯片被转卖的技术。他表示，据他了解，英伟达没有向公司认为会把受限芯片转运到中国的客户供货。"
         },
         "caveat": {
-          "en": "These are claims in his written testimony, not an independent check of NVIDIA's conduct or a transcript of his spoken answers.",
-          "zh": "这是他在书面证词中的说法，不能单凭这些话确认英伟达是否守法，也不能当作现场回答的逐字记录。"
+          "en": "These measures are described in Huang’s written testimony; their implementation has not been independently verified here.",
+          "zh": "上述措施来自黄仁勋的书面证词，本文未独立核查执行情况。"
         },
         "sourceIds": [
           "testimony"
@@ -360,8 +363,8 @@
           "zh": "斯科特说，国家安全应放在利润之前。他要追查的报道包括：芯片是否经第三国转手，落入受限制的买家手中；有人是否通过网络使用海外机房里的芯片，绕过出口限制。"
         },
         "caveat": {
-          "en": "He was calling for an investigation. His statement does not establish that a particular company broke the law.",
-          "zh": "他是在要求调查。这份发言本身不能证明某家公司已经违法。"
+          "en": "Scott called for an investigation; his statement does not establish a violation.",
+          "zh": "斯科特提出的是调查要求，尚不是查实结论。"
         },
         "sourceIds": [
           "scott"
@@ -378,8 +381,8 @@
           "zh": "沃伦主张加强 AI 监管和芯片出口限制。她指控英伟达在芯片被转卖给受限制买家的问题上误导公众，也批评商务部没有做好执法。"
         },
         "caveat": {
-          "en": "These are Warren's accusations. The cited statement does not establish that NVIDIA deceived the public, exported illegally, or that officials committed misconduct.",
-          "zh": "这些是沃伦提出的指控。仅凭这份声明，不能认定英伟达欺骗公众、非法出口，或官员存在失职行为。"
+          "en": "These accusations come from Warren’s statement; the cited material does not establish deception, illegal exports or official misconduct.",
+          "zh": "上述指控来自沃伦的声明；所引用的材料不足以认定欺骗、非法出口或官员失职。"
         },
         "sourceIds": [
           "warren"
@@ -396,8 +399,8 @@
           "zh": "班克斯主张通过他提出的《GAIN AI 法案》，让美国买家优先获得先进芯片。他也质疑英伟达为何反对芯片出口限制。"
         },
         "caveat": {
-          "en": "This account comes from his office. The GAIN AI Act is described here as a proposal, not as an enacted law.",
-          "zh": "这段内容来自他的办公室报道。这里提到的《GAIN AI 法案》是提案，不能据此当成已经通过的法律。"
+          "en": "This account is from Banks’s office. The GAIN AI Act is described here as a proposal.",
+          "zh": "这段内容来自班克斯办公室的报道，其中的 GAIN AI 法案仍为提案。"
         },
         "sourceIds": [
           "banks"
@@ -414,8 +417,8 @@
           "zh": "克拉默支持严格限制芯片出口。他认为，能获得销售收入，并不足以成为向中国提供先进技术的理由。"
         },
         "caveat": {
-          "en": "This is Cramer's policy argument, not proof of the economic or military effects of a particular sale.",
-          "zh": "这是克拉默的政策主张，不能据此断定某笔销售实际带来了什么经济或军事影响。"
+          "en": "This is Cramer’s policy argument; the effects of any individual sale require separate evidence.",
+          "zh": "这是克拉默的政策主张；具体交易的实际影响仍需另行核实。"
         },
         "sourceIds": [
           "cramer"
@@ -423,14 +426,15 @@
         "takeaway": {
           "en": "Cramer said revenue from China sales should not outweigh security concerns.",
           "zh": "克拉默认为，对华销售收入不应压过安全方面的担忧。"
-        }
+        },
+        "caveatInDetail": true
       }
     ],
     "questions": [
       {
         "text": {
-          "en": "Watch for: do later records show where the chips went and who used them?",
-          "zh": "可以继续关注：后续记录能否说明，芯片最终去了哪里、由谁使用？"
+          "en": "Do later records show where the chips went and who used them?",
+          "zh": "后续记录能否说明，芯片最终去了哪里、由谁使用？"
         },
         "why": {
           "en": "That would help distinguish the reports Scott raised from what an investigation can establish.",
@@ -443,8 +447,8 @@
       },
       {
         "text": {
-          "en": "Watch for: does the U.S.-buyer-first proposal become a law or a specific sales rule?",
-          "zh": "可以继续关注：美国买家优先的主张，会不会变成法律或具体销售规定？"
+          "en": "Does the U.S.-buyer-first proposal become a law or a specific sales rule?",
+          "zh": "美国买家优先的主张，会不会变成法律或具体销售规定？"
         },
         "why": {
           "en": "Banks proposed a priority rule; a proposal at a hearing does not itself change what companies must do.",
@@ -457,8 +461,8 @@
       },
       {
         "text": {
-          "en": "Watch for: do documents support or contradict NVIDIA's account?",
-          "zh": "可以继续关注：文件是否支持英伟达的说法，还是显示出矛盾？"
+          "en": "Do documents support or contradict NVIDIA's account?",
+          "zh": "文件是否支持英伟达的说法，还是显示出矛盾？"
         },
         "why": {
           "en": "Company explanations, senators' accusations, and verified findings are different kinds of information.",
@@ -582,16 +586,16 @@
     },
     "readerGuide": {
       "whatHappened": {
-        "en": "The Banking Committee examined NVIDIA's chip exports. Senators raised questions about restricted buyers getting access; Huang's written testimony described NVIDIA's position and safeguards.",
-        "zh": "银行委员会检查英伟达的芯片出口情况。参议员追问受限制的买家是否仍能拿到或使用芯片；黄仁勋的书面证词则说明公司的立场和防范做法。"
+        "en": "The Banking Committee examined whether restricted buyers could still obtain or use advanced NVIDIA chips. Chairman Tim Scott asked the company to preserve customer-review and export-license records. Huang’s written testimony defended overseas sales and described measures intended to prevent chips from being rerouted.",
+        "zh": "参议院银行委员会追问：受限制的买家是否仍能拿到或使用英伟达的先进芯片？主席蒂姆·斯科特要求公司保留客户审查和出口许可等记录。黄仁勋在书面证词中支持海外销售，并介绍了防止芯片被违规转卖的措施。"
       },
       "whyCare": {
-        "en": "The dispute is about who can buy or use powerful AI chips, and how far U.S. companies can sell abroad while meeting security restrictions.",
-        "zh": "争议很具体：谁可以买到或用上高性能 AI 芯片？美国公司在遵守安全限制的前提下，能把产品卖到哪些地方？"
+        "en": "Senators focused on two routes: resale through third countries, and access over the internet to chips in overseas data centers. Both raise questions about how export restrictions are enforced. Huang argued for selling U.S. technology abroad while giving U.S. buyers priority.",
+        "zh": "议员关注两种情况：芯片经第三国转手，以及买家通过网络使用海外机房里的芯片。争议在于，出口限制能否管住这些做法。黄仁勋则主张在优先满足美国买家的同时，继续向海外销售美国技术。"
       },
       "whatChanged": {
-        "en": "The record includes public statements and a demand that NVIDIA preserve documents. It does not establish a new law, a proven violation, or a final investigation result.",
-        "zh": "现有记录包括各方公开表态，以及要求英伟达保存文件的通知。它们不等于通过了新法律，也不等于已经证实违法或得出最终调查结论。"
+        "en": "The preservation request seeks to keep documents available for the committee’s inquiry. The cited records contain company claims and senators’ accusations, but no final finding that NVIDIA violated the rules. The hearing did not enact a new law.",
+        "zh": "保存文件的要求，是为委员会调查留下材料。目前引用的记录包括公司解释和议员指控，尚无认定英伟达违规的最终结论；这场听证会也没有通过新法律。"
       },
       "sourceIds": [
         "event",
@@ -600,7 +604,19 @@
         "preservation",
         "warren",
         "cramer"
-      ]
+      ],
+      "whyCareTitle": {
+        "en": "Who can buy or use advanced chips",
+        "zh": "芯片卖给谁，使用又该怎么管"
+      },
+      "whatChangedTitle": {
+        "en": "Scott requested that records be preserved",
+        "zh": "斯科特要求保留公司记录"
+      },
+      "evidenceNote": {
+        "en": "Positions below come from written testimony and published statements, with disputed claims attributed to their speakers. We have not reviewed a full transcript or the entire hearing video.",
+        "zh": "以下依据书面证词和公开声明整理，指控均注明提出者。本文未审阅全场视频或完整逐字稿。"
+      }
     },
     "terms": [
       {
@@ -649,7 +665,7 @@
     "id": "banking-prudential-oversight-2026-02-26",
     "date": "2026-02-26",
     "time": "",
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-04",
     "committeeId": "SSBK",
     "committeeName": {
       "en": "Senate Banking Committee",
@@ -660,8 +676,8 @@
       "zh": "银行等金融机构监管部门汇报工作：怎样调整监管要求"
     },
     "shortTitle": {
-      "en": "How regulators check banks",
-      "zh": "监管部门怎样检查银行"
+      "en": "Bank regulators propose changes to supervision",
+      "zh": "银行监管机构提出调整监管办法"
     },
     "topics": [
       {
@@ -672,12 +688,13 @@
     "featured": false,
     "briefKind": "testimony",
     "summary": {
-      "en": "Four financial regulators reported on banks and credit unions. Their written testimony covered how to check for financial risks, whether smaller institutions need different rules, and signs that some borrowers were falling behind on payments.",
-      "zh": "四家金融监管机构汇报了银行和信用社的情况。书面证词讨论了怎样检查财务风险、小机构是否需要不同的规则，以及部分借款人未能按时还款的问题。"
+      "en": "Four financial regulators reported to the Banking Committee on banks and credit unions. Michelle Bowman argued for supervision tailored to a bank’s size and business. Travis Hill described a planned appeals office, while Kyle Hauptman flagged rising overdue loans.",
+      "zh": "四家金融监管机构向参议院银行委员会汇报银行和信用社的情况。米歇尔·鲍曼主张按银行规模和业务安排监管；特拉维斯·希尔介绍了设立申诉办公室的计划；凯尔·豪普特曼提醒，逾期贷款占比正在上升。"
     },
     "summarySourceIds": [
       "oversight-hearing",
       "oversight-bowman",
+      "oversight-hill",
       "oversight-hauptman"
     ],
     "committeeContext": {
@@ -976,8 +993,8 @@
     "takeaways": [
       {
         "title": {
-          "en": "Should small and large banks face different checks?",
-          "zh": "大小银行是否该用不同的检查办法？"
+          "en": "Bowman called for checks tailored to each bank",
+          "zh": "鲍曼主张按银行规模和业务安排检查"
         },
         "body": {
           "en": "Bowman wanted supervision to reflect a bank's size and business. She also described work on large-bank stress tests and capital rules.",
@@ -989,8 +1006,8 @@
       },
       {
         "title": {
-          "en": "Focus on risks that could cause financial harm",
-          "zh": "重点检查可能造成财务损失的风险"
+          "en": "Hill described a planned appeals office",
+          "zh": "希尔介绍设立申诉办公室的计划"
         },
         "body": {
           "en": "Hill said supervision should focus on significant financial risks. He described plans for a separate office to hear banks' appeals against supervisory decisions.",
@@ -1002,8 +1019,8 @@
       },
       {
         "title": {
-          "en": "Some borrowers were falling behind",
-          "zh": "有些借款人未能按时还款"
+          "en": "Hauptman warned of rising overdue loans",
+          "zh": "豪普特曼提醒逾期贷款占比上升"
         },
         "body": {
           "en": "Hauptman said credit unions were broadly strong, but noted a rising share of overdue loans and continued strain in commercial property.",
@@ -1031,7 +1048,8 @@
         "takeaway": {
           "en": "Bowman wanted checks to match a bank's size and risks.",
           "zh": "鲍曼主张：监管办法应与银行的规模和风险相适应。"
-        }
+        },
+        "caveatInDetail": true
       },
       {
         "personId": "travis-hill",
@@ -1049,7 +1067,8 @@
         "takeaway": {
           "en": "Hill wanted regulators to focus on financial risks and give banks a separate route to appeal.",
           "zh": "希尔主张重点检查财务风险，并给银行提供专门的申诉渠道。"
-        }
+        },
+        "caveatInDetail": true
       },
       {
         "personId": "kyle-hauptman",
@@ -1067,14 +1086,15 @@
         "takeaway": {
           "en": "Hauptman saw overall strength but warned about overdue loans and commercial-property risks.",
           "zh": "豪普特曼认为整体情况较好，但提醒关注还款拖延和商业房地产风险。"
-        }
+        },
+        "caveatInDetail": true
       }
     ],
     "questions": [
       {
         "text": {
-          "en": "Watch for: which proposed bank-rule changes actually take effect?",
-          "zh": "可以继续关注：这些拟议的银行规则调整，哪些真正生效了？"
+          "en": "Which proposed bank-rule changes actually take effect?",
+          "zh": "这些拟议的银行规则调整，哪些真正生效了？"
         },
         "why": {
           "en": "Bowman discussed several changes at different stages. A hearing update alone does not tell you which rules now apply.",
@@ -1086,8 +1106,8 @@
       },
       {
         "text": {
-          "en": "Watch for: is the planned appeals office set up, and how does it work?",
-          "zh": "可以继续关注：计划中的申诉办公室是否成立，怎样处理银行的申诉？"
+          "en": "Is the planned appeals office set up, and how does it work?",
+          "zh": "计划中的申诉办公室是否成立，怎样处理银行的申诉？"
         },
         "why": {
           "en": "Hill described a plan. Later agency notices would show whether and how it was put into practice.",
@@ -1099,8 +1119,8 @@
       },
       {
         "text": {
-          "en": "Watch for: do overdue loans and commercial-property risks rise or fall in later reports?",
-          "zh": "可以继续关注：后续报告中，贷款拖欠和商业房地产风险是在加重还是缓解？"
+          "en": "Do overdue loans and commercial-property risks rise or fall in later reports?",
+          "zh": "后续报告中，贷款拖欠和商业房地产风险是在加重还是缓解？"
         },
         "why": {
           "en": "Hauptman's account was a snapshot at the hearing date, not a guarantee about what would happen next.",
@@ -1195,23 +1215,35 @@
     },
     "readerGuide": {
       "whatHappened": {
-        "en": "The Banking Committee received reports from the Federal Reserve, FDIC, OCC, and NCUA. The officials described financial conditions and changes to how they supervise banks and credit unions.",
-        "zh": "银行委员会听取了美联储、联邦存款保险公司、货币监理署和国家信用社管理局的汇报。官员介绍了金融机构的状况，以及准备怎样调整检查和监管方式。"
+        "en": "Four financial regulators reported to the Banking Committee on banks and credit unions. Michelle Bowman argued for supervision tailored to a bank’s size and business. Travis Hill described a planned appeals office, while Kyle Hauptman flagged rising overdue loans.",
+        "zh": "四家金融监管机构向参议院银行委员会汇报银行和信用社的情况。米歇尔·鲍曼主张按银行规模和业务安排监管；特拉维斯·希尔介绍了设立申诉办公室的计划；凯尔·豪普特曼提醒，逾期贷款占比正在上升。"
       },
       "whyCare": {
-        "en": "These debates concern whether banks and credit unions can absorb losses, keep lending, and be checked in ways that fit their risks.",
-        "zh": "这些讨论关系到银行和信用社遇到亏损时能否承受、能否继续放贷，以及监管部门能否用合适的办法发现风险。"
+        "en": "Capital rules concern how much of a financial buffer a bank must keep. Supervision checks for risks before losses threaten an institution. The officials proposed changes to how those checks are designed.",
+        "zh": "资本规定要求银行保留一定的资金来承担亏损；监管检查则用于发现可能危及银行经营的风险。这次听证会讨论的是，现行检查办法哪些需要调整，以及怎样区分大小银行。"
       },
       "whatChanged": {
-        "en": "The officials described both work already under way and further proposals. The hearing itself did not make those proposals law; each change needs to be checked against its own rule or announcement.",
-        "zh": "官员既汇报了已在开展的工作，也介绍了进一步的设想。听证会本身不会把设想变成法律；每项调整是否落实，要分别看对应的规则或公告。"
+        "en": "The testimony covered measures already under way as well as further proposals. Hill described the appeals office as a plan. Each measure’s status depends on its own agency announcement or rule; the hearing itself did not put all the proposals into effect.",
+        "zh": "证词既汇报了已在开展的工作，也提出了新建议。例如，希尔介绍的申诉办公室当时仍是一项计划。每项调整是否落实，需要分别查阅对应机构的公告或规则。"
       },
       "sourceIds": [
         "oversight-hearing",
         "oversight-bowman",
         "oversight-hill",
         "oversight-hauptman"
-      ]
+      ],
+      "whyCareTitle": {
+        "en": "Banks’ ability to absorb losses",
+        "zh": "银行能否承受亏损"
+      },
+      "whatChangedTitle": {
+        "en": "Existing measures and further proposals",
+        "zh": "已开展的工作与待落实的建议"
+      },
+      "evidenceNote": {
+        "en": "These are the officials’ accounts in written testimony dated February 26, 2026. They do not establish which proposals took effect afterward.",
+        "zh": "以下为官员在2026年2月26日书面证词中的说法。哪些建议后来落实，需要查看后续记录。"
+      }
     },
     "terms": [
       {
@@ -1273,7 +1305,7 @@
     "id": "commerce-ai-race-2025-05-08",
     "date": "2025-05-08",
     "time": "",
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-04",
     "committeeId": "SSCM",
     "committeeName": {
       "en": "Senate Commerce Committee",
@@ -1284,8 +1316,8 @@
       "zh": "赢得 AI 竞赛：增强美国的计算与创新能力"
     },
     "shortTitle": {
-      "en": "What the U.S. needs to build AI",
-      "zh": "美国发展 AI 还需要什么"
+      "en": "AI companies call for chips, power and skills",
+      "zh": "AI 企业呼吁增加芯片、电力与人才投入"
     },
     "topics": [
       {
@@ -1296,8 +1328,8 @@
     "featured": false,
     "briefKind": "testimony",
     "summary": {
-      "en": "Leaders from OpenAI, AMD, CoreWeave, and Microsoft were listed as witnesses on U.S. AI development. Their written testimony discussed chips, electricity, software that works across suppliers, and people who can use the technology.",
-      "zh": "OpenAI、AMD、CoreWeave 和微软的负责人列在证人名单上。书面证词讨论了美国发展 AI 需要什么：芯片、电力、能够配合使用的软件，以及会使用这些技术的人。"
+      "en": "At the Commerce Committee’s AI hearing, company leaders argued for resources to develop and use the technology. In written testimony, Sam Altman called for more computing capacity and energy; Lisa Su emphasized compatible products and U.S. chip production; Brad Smith emphasized skills and wider use of AI.",
+      "zh": "参议院商务委员会举行 AI 听证会，企业负责人提出发展和使用 AI 所需的条件。在书面证词中，奥尔特曼呼吁增加计算能力和能源供应；苏姿丰强调产品兼容与美国芯片生产；史密斯强调人才技能和 AI 的普及使用。"
     },
     "summarySourceIds": [
       "ai-hearing",
@@ -1604,8 +1636,8 @@
     "takeaways": [
       {
         "title": {
-          "en": "More AI means more chips and electricity",
-          "zh": "发展 AI 需要芯片和电力"
+          "en": "Altman called for more chips and energy",
+          "zh": "奥尔特曼要求增加芯片和能源供应"
         },
         "body": {
           "en": "Altman said meeting growing AI demand would require more chips, training data, energy, and powerful computers.",
@@ -1617,8 +1649,8 @@
       },
       {
         "title": {
-          "en": "Different companies' products should work together",
-          "zh": "不同公司的产品要能配合使用"
+          "en": "Su backed compatible products and U.S. chip production",
+          "zh": "苏姿丰主张产品兼容与本土芯片生产"
         },
         "body": {
           "en": "Su wanted chips, software, and models from different suppliers to work together. She also backed U.S. chip production and training skilled workers.",
@@ -1630,8 +1662,8 @@
       },
       {
         "title": {
-          "en": "People need to know how to use AI",
-          "zh": "还要让人学会、用上 AI"
+          "en": "Smith emphasized skills and wider AI use",
+          "zh": "史密斯强调技能培训与 AI 普及"
         },
         "body": {
           "en": "Smith said U.S. leadership also depended on teaching people skills, wider use of AI, and exports that take security into account.",
@@ -1659,7 +1691,8 @@
         "takeaway": {
           "en": "Altman argued that growing AI use needs more computing resources and energy.",
           "zh": "奥尔特曼认为，AI 使用越多，就越需要计算资源和能源。"
-        }
+        },
+        "caveatInDetail": true
       },
       {
         "personId": "lisa-su",
@@ -1677,7 +1710,8 @@
         "takeaway": {
           "en": "Su wanted compatible products, more U.S. chip production, and skilled workers.",
           "zh": "苏姿丰主张产品之间能配合使用，同时加强美国芯片生产和人才培养。"
-        }
+        },
+        "caveatInDetail": true
       },
       {
         "personId": "brad-smith",
@@ -1695,14 +1729,15 @@
         "takeaway": {
           "en": "Smith argued that leadership depends on people using AI, as well as on building it.",
           "zh": "史密斯认为，保持领先既要开发 AI，也要让人们真正用起来。"
-        }
+        },
+        "caveatInDetail": true
       }
     ],
     "questions": [
       {
         "text": {
-          "en": "Watch for: do AI investment plans deliver more chips, electricity, and computing capacity?",
-          "zh": "可以继续关注：这些 AI 投资计划，是否真正带来了更多芯片、电力和计算能力？"
+          "en": "Do AI investment plans deliver more chips, electricity, and computing capacity?",
+          "zh": "这些 AI 投资计划，是否真正带来了更多芯片、电力和计算能力？"
         },
         "why": {
           "en": "Altman described these resources as necessary. A stated need or investment plan is different from a completed project.",
@@ -1714,8 +1749,8 @@
       },
       {
         "text": {
-          "en": "Watch for: can products from different AI suppliers actually work together?",
-          "zh": "可以继续关注：不同厂商的 AI 产品，实际能不能配合使用？"
+          "en": "Can products from different AI suppliers actually work together?",
+          "zh": "不同厂商的 AI 产品，实际能不能配合使用？"
         },
         "why": {
           "en": "Su advocated this approach. Concrete products and examples would show how far companies have put it into practice.",
@@ -1727,8 +1762,8 @@
       },
       {
         "text": {
-          "en": "Watch for: who learns to use AI, and what happens to the export proposals?",
-          "zh": "可以继续关注：哪些人学会并用上了 AI？出口方面的主张又有哪些进展？"
+          "en": "Who learns to use AI, and what happens to the export proposals?",
+          "zh": "哪些人学会并用上了 AI？出口方面的主张又有哪些进展？"
         },
         "why": {
           "en": "Smith treated both wider use and security-aware exports as parts of U.S. leadership. They need separate follow-up.",
@@ -1819,23 +1854,35 @@
     },
     "readerGuide": {
       "whatHappened": {
-        "en": "The Commerce Committee held a hearing on U.S. AI capabilities, with leaders from OpenAI, AMD, CoreWeave, and Microsoft listed as witnesses.",
-        "zh": "商务委员会举行听证会，讨论美国的 AI 能力。官方证人名单包括 OpenAI、AMD、CoreWeave 和微软的负责人。"
+        "en": "At the Commerce Committee’s AI hearing, company leaders argued for resources to develop and use the technology. In written testimony, Sam Altman called for more computing capacity and energy; Lisa Su emphasized compatible products and U.S. chip production; Brad Smith emphasized skills and wider use of AI.",
+        "zh": "参议院商务委员会举行 AI 听证会，企业负责人提出发展和使用 AI 所需的条件。在书面证词中，奥尔特曼呼吁增加计算能力和能源供应；苏姿丰强调产品兼容与美国芯片生产；史密斯强调人才技能和 AI 的普及使用。"
       },
       "whyCare": {
-        "en": "The testimony shows what these companies say is needed to develop and use AI: chips, electricity, compatible technology, and skilled people.",
-        "zh": "这些证词说明了企业认为发展和使用 AI 还缺什么：芯片、电力、能配合使用的技术，以及掌握相关技能的人。"
+        "en": "The companies described practical constraints: running AI takes chips and electricity; products from different suppliers need to work together; and people need the skills to use them. These were the companies’ arguments for investment and policy changes.",
+        "zh": "企业提出的需求各有侧重：运行 AI 需要芯片和电力，不同厂商的产品需要配合使用，使用者也需要掌握相关技能。这些是企业要求增加投入或调整政策的理由。"
       },
       "whatChanged": {
-        "en": "The hearing put company proposals on the public record. The cited testimony does not itself show that Congress funded a project, passed a law, or that an investment was completed.",
-        "zh": "听证会留下了企业公开提出的建议。证词本身不能证明国会已经拨款、通过法律，或某个投资项目已经建成。"
+        "en": "The hearing recorded the companies’ proposals. The cited testimony contains no congressional funding decision or enacted law, and does not establish that a proposed investment was completed.",
+        "zh": "这场听证会留下了企业向国会提出的建议。所引用的证词没有记录国会作出拨款决定或通过法律，也不能据此确认投资项目已经建成。"
       },
       "sourceIds": [
         "ai-hearing",
         "ai-altman",
         "ai-su",
         "ai-smith"
-      ]
+      ],
+      "whyCareTitle": {
+        "en": "Computing capacity, electricity and skills",
+        "zh": "计算能力、电力和人才"
+      },
+      "whatChangedTitle": {
+        "en": "Company proposals entered the public record",
+        "zh": "企业向国会提出建议"
+      },
+      "evidenceNote": {
+        "en": "The summaries below cover the witnesses’ written proposals, rather than a transcript of their spoken answers. A company’s stated need is not an independent assessment.",
+        "zh": "下文整理证人的书面建议，不是现场问答的逐字记录。企业提出的需求，也不等于独立评估的结论。"
+      }
     },
     "terms": [
       {
@@ -1884,7 +1931,7 @@
     "id": "banking-digital-assets-2025-02-26",
     "date": "2025-02-26",
     "time": "",
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-04",
     "committeeId": "SSBK",
     "committeeName": {
       "en": "Banking · Digital Assets Subcommittee",
@@ -1895,8 +1942,8 @@
       "zh": "讨论两党如何为数字资产制定法律"
     },
     "shortTitle": {
-      "en": "Rules for stablecoins and crypto trading",
-      "zh": "稳定币和加密资产交易该怎么管"
+      "en": "Stablecoin debate centers on repayment and oversight",
+      "zh": "稳定币听证：用户怎样拿回钱，由谁监管"
     },
     "topics": [
       {
@@ -1907,8 +1954,8 @@
     "featured": false,
     "briefKind": "testimony",
     "summary": {
-      "en": "The Digital Assets Subcommittee discussed rules for stablecoins and crypto trading. Witnesses addressed how people could get their money back, how issuers and exchanges should be supervised, and who should enforce the rules. At this February 2025 hearing, the GENIUS Act was a proposal.",
-      "zh": "数字资产小组委员会讨论稳定币和加密资产交易该怎么管。证人关注的是：用户能否拿回钱，发行方和交易平台应怎样接受监管，以及由谁执法。在这场2025年2月的听证会上，《GENIUS 法案》当时仍是提案。"
+      "en": "The Digital Assets Subcommittee heard proposals for stablecoin and crypto-trading rules. Timothy Massad called for safeguards when users want their money back; Jai Massari focused on payment protections; Jonathan Jachym called for clearer rules for trading platforms.",
+      "zh": "参议院数字资产小组委员会听取稳定币和加密资产交易的立法建议。蒂莫西·马萨德关注用户能否顺利兑回资金；贾伊·马萨里关注支付保障；乔纳森·雅基姆主张明确交易平台的登记和监管规则。"
     },
     "summarySourceIds": [
       "digital-hearing",
@@ -2215,8 +2262,8 @@
     "takeaways": [
       {
         "title": {
-          "en": "Can people use stablecoins with confidence?",
-          "zh": "用户能放心用稳定币付款吗？"
+          "en": "Massari called for payment protections",
+          "zh": "马萨里主张完善支付保障"
         },
         "body": {
           "en": "Massari argued that stablecoin payments need legal protection, reliable payment systems, and rules suited to the companies issuing the coins.",
@@ -2228,8 +2275,8 @@
       },
       {
         "title": {
-          "en": "What happens when people want their money back?",
-          "zh": "用户要换回钱时怎么办？"
+          "en": "Massad focused on reserves and redemptions",
+          "zh": "马萨德关注储备资产与资金兑回"
         },
         "body": {
           "en": "Massad focused on assets backing the coins, money available for repayments, and what happens if an issuer fails. He also called for financial-crime controls.",
@@ -2241,8 +2288,8 @@
       },
       {
         "title": {
-          "en": "Which businesses should register with regulators?",
-          "zh": "哪些经营者应登记并接受监管？"
+          "en": "Jachym sought registration rules for platforms",
+          "zh": "雅基姆要求明确交易平台登记规则"
         },
         "body": {
           "en": "Jachym wanted clear registration rules for company-run trading platforms and a different approach for services run through decentralized programs.",
@@ -2312,8 +2359,8 @@
     "questions": [
       {
         "text": {
-          "en": "Watch for: do later rules say how quickly users can exchange stablecoins for money?",
-          "zh": "可以继续关注：后续规则是否说清楚，用户多久能把稳定币换回钱？"
+          "en": "Do later rules say how quickly users can exchange stablecoins for money?",
+          "zh": "后续规则是否说清楚，用户多久能把稳定币换回钱？"
         },
         "why": {
           "en": "The witnesses treated repayment as a central protection. The details matter when many people want their money back at once.",
@@ -2326,8 +2373,8 @@
       },
       {
         "text": {
-          "en": "Watch for: who must protect the backing assets, and who steps in if the issuer fails?",
-          "zh": "可以继续关注：谁负责保管币背后的资产？发行方倒闭后，又由谁处理？"
+          "en": "Who must protect the backing assets, and who steps in if the issuer fails?",
+          "zh": "谁负责保管币背后的资产？发行方倒闭后，又由谁处理？"
         },
         "why": {
           "en": "Massad called for clear safeguards and a clear split of federal and state responsibilities.",
@@ -2339,8 +2386,8 @@
       },
       {
         "text": {
-          "en": "Watch for: which services do later rules treat as company-run platforms?",
-          "zh": "可以继续关注：后续规则把哪些服务认定为公司经营的交易平台？"
+          "en": "Which services do later rules treat as company-run platforms?",
+          "zh": "后续规则把哪些服务认定为公司经营的交易平台？"
         },
         "why": {
           "en": "Jachym wanted different treatment for decentralized services. The final wording would show where lawmakers draw that line.",
@@ -2396,6 +2443,16 @@
         },
         "url": "https://www.banking.senate.gov/imo/media/doc/massad_testimony_2-26-25.pdf",
         "type": "testimony"
+      },
+      {
+        "id": "digital-later-law",
+        "type": "reference",
+        "title": {
+          "en": "GovInfo: GENIUS Act enactment and legislative history",
+          "zh": "GovInfo：GENIUS 法案成法与立法记录"
+        },
+        "url": "https://www.govinfo.gov/app/details/PLAW-119publ27",
+        "publishedAt": "2025-07-18"
       }
     ],
     "limitations": [
@@ -2422,23 +2479,36 @@
     },
     "readerGuide": {
       "whatHappened": {
-        "en": "The Digital Assets Subcommittee heard proposals for stablecoin and crypto-market rules. The written testimony addressed user protection, supervision of issuers and trading platforms, and enforcement.",
-        "zh": "数字资产小组委员会听取了有关稳定币和加密资产市场的立法建议。书面证词涉及用户保护、发行方与交易平台的监管，以及执法。"
+        "en": "The Digital Assets Subcommittee heard proposals for stablecoin and crypto-trading rules. Timothy Massad called for safeguards when users want their money back; Jai Massari focused on payment protections; Jonathan Jachym called for clearer rules for trading platforms.",
+        "zh": "参议院数字资产小组委员会听取稳定币和加密资产交易的立法建议。蒂莫西·马萨德关注用户能否顺利兑回资金；贾伊·马萨里关注支付保障；乔纳森·雅基姆主张明确交易平台的登记和监管规则。"
       },
       "whyCare": {
-        "en": "For someone using a stablecoin or trading platform, the practical questions are simple: can I get my money back, who protects it, and who is responsible if something goes wrong?",
-        "zh": "对使用稳定币或交易平台的人来说，问题很实际：钱能不能拿回来，由谁保护，出了问题谁负责？"
+        "en": "For stablecoin users, reserves and redemption rules affect whether an issuer can pay them back. For trading-platform customers, the debate concerns who supervises the business and how customer assets are protected.",
+        "zh": "稳定币发行方有没有足够的储备资产，直接关系到用户要求兑回资金时，它能否付款。交易平台方面，争议是由谁监管、怎样保护客户资产。"
       },
       "whatChanged": {
-        "en": "At this February 2025 hearing, the GENIUS Act was discussed as a proposal. The hearing did not itself enact it. This page describes that debate, not the law's later history or today's requirements.",
-        "zh": "在这场2025年2月的听证会上，《GENIUS 法案》当时仍是提案，听证会本身并未把它变成法律。本页记录当时的讨论，不据此说明该法案后来的进展或今天的规定。"
+        "en": "At this February 2025 hearing, witnesses discussed proposed legislation. This brief records that debate. The guide separately covers the GENIUS Act’s later enactment in July 2025; the two pages describe different stages.",
+        "zh": "在这场2025年2月的听证会上，证人讨论的还是立法建议。本页记录当时的争议；本站另有一篇解读，介绍 GENIUS 法案在同年7月成为法律的过程。两篇对应不同阶段。"
       },
       "sourceIds": [
         "digital-hearing",
         "digital-massad",
         "digital-massari",
-        "digital-jachym"
-      ]
+        "digital-jachym",
+        "digital-later-law"
+      ],
+      "whyCareTitle": {
+        "en": "Getting money back from a stablecoin issuer",
+        "zh": "稳定币能否兑回资金"
+      },
+      "whatChangedTitle": {
+        "en": "The GENIUS Act was still a proposal at this hearing",
+        "zh": "本场听证时，GENIUS 仍是提案"
+      },
+      "evidenceNote": {
+        "en": "These positions are drawn from written testimony at the time of the hearing. Massari testified in a personal capacity, as her statement specifies.",
+        "zh": "以下观点来自听证会当时的书面证词。马萨里的证词特别说明，她发表的是个人观点。"
+      }
     },
     "terms": [
       {
@@ -2495,6 +2565,7 @@
           "digital-jachym"
         ]
       }
-    ]
+    ],
+    "relatedEventId": "genius-act-2025"
   }
 ]

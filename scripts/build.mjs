@@ -5,17 +5,26 @@ import { committeeId } from "../src/model.js";
 const read = async (p) => JSON.parse(await readFile(p, "utf8"));
 import { validateHearings } from "../src/hearing-model.js";
 import { validateCivics } from "../src/civics-model.js";
-import { validateMedia } from "../src/media.js";
-const media = await read("data/media.json");
+import { validateMedia, validateCabinetPortraits } from "../src/media.js";
+const baseMedia = await read("data/media.json");
+const cabinetMedia = await read("data/cabinet-portraits.json");
 const [house, government, learning, events] = await Promise.all([
   "data/house-members.json", "data/government.json", "data/learning-guide.json", "data/politics-events.json",
 ].map(read));
+validateCabinetPortraits(cabinetMedia, government.departments);
+const media = { ...baseMedia, assets: [...baseMedia.assets, ...cabinetMedia.assets], missing: [...baseMedia.missing, ...cabinetMedia.missing] };
 const hearings = await read("data/hearings.json");
 const photoByPerson = new Map(media.assets.filter((a) => a.kind === "portrait").map((a) => [a.personId, a]));
 for (const person of [...house.members, ...government.justices, ...government.executiveLeaders]) {
   const photo = photoByPerson.get(person.id);
   person.photo = photo?.path || null;
   person.photoAssetId = photo?.id || null;
+}
+for (const department of government.departments) {
+  const photo = photoByPerson.get("cabinet-" + department.id);
+  department.leaderPhoto = photo?.path || null;
+  department.leaderPhotoAssetId = photo?.id || null;
+  department.leaderIdentitySource = photo?.identitySourceUrl || null;
 }
 const raw = await read("data/senators.json");
 const summaries = await read("data/profile-summaries.json");
@@ -158,7 +167,7 @@ const dataset = {
   events,
   media,
 };
-validateMedia(media, new Set([...all, ...house.members, ...government.justices, ...government.executiveLeaders, ...hearings.flatMap((h) => h.participants)].map((p) => p.id)));
+validateMedia(media, new Set([...all, ...house.members, ...government.justices, ...government.executiveLeaders, ...hearings.flatMap((h) => h.participants), ...government.departments.map((d) => ({ id: "cabinet-" + d.id }))].map((p) => p.id)));
 for (const asset of media.assets) {
   const info = await stat("public/" + asset.path);
   if (!info.isFile() || info.size < 1000) throw Error("Missing or empty image: " + asset.id);

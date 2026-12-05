@@ -63,3 +63,26 @@ export function validateMedia(media, peopleIds) {
   }
   return true;
 }
+
+export function validateCabinetPortraits(registry, departments) {
+  if (!Array.isArray(registry?.assets) || !Array.isArray(registry?.missing)) throw Error("Missing department portrait registry");
+  const seen = new Set();
+  for (const asset of registry.assets) {
+    const department = departments.find((d) => d.id === asset.departmentId);
+    if (!department || seen.has(department.id)) throw Error("Unknown or duplicate department portrait");
+    // An office ID alone cannot prove identity when its officeholder changes.
+    if (asset.personId !== "cabinet-" + department.id || asset.name !== department.leaderName)
+      throw Error("Department portrait does not match current leader: " + asset.departmentId);
+    if (!asset.identitySourceUrl?.startsWith("https://") || safeUrl(asset.identitySourceUrl) === "#")
+      throw Error("Missing department leader verification: " + asset.departmentId);
+    seen.add(department.id);
+  }
+  for (const missing of registry.missing) {
+    const id = missing.departmentId;
+    if (!departments.some((d) => d.id === id) || seen.has(id) || !missing.reason)
+      throw Error("Invalid missing department portrait");
+    seen.add(id);
+  }
+  if (seen.size !== departments.length) throw Error("Unreviewed department portrait coverage");
+  return true;
+}

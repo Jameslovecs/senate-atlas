@@ -1,13 +1,13 @@
-import { hearingText, selectHearing, xIntentUrl } from "./hearing-model.js?v=8668e7ea8aa4";
-import { route } from "./model.js?v=8668e7ea8aa4";
-import { personPhoto, placePhoto, portraitCredit } from "./media.js?v=8668e7ea8aa4";
+import { hearingText, selectHearing, xIntentUrl } from "./hearing-model.js?v=c8a79ae99479";
+import { route } from "./model.js?v=c8a79ae99479";
+import { personPhoto, placePhoto, portraitCredit } from "./media.js?v=c8a79ae99479";
 
 export const hearingMessages = {
   en: {
     eyebrow: "CONGRESSIONAL HEARINGS",
-    title: "What was this hearing about?",
+    title: "Congressional hearing briefs",
     intro:
-      "Choose a hearing. See what was discussed, who the speakers are, and what their statements mean. No background in U.S. politics needed.",
+      "Browse the issues, attributed positions and recorded outcomes of each hearing. Each brief brings together biographies, written testimony and the official webcast.",
     library: "Choose a hearing",
     libraryNote:
       "Four hearings with linked official records. Each brief shows its review date.",
@@ -20,8 +20,8 @@ export const hearingMessages = {
     sourcebook: "Sources",
     minute: "The main points",
     why: "Why this committee?",
-    positions: "Who they are. What they said.",
-    prep: "Want to go further? Follow these questions",
+    positions: "Positions and speaker backgrounds",
+    prep: "Questions for further reporting",
     analysis: "Editorial analysis",
     prepNote:
       "Optional questions to guide your own reading. We wrote these; they are not quotes from the hearing.",
@@ -31,7 +31,7 @@ export const hearingMessages = {
     background: "Before this hearing",
     map: "Follow the relationships",
     mapIntro:
-      "Select a person to see their role, background, and documented connections.",
+      "Select a person for their role, biography and actions documented in the cited records.",
     oversight: "Convening committee",
     lawmakers: "Lawmakers",
     witnesses: "Listed witnesses",
@@ -70,8 +70,8 @@ export const hearingMessages = {
   },
   zh: {
     eyebrow: "国会听证会",
-    title: "这场听证会讲什么？",
-    intro: "选一场听证会，先看在讨论什么，再认识发言的人，了解他们各自的主张。不懂美国政治，也可以从这里开始。",
+    title: "国会听证简报",
+    intro: "按场次查阅听证议题、各方主张和已有结果。人物背景、书面证词与官方视频都在同一篇简报中。",
     library: "选择听证会",
     libraryNote: "当前收录四场听证会，每篇都附官方原文，并标明核对日期。",
     latest: "最新简报",
@@ -83,8 +83,8 @@ export const hearingMessages = {
     sourcebook: "资料来源",
     minute: "这场听证会的三个重点",
     why: "为什么是这个委员会来问？",
-    positions: "他们是谁，又说了什么？",
-    prep: "还想多了解一点？接着看这几个问题",
+    positions: "各方主张与人物背景",
+    prep: "还需哪些资料才能查清",
     analysis: "编辑分析",
     prepNote:
       "下面是我们整理的延伸阅读问题，帮你继续查资料；不是听证会上的原话。",
@@ -93,7 +93,7 @@ export const hearingMessages = {
     role: "在这场听证会中做什么",
     background: "以前做过什么",
     map: "这些人分别来做什么？",
-    mapIntro: "点开一位人物，看看他为什么参与这场听证会、以前做过什么，以及和其他人的工作关系。",
+    mapIntro: "选择人物，查看其职务、经历，以及公开记录中的发言和工作关系。",
     oversight: "主持听证的委员会",
     lawmakers: "参议员",
     witnesses: "到国会作说明的人（证人）",
@@ -191,14 +191,14 @@ export function renderHearingRoom(data, params, lang, helpers) {
     `<section class="hearing-section sourcebook"><p class="eyebrow">${m.sourcebook}</p><h2>${m.records}</h2><ol class="hearing-source-list">${h.sources.map((s, i) => `<li><span class="source-number">${i + 1}</span><div><span class="record-type">${esc(m.sourceTypes[s.type] || m.source)}${s.publishedAt ? " · " + esc(s.publishedAt) : ""}</span><h3>${external(s.url, esc(text(s.title)), "hearing-record-link")}</h3><span class="source-host">${esc(new URL(s.url).hostname)}</span><span class="print-url">${esc(s.url)}</span></div></li>`).join("")}</ol><div class="hearing-limits"><h3>${m.limits}</h3><ul>${h.limitations.map((l) => `<li>${esc(text(l))}</li>`).join("")}</ul><p>${m.participationNote}</p></div></section>`;
   const prep = (print = false) =>
     `<details class="hearing-section preparation reader-questions" ${print ? "open" : ""}><summary>${m.prep}<span>${m.analysis}</span></summary><p class="section-description">${m.prepNote}</p><ol>${h.questions.map((q) => `<li><h3>${esc(text(q.text))}</h3><p>${esc(text(q.why))} ${refs(q.sourceIds)}</p></li>`).join("")}</ol></details>`;
-  const terms = (print = false) => h.terms?.length ? `<details class="hearing-terms" ${print ? "open" : ""}><summary>${w("A few terms, explained", "这几个词是什么意思？")}<span>${h.terms.map((t) => esc(text(t.term))).join(" · ")}</span></summary><dl>${h.terms.map((t) => `<div><dt>${esc(text(t.term))}</dt><dd>${esc(text(t.meaning))} ${refs(t.sourceIds)}</dd></div>`).join("")}</dl></details>` : "";
-  const readerContext = () => h.readerGuide ? `<div class="hearing-reader-context"><article><h3>${w("Why should I care?", "这和我有什么关系？")}</h3><p>${esc(text(h.readerGuide.whyCare))} ${refs(h.readerGuide.sourceIds)}</p></article><article><h3>${w("What did this hearing change?", "开完听证会，就有新规定了吗？")}</h3><p>${esc(text(h.readerGuide.whatChanged))} ${refs(h.readerGuide.sourceIds)}</p></article></div>` : "";
+  const terms = (print = false) => h.terms?.length ? `<details class="hearing-terms" ${print ? "open" : ""}><summary>${w("Terms in this hearing", "本场听证中的术语")}<span>${h.terms.map((t) => esc(text(t.term))).join(" · ")}</span></summary><dl>${h.terms.map((t) => `<div><dt>${esc(text(t.term))}</dt><dd>${esc(text(t.meaning))} ${refs(t.sourceIds)}</dd></div>`).join("")}</dl></details>` : "";
+  const readerContext = () => h.readerGuide ? `<div class="hearing-reader-context"><article><h3>${esc(text(h.readerGuide.whyCareTitle))}</h3><p>${esc(text(h.readerGuide.whyCare))} ${refs(h.readerGuide.sourceIds)}</p></article><article><h3>${esc(text(h.readerGuide.whatChangedTitle))}</h3><p>${esc(text(h.readerGuide.whatChanged))} ${refs(h.readerGuide.sourceIds)}</p>${h.relatedEventId ? `<a class="text-link" href="${route("event/" + h.relatedEventId, { lang })}">${w("Later event: the GENIUS Act becomes law", "后续：GENIUS 法案成为法律")}</a>` : ""}</article></div>` : "";
   const positionCard = (position, print = false) => {
     const p = getPerson(position.personId);
-    return `<article class="reader-position"><div class="position-person">${avatar(p)}<div><h3>${esc(p.name)}</h3>${identity(p)}<span>${esc(text(p.role))}</span></div></div>${intro(p)}${background(p)}<div class="position-takeaway"><span>${w("In plain language", "一句话看懂立场")}</span><p>${esc(text(position.takeaway || position.stance))} ${refs(position.sourceIds)}</p></div><details class="position-detail" ${print ? "open" : ""}><summary>${w("Read the statement and sources", "展开具体说法和出处")}</summary><p>${esc(text(position.stance))} ${refs(position.sourceIds)}</p></details><p class="position-caveat">${esc(text(position.caveat))}</p><a class="text-link person-open-label" href="${href({ section: "people", person: p.id })}">${w("See background & role at this hearing", "查看人物背景与本场角色")}</a></article>`;
+    return `<article class="reader-position"><div class="position-person">${avatar(p)}<div><h3>${esc(p.name)}</h3>${identity(p)}<span>${esc(text(p.role))}</span></div></div>${intro(p)}${background(p)}<div class="position-takeaway"><span>${w("Position in the cited record", "公开记录中的主张")}</span><p>${esc(text(position.takeaway || position.stance))} ${refs(position.sourceIds)}</p></div><details class="position-detail" ${print ? "open" : ""}><summary>${w("Read the statement and sources", "展开具体说法和出处")}</summary><p>${esc(text(position.stance))} ${refs(position.sourceIds)}</p>${position.caveatInDetail ? `<p class="position-caveat">${esc(text(position.caveat))}</p>` : ""}</details>${position.caveatInDetail ? "" : `<p class="position-caveat">${esc(text(position.caveat))}</p>`}<a class="text-link person-open-label" href="${href({ section: "people", person: p.id })}">${w("See background & role at this hearing", "查看人物背景与本场角色")}</a></article>`;
   };
   const overview = (print = false) =>
-    `<section class="hearing-section reader-start">${readerContext()}${terms(print)}<div class="section-label"><h2>${m.minute}</h2><span class="reading-time">${h.briefKind === "analysis" ? m.analysis : w("Written testimony", "书面证词摘要")}</span></div><div class="takeaway-grid">${h.takeaways.map((item) => `<article><h3>${esc(text(item.title))}</h3><p>${esc(text(item.body))} ${refs(item.sourceIds)}</p></article>`).join("")}</div><details class="hearing-remit reader-remit" ${print ? "open" : ""}><summary>${m.why}</summary><p>${esc(text(h.committeeContext.text))} ${refs(h.committeeContext.sourceIds)}</p></details></section><section class="hearing-section"><div class="section-label"><h2>${m.positions}</h2></div><p class="section-description">${m.declared}</p><div class="hearing-positions">${h.positions.map((p) => positionCard(p, print)).join("")}</div></section><section class="hearing-section hearing-key-people"><div class="section-label"><h2>${m.actors}</h2><a class="text-link" href="${href({ section: "people" })}">${m.people}</a></div><div class="hearing-people-strip">${h.participants.map(personButton).join("")}</div><p class="section-description">${m.participationNote}</p></section>${prep(print)}`;
+    `<section class="hearing-section reader-start">${readerContext()}${terms(print)}<div class="section-label"><h2>${m.minute}</h2><span class="reading-time">${h.briefKind === "analysis" ? m.analysis : w("Written testimony", "书面证词摘要")}</span></div><div class="takeaway-grid">${h.takeaways.map((item) => `<article><h3>${esc(text(item.title))}</h3><p>${esc(text(item.body))} ${refs(item.sourceIds)}</p></article>`).join("")}</div><details class="hearing-remit reader-remit" ${print ? "open" : ""}><summary>${m.why}</summary><p>${esc(text(h.committeeContext.text))} ${refs(h.committeeContext.sourceIds)}</p></details></section><section class="hearing-section"><div class="section-label"><h2>${m.positions}</h2></div><p class="section-description">${esc(text(h.readerGuide?.evidenceNote)) || m.declared}</p><div class="hearing-positions">${h.positions.map((p) => positionCard(p, print)).join("")}</div></section><section class="hearing-section hearing-key-people"><div class="section-label"><h2>${m.actors}</h2><a class="text-link" href="${href({ section: "people" })}">${m.people}</a></div><div class="hearing-people-strip">${h.participants.map(personButton).join("")}</div><p class="section-description">${m.participationNote}</p></section>${prep(print)}`;
   const edge = (c) =>
     `<li><span class="relationship-names"><strong>${esc(name(c.from))}</strong><span class="relationship-verb">${esc(text(c.label))}</span><strong>${esc(name(c.to))}</strong></span>${refs(c.sourceIds)}</li>`;
   const people = (print = false) => {

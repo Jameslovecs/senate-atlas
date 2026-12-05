@@ -4,7 +4,7 @@
     python3 scripts/refresh-media.py --check
     python3 scripts/refresh-media.py --download
 
-The checked-in data/media.json is the source/credit/license registry. Downloads
+The checked-in data/media.json and data/cabinet-portraits.json contain the source/credit/license registries. Downloads
 restore missing local files from its reviewed image URLs; --force also replaces
 existing files. This script does not discover photos, infer identities, change
 licenses, or claim that a reference photograph was taken at a hearing. Review
@@ -61,6 +61,12 @@ def validate_registry(registry):
                 raise ValueError(f"House identity changed; review portrait: {asset['id']}")
             if not asset["path"].endswith(f"/{asset['personId']}.jpg"):
                 raise ValueError(f"Bioguide filename mismatch: {asset['id']}")
+    departments = {d["id"]: d for d in json.loads((ROOT / "data/government.json").read_text())["departments"]}
+    for asset in assets:
+        if asset.get("departmentId"):
+            department = departments.get(asset["departmentId"])
+            if not department or department["leaderName"] != asset["name"] or asset["personId"] != "cabinet-" + department["id"]:
+                raise ValueError(f"Department leader changed; review portrait: {asset['id']}")
 
 
 def validate_image(path):
@@ -94,7 +100,9 @@ def main():
     args = parser.parse_args()
     if args.force and not args.download:
         parser.error("--force requires --download")
-    registry = json.loads((ROOT / "data/media.json").read_text())
+    registries = [json.loads((ROOT / "data" / name).read_text()) for name in ("media.json", "cabinet-portraits.json")]
+    registry = {"assets": [a for r in registries for a in r["assets"]],
+                "missing": [a for r in registries for a in r["missing"]]}
     validate_registry(registry)
     if args.download:
         with ThreadPoolExecutor(max_workers=3) as pool:

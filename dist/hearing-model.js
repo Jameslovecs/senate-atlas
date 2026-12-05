@@ -1,4 +1,4 @@
-import { route } from "./model.js?v=8668e7ea8aa4";
+import { route } from "./model.js?v=c8a79ae99479";
 
 export const hearingText = (value, lang = "en") =>
   value?.[lang] || value?.en || "";
@@ -45,15 +45,15 @@ export function hearingBriefMarkdown(hearing, lang = "en") {
     `${zh ? "听证日期" : "Hearing date"}: ${hearing.date} · ${zh ? (hearing.time || "").replace("listed time", "官方列出时间") : hearing.time || ""}`,
     `${zh ? "审核日期" : "Reviewed"}: ${hearing.reviewedAt}`,
     "",
-    text(hearing.summary),
+    text(hearing.readerGuide?.whatHappened || hearing.summary),
     "",
   ];
   if (hearing.readerGuide) {
     for (const [key, en, cn] of [
-      ["whatHappened", "What happened?", "发生了什么？"],
-      ["whyCare", "Why should I care?", "这和我有什么关系？"],
-      ["whatChanged", "What did the hearing change?", "开完听证会，就有新规定了吗？"],
-    ]) lines.push(`## ${zh ? cn : en}`, text(hearing.readerGuide[key]), "");
+      ["whyCare", "The issue", "讨论的议题"],
+      ["whatChanged", "Outcome and status", "结果与进展"],
+    ]) lines.push(`## ${text(hearing.readerGuide[key + "Title"]) || (zh ? cn : en)}`, text(hearing.readerGuide[key]), "");
+    if (hearing.readerGuide.evidenceNote) lines.push(text(hearing.readerGuide.evidenceNote), "");
     lines.push(sourceLinks(hearing.readerGuide.sourceIds), "");
   }
   if (hearing.terms?.length) {
@@ -113,8 +113,8 @@ export function hearingBriefMarkdown(hearing, lang = "en") {
   lines.push(
     `## ${zh ? "延伸阅读问题 · 编辑分析" : "Questions for further reading · editorial analysis"}`,
     zh
-      ? "以下是研究提示，不是已提出或预测的听证问题。"
-      : "These are research prompts, not questions that were asked or predictions of future questions.",
+      ? "以下问题由编辑整理，供查阅后续资料时参考，并非现场提问。"
+      : "These editorial questions suggest what further records could clarify; they are not recorded hearing questions.",
     "",
   );
   for (const q of hearing.questions)
@@ -181,7 +181,7 @@ export function validateHearings(hearings, members, committeeIds) {
       )
         throw Error("Missing source reference: " + h.id);
     };
-    for (const field of ["whatHappened", "whyCare", "whatChanged"])
+    for (const field of ["whatHappened", "whyCare", "whatChanged", "whyCareTitle", "whatChangedTitle", "evidenceNote"])
       bilingual(h.readerGuide?.[field], "reader guide " + field);
     refs(h.readerGuide);
     if (!h.terms?.length) throw Error("Missing hearing term explanations");

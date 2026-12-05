@@ -17,10 +17,11 @@ Civic Atlas (formerly Senate Atlas) is independent and is not affiliated with or
 
 ## Added photographs
 
-The 441 photographs in `public/media/` are **not covered by the application's MIT license**. Each image has its source page, original image URL, photographer/agency credit, license, license URL, identity, and bilingual caption in `data/media.json`. The public website exposes this registry at `#photos`.
+The 456 photographs in `public/media/` are **not covered by the application's MIT license**. Each image has its source page, original image URL, photographer/agency credit, license, license URL, identity, and bilingual caption in `data/media.json` and `data/cabinet-portraits.json`. The public website exposes this registry at `#photos`.
 
 - 426 House portraits: exact Bioguide-ID images from `unitedstates/images`, attributed to the U.S. Government Publishing Office; public domain.
 - Nine justices and the President/Vice President: official government portraits; public domain, with per-image provenance.
+- Fifteen executive department heads: official portraits published by the White House; public domain. Each entry also links the current leadership record used to verify the person.
 - Jensen Huang: Anders Eidesvik, CC BY 4.0. The image is from Stanford on April 30, 2026; it is not a photograph of the December hearing.
 - Capitol exterior: U.S. government source; public domain.
 - White House exterior: Daniel Schwen, CC BY-SA 3.0.

@@ -52,12 +52,12 @@
         "executive"
       ],
       "title": {
-        "en": "When a stablecoin bill became a law",
-        "zh": "稳定币法案怎样成为法律"
+        "en": "The GENIUS Act becomes law",
+        "zh": "GENIUS 法案成为法律"
       },
       "dek": {
-        "en": "The GENIUS Act shows why a hearing, a chamber vote, and a signed law are three different milestones.",
-        "zh": "从 GENIUS 法案可以看出：开过听证会、一院投票通过、总统签署，是三件不同的事。"
+        "en": "The Senate passed the payment-stablecoin bill on June 17, 2025. The House approved it 308–122 on July 17, with two members not voting. It became Public Law 119-27 the next day.",
+        "zh": "参议院于2025年6月17日通过这项支付型稳定币法案。众议院7月17日以308票赞成、122票反对通过，另有2人未投票。次日，它成为第119-27号公法。"
       },
       "sections": [
         {
@@ -66,8 +66,8 @@
             "zh": "2025年7月18日，法案成为法律"
           },
           "body": {
-            "en": "The GENIUS Act became Public Law 119-27 on July 18, 2025. Its subject is the regulation of payment stablecoins. GovInfo’s legislative history records Senate passage on June 17 and House passage on July 17. The approval date marks a different status from a proposal or a committee hearing.",
-            "zh": "GENIUS 法案管的是支付型稳定币，也就是一类用于支付的数字资产。它于2025年7月18日成为第119-27号公法。GovInfo 的立法记录显示，参议院先在6月17日通过，众议院再于7月17日通过。到7月18日获批时，它才从法案变成了法律，已经不只是一个提案或听证会讨论的议题。"
+            "en": "The GENIUS Act regulates payment stablecoins. It became Public Law 119-27 on July 18, 2025, after passage in both chambers. That public-law record confirms enactment; the earlier Senate and House votes record each chamber’s separate decision.",
+            "zh": "GENIUS 法案监管支付型稳定币。两院先后通过后，它于2025年7月18日成为第119-27号公法。公法记录确认它已完成立法；此前的参众两院表决记录，则分别记载了两院的决定。"
           },
           "sourceIds": [
             "genius-law"
@@ -75,12 +75,12 @@
         },
         {
           "title": {
-            "en": "Who acted: two chambers and the President",
-            "zh": "看清两院和总统各做了什么"
+            "en": "The House approved the bill 308–122",
+            "zh": "众议院以308票对122票通过"
           },
           "body": {
-            "en": "The House’s July 17 vote was 308 in favor and 122 against, with two not voting. The Clerk labels it a vote on passage. A chamber vote tells you what that chamber did; the later public-law record tells you the bill was enacted. These records answer different questions, so keep both beside the headline.",
-            "zh": "众议院7月17日的投票结果是308票赞成、122票反对，2人未投票。众议院书记官的记录写明，这次投票决定是否通过法案。它能告诉我们众议院做了什么。之后的公法记录则能确认，法案已经成为法律。读新闻标题时，把这两份记录放在一起看，才能分清进度。"
+            "en": "The House Clerk’s roll call records 308 votes in favor, 122 against and two members not voting on July 17. This was a vote on passage. The subsequent public-law record gives July 18 as the approval date.",
+            "zh": "众议院书记官记录了7月17日的表决：308票赞成、122票反对，2人未投票。这次表决决定是否通过法案。之后的公法记录将7月18日列为获批日期。"
           },
           "sourceIds": [
             "genius-house",
@@ -89,12 +89,12 @@
         },
         {
           "title": {
-            "en": "The reading habit to keep",
-            "zh": "读新闻时，先确认走到了哪一步"
+            "en": "Enactment and effective dates are separate",
+            "zh": "成法日期与生效日期须分别确认"
           },
           "body": {
-            "en": "Ask which document a headline describes: a proposal, committee action, passage in one chamber, or an enacted law. For a law, then look at its own effective-date and implementation provisions. Passing a bill and applying every provision are not necessarily the same moment. This is an institutional example, not a guide to a business’s regulatory obligations.",
-            "zh": "先问新闻说的是提出法案、委员会处理法案、一院通过，还是已经成为法律。如果已经成为法律，再看各条规定从哪天生效、执行前还要做什么。立法完成，不等于所有规定当天就开始适用。这个例子用来说明美国怎样立法，不是教企业如何满足监管要求。"
+            "en": "A law can set later dates for particular provisions and require agencies to issue implementing rules. Enactment therefore does not mean every requirement applies immediately. The law’s own text sets out its effective-date and implementation provisions.",
+            "zh": "一部法律可以为不同条款规定较晚的生效日期，也可以要求行政机构先制定实施细则。因此，完成立法不代表所有要求当天开始适用。具体生效时间和执行步骤，要看法律中的相应条款。"
           },
           "sourceIds": [
             "law-process",
@@ -103,15 +103,19 @@
         }
       ],
       "notMeans": {
-        "en": "A hearing on digital assets is not itself a stablecoin law. Nor does the enactment date alone establish the current implementation status of every requirement.",
-        "zh": "开一场数字资产听证会，不会直接产生一部稳定币法律。知道法律哪天获批，也还不能确定每一条规定现在执行到了哪一步。"
+        "en": "July 18, 2025 is the enactment date. A requirement’s effective date and subsequent implementation need to be checked separately against the law and later official records.",
+        "zh": "2025年7月18日是成法日期。具体要求何时生效、后来如何执行，须分别查阅法律条款和后续官方记录。"
       },
       "relatedHearingId": "banking-digital-assets-2025-02-26",
       "sourceIds": [
         "genius-law",
         "genius-house",
         "law-process"
-      ]
+      ],
+      "limitTitle": {
+        "en": "When particular requirements apply",
+        "zh": "具体要求从哪天适用"
+      }
     },
     {
       "id": "loper-bright-2024",
@@ -123,18 +127,18 @@
         "congress"
       ],
       "title": {
-        "en": "When the Court redrew a rule for reviewing agencies",
-        "zh": "Loper Bright 案：法院怎样判断行政机构有没有越权"
+        "en": "Loper Bright: courts must judge agency authority independently",
+        "zh": "Loper Bright 案：法院须独立判断行政机构是否越权"
       },
       "dek": {
-        "en": "Loper Bright is a concrete example of courts examining the legal limits of executive agencies.",
-        "zh": "法律含义不清时，法院应该怎样对待行政机构的解释？Loper Bright 案改变了处理这个问题的一项规则。"
+        "en": "On June 28, 2024, the Supreme Court overruled Chevron. Courts cannot defer to an agency’s legal interpretation merely because a statute is ambiguous. The Court vacated the lower-court judgments and sent the cases back for further proceedings.",
+        "zh": "2024年6月28日，最高法院推翻 Chevron 判例确立的规则：法院不能仅因法律有歧义，就直接接受行政机构的解释。最高法院撤销了下级法院判决，把相关案件交回继续审理。"
       },
       "sections": [
         {
           "title": {
-            "en": "What the Court decided",
-            "zh": "最高法院改变了什么规则"
+            "en": "Judges must interpret the law independently",
+            "zh": "法官须独立解释法律"
           },
           "body": {
             "en": "On June 28, 2024, the Supreme Court overruled Chevron in Loper Bright. Courts must exercise independent judgment about whether an agency acted within its statutory authority. They cannot defer to an agency’s interpretation merely because a statute is ambiguous.",
@@ -160,8 +164,8 @@
         },
         {
           "title": {
-            "en": "Separate the holding from a sweeping headline",
-            "zh": "判决还保留了哪些限制"
+            "en": "Lawful delegations and earlier judgments remain relevant",
+            "zh": "合法授权和既有判决仍须尊重"
           },
           "body": {
             "en": "The opinion says courts must respect lawful delegations of authority to agencies. It also says overruling Chevron does not itself call earlier cases into question merely because they used that framework. The lower-court judgments were vacated and the cases sent back for further proceedings.",
@@ -173,13 +177,17 @@
         }
       ],
       "notMeans": {
-        "en": "The decision did not abolish federal agencies or automatically erase all existing regulations. Read the actual holding and procedural result before inferring a broader policy outcome.",
-        "zh": "这项判决没有撤销联邦行政机构，也没有让所有现行行政规章自动失效。要判断它对政策的影响，先看判决内容，以及法院具体怎样处理了案件。"
+        "en": "The ruling did not abolish federal agencies or automatically invalidate existing regulations. It requires independent judicial judgment on legal questions while preserving lawful grants of authority to agencies.",
+        "zh": "判决没有撤销联邦行政机构，也没有让现行行政规章自动失效。它要求法官独立判断法律问题，同时尊重法律对行政机构的合法授权。"
       },
       "sourceIds": [
         "loper-opinion",
         "branches"
-      ]
+      ],
+      "limitTitle": {
+        "en": "What the decision left in place",
+        "zh": "判决没有改变什么"
+      }
     }
   ]
 }

@@ -320,6 +320,134 @@
         "zh": "美国政府指南：国土安全部"
       },
       "url": "https://www.usa.gov/agencies/u-s-department-of-homeland-security"
+    },
+    {
+      "id": "senate-confirmation-state",
+      "title": {
+        "en": "Senate confirmation: Marco Rubio",
+        "zh": "参议院任命表决：马尔科·鲁比奥"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00008.htm"
+    },
+    {
+      "id": "senate-confirmation-treasury",
+      "title": {
+        "en": "Senate confirmation: Scott Bessent",
+        "zh": "参议院任命表决：斯科特·贝森特"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00019.htm"
+    },
+    {
+      "id": "senate-confirmation-defense",
+      "title": {
+        "en": "Senate confirmation: Pete Hegseth",
+        "zh": "参议院任命表决：皮特·赫格塞思"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00015.htm"
+    },
+    {
+      "id": "senate-confirmation-justice",
+      "title": {
+        "en": "Senate confirmation: Todd Blanche",
+        "zh": "参议院任命表决：托德·布兰奇"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.htm"
+    },
+    {
+      "id": "senate-confirmation-interior",
+      "title": {
+        "en": "Senate confirmation: Doug Burgum",
+        "zh": "参议院任命表决：道格·伯古姆"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00026.htm"
+    },
+    {
+      "id": "senate-confirmation-agriculture",
+      "title": {
+        "en": "Senate confirmation: Brooke Rollins",
+        "zh": "参议院任命表决：布鲁克·罗林斯"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00053.htm"
+    },
+    {
+      "id": "senate-confirmation-commerce",
+      "title": {
+        "en": "Senate confirmation: Howard Lutnick",
+        "zh": "参议院任命表决：霍华德·卢特尼克"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00057.htm"
+    },
+    {
+      "id": "senate-confirmation-labor",
+      "title": {
+        "en": "Senate confirmation: Keith Sonderling",
+        "zh": "参议院任命表决：基思·桑德林"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00256.htm"
+    },
+    {
+      "id": "senate-confirmation-health-human-services",
+      "title": {
+        "en": "Senate confirmation: Robert F. Kennedy, Jr.",
+        "zh": "参议院任命表决：小罗伯特·F. 肯尼迪"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00052.htm"
+    },
+    {
+      "id": "senate-confirmation-housing-urban-development",
+      "title": {
+        "en": "Senate confirmation: Scott Turner",
+        "zh": "参议院任命表决：斯科特·特纳"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00035.htm"
+    },
+    {
+      "id": "senate-confirmation-transportation",
+      "title": {
+        "en": "Senate confirmation: Sean Duffy",
+        "zh": "参议院任命表决：肖恩·达菲"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00021.htm"
+    },
+    {
+      "id": "senate-confirmation-energy",
+      "title": {
+        "en": "Senate confirmation: Chris Wright",
+        "zh": "参议院任命表决：克里斯·赖特"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00030.htm"
+    },
+    {
+      "id": "senate-confirmation-education",
+      "title": {
+        "en": "Senate confirmation: Linda McMahon",
+        "zh": "参议院任命表决：琳达·麦克马洪"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00099.htm"
+    },
+    {
+      "id": "senate-confirmation-veterans-affairs",
+      "title": {
+        "en": "Senate confirmation: Doug Collins",
+        "zh": "参议院任命表决：道格·柯林斯"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00032.htm"
+    },
+    {
+      "id": "senate-confirmation-homeland-security",
+      "title": {
+        "en": "Senate confirmation: Markwayne Mullin",
+        "zh": "参议院任命表决：马克韦恩·穆林"
+      },
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00063.htm"
+    },
+    {
+      "id": "treasury-role",
+      "title": {
+        "en": "Treasury: responsibilities and bureaus",
+        "zh": "财政部：职责与下属机构"
+      },
+      "url": "https://home.treasury.gov/about/general-information/role-of-the-treasury"
     }
   ],
   "justices": [
@@ -530,8 +658,8 @@
         "zh": "国务院"
       },
       "mission": {
-        "en": "Leads U.S. diplomacy and foreign relations, negotiates international agreements, and provides passport and consular services.",
-        "zh": "美国的国务院主要管外交：与其他国家交涉、谈判国际协议，也办理护照、为海外美国公民提供领事服务。"
+        "en": "Handles U.S. diplomacy, negotiates international agreements, and provides consular services. It also issues passports to U.S. citizens.",
+        "zh": "美国国务院负责外交，与其他国家谈判国际协议，也办理美国护照和领事事务。"
       },
       "example": {
         "en": "A U.S. citizen applies for or renews a passport.",
@@ -541,8 +669,18 @@
       "leaderName": "Marco Rubio",
       "sourceIds": [
         "usa-state",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-state"
+      ],
+      "leaderNameZh": "马尔科·鲁比奥",
+      "leaderRole": {
+        "en": "Secretary of State",
+        "zh": "国务卿"
+      },
+      "exampleTitle": {
+        "en": "Applying for a U.S. passport",
+        "zh": "申请美国护照"
+      }
     },
     {
       "id": "treasury",
@@ -551,8 +689,8 @@
         "zh": "财政部"
       },
       "mission": {
-        "en": "Manages federal finances, including tax collection, government payments, currency and public debt.",
-        "zh": "管理联邦政府的财政，处理收税、政府付款、货币和国债等事务。"
+        "en": "Manages federal revenue, payments and debt. Its work includes collecting taxes, making government payments, and producing currency and coins.",
+        "zh": "财政部管理联邦政府的收支和债务，负责收税、支付款项，以及印制纸币和铸造硬币。"
       },
       "example": {
         "en": "A taxpayer files a federal income tax return with the IRS, a Treasury bureau.",
@@ -562,8 +700,19 @@
       "leaderName": "Scott Bessent",
       "sourceIds": [
         "usa-treasury",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-treasury",
+        "treasury-role"
+      ],
+      "leaderNameZh": "斯科特·贝森特",
+      "leaderRole": {
+        "en": "Secretary of the Treasury",
+        "zh": "财政部长"
+      },
+      "exampleTitle": {
+        "en": "Filing a federal tax return",
+        "zh": "申报联邦所得税"
+      }
     },
     {
       "id": "defense",
@@ -572,8 +721,8 @@
         "zh": "国防部"
       },
       "mission": {
-        "en": "Organizes and supports the military forces used to deter war and protect national security.",
-        "zh": "负责组织和支持军队，用军事力量防范战争，保护国家安全。"
+        "en": "Organizes, trains and equips the armed forces for national defense.",
+        "zh": "国防部负责组织、训练和装备军队，执行国防任务。"
       },
       "example": {
         "en": "The department trains and equips military personnel for national defense.",
@@ -585,8 +734,22 @@
         "usa-defense",
         "wh-cabinet",
         "usc-departments",
-        "wh-defense-title"
-      ]
+        "wh-defense-title",
+        "senate-confirmation-defense"
+      ],
+      "leaderNameZh": "皮特·赫格塞思",
+      "leaderRole": {
+        "en": "Secretary of Defense",
+        "zh": "国防部长"
+      },
+      "exampleTitle": {
+        "en": "Military training and equipment",
+        "zh": "军队训练与装备"
+      },
+      "namingNote": {
+        "en": "The White House uses “Secretary of War” for Hegseth. This guide retains Secretary of Defense, the title in his Senate confirmation and the statutory department name.",
+        "zh": "白宫把赫格塞思的职衔写为“战争部长”。本指南沿用参议院任命表决中的“国防部长”及法律规定的部门名称。"
+      }
     },
     {
       "id": "justice",
@@ -595,8 +758,8 @@
         "zh": "司法部"
       },
       "mission": {
-        "en": "Enforces federal law and conducts federal prosecutions through its lawyers and law-enforcement agencies.",
-        "zh": "负责执行联邦法律、起诉联邦案件。具体工作由检察官、律师和下属执法机构完成。"
+        "en": "Enforces federal law and brings federal prosecutions. Prosecutors present charges to a court; the court hears the case and decides it.",
+        "zh": "司法部负责联邦执法和起诉。检察官向法院提出指控；案件由法院审理，司法部不能代替法院作出判决。"
       },
       "example": {
         "en": "A federal prosecutor brings a fraud case before a court; the court decides the case.",
@@ -607,8 +770,18 @@
       "sourceIds": [
         "usa-justice",
         "wh-cabinet",
-        "doj-attorney-general"
-      ]
+        "doj-attorney-general",
+        "senate-confirmation-justice"
+      ],
+      "leaderNameZh": "托德·布兰奇",
+      "leaderRole": {
+        "en": "Attorney General",
+        "zh": "司法部长兼总检察长"
+      },
+      "exampleTitle": {
+        "en": "A federal fraud case",
+        "zh": "一起联邦欺诈案"
+      }
     },
     {
       "id": "interior",
@@ -617,8 +790,8 @@
         "zh": "内政部"
       },
       "mission": {
-        "en": "Manages public lands, national parks, wildlife and natural resources, and carries out federal responsibilities toward tribal nations.",
-        "zh": "管理公共土地、国家公园、野生生物和自然资源，也承担联邦政府对原住民部落的相关义务。"
+        "en": "Manages public lands, national parks, wildlife and natural resources. It also carries out federal responsibilities toward tribal nations.",
+        "zh": "内政部管理公共土地、国家公园、野生生物和自然资源，也履行联邦政府对原住民部落的相关义务。"
       },
       "example": {
         "en": "A family visits a national park managed through the department.",
@@ -628,8 +801,18 @@
       "leaderName": "Doug Burgum",
       "sourceIds": [
         "usa-interior",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-interior"
+      ],
+      "leaderNameZh": "道格·伯古姆",
+      "leaderRole": {
+        "en": "Secretary of the Interior",
+        "zh": "内政部长"
+      },
+      "exampleTitle": {
+        "en": "Visiting a national park",
+        "zh": "游览国家公园"
+      }
     },
     {
       "id": "agriculture",
@@ -638,8 +821,8 @@
         "zh": "农业部"
       },
       "mission": {
-        "en": "Supports agriculture, rural development, food assistance and parts of the federal food-safety system.",
-        "zh": "支持农业和农村发展，提供食品援助，并负责部分食品安全工作。"
+        "en": "Runs agriculture and rural-development programs, administers food assistance, and oversees parts of the food-safety system.",
+        "zh": "农业部既负责农业和农村发展项目，也管理食品援助，并承担部分食品安全监管工作。"
       },
       "example": {
         "en": "A household looks up how to apply for SNAP food assistance.",
@@ -649,8 +832,18 @@
       "leaderName": "Brooke Rollins",
       "sourceIds": [
         "usa-agriculture",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-agriculture"
+      ],
+      "leaderNameZh": "布鲁克·罗林斯",
+      "leaderRole": {
+        "en": "Secretary of Agriculture",
+        "zh": "农业部长"
+      },
+      "exampleTitle": {
+        "en": "Applying for food assistance",
+        "zh": "申请食品援助"
+      }
     },
     {
       "id": "commerce",
@@ -659,8 +852,8 @@
         "zh": "商务部"
       },
       "mission": {
-        "en": "Supports business activity, jobs and economic growth. Its Census Bureau publishes population and economic statistics.",
-        "zh": "支持企业发展、增加就业和促进经济增长。下属人口普查局负责发布人口和经济数据。"
+        "en": "Its Census Bureau collects and publishes population and economic data. The department also runs programs that support businesses and economic development.",
+        "zh": "商务部下属的人口普查局统计人口和经济数据。商务部也负责支持企业和经济发展的项目。"
       },
       "example": {
         "en": "A local planner uses Census data when considering where a community needs a new school.",
@@ -672,8 +865,18 @@
         "usa-commerce",
         "wh-cabinet",
         "census-identity",
-        "census-work"
-      ]
+        "census-work",
+        "senate-confirmation-commerce"
+      ],
+      "leaderNameZh": "霍华德·卢特尼克",
+      "leaderRole": {
+        "en": "Secretary of Commerce",
+        "zh": "商务部长"
+      },
+      "exampleTitle": {
+        "en": "Using population data to plan schools",
+        "zh": "用人口数据规划学校"
+      }
     },
     {
       "id": "labor",
@@ -682,8 +885,8 @@
         "zh": "劳工部"
       },
       "mission": {
-        "en": "Administers federal protections involving wages, working conditions and workplace safety, and supports workforce programs.",
-        "zh": "执行有关工资、劳动条件和工作场所安全的联邦规定，也支持就业和培训等项目。"
+        "en": "Enforces federal wage, working-condition and workplace-safety rules. Unpaid overtime and unsafe working conditions are among the issues it handles.",
+        "zh": "劳工部执行工资、劳动条件和职业安全方面的联邦规定。欠付加班费、工作场所安全隐患，都属于它的工作范围。"
       },
       "example": {
         "en": "A worker seeks information about unpaid overtime or reports a workplace safety concern.",
@@ -694,8 +897,18 @@
       "sourceIds": [
         "usa-labor",
         "wh-cabinet",
-        "dol-secretary"
-      ]
+        "dol-secretary",
+        "senate-confirmation-labor"
+      ],
+      "leaderNameZh": "基思·桑德林",
+      "leaderRole": {
+        "en": "Secretary of Labor",
+        "zh": "劳工部长"
+      },
+      "exampleTitle": {
+        "en": "Asking about unpaid overtime",
+        "zh": "加班费没拿到，向谁咨询"
+      }
     },
     {
       "id": "health-human-services",
@@ -704,8 +917,8 @@
         "zh": "卫生与公众服务部"
       },
       "mission": {
-        "en": "Works on public health, medical research, health coverage and human services through its component agencies.",
-        "zh": "通过下属机构开展公共卫生、医学研究、医疗保障和社会服务工作。"
+        "en": "Oversees public health, medical research and health-coverage programs through its agencies. These include the agency that administers Medicare.",
+        "zh": "该部通过下属机构负责公共卫生、医学研究和医疗保障。老年人常用的 Medicare 医疗保险，就由其下属机构管理。"
       },
       "example": {
         "en": "An eligible older adult uses Medicare coverage, administered through HHS’s Centers for Medicare & Medicaid Services.",
@@ -717,8 +930,18 @@
         "usa-health-human-services",
         "wh-cabinet",
         "hhs-about",
-        "hhs-divisions"
-      ]
+        "hhs-divisions",
+        "senate-confirmation-health-human-services"
+      ],
+      "leaderNameZh": "小罗伯特·F. 肯尼迪",
+      "leaderRole": {
+        "en": "Secretary of Health and Human Services",
+        "zh": "卫生与公众服务部长"
+      },
+      "exampleTitle": {
+        "en": "Using Medicare coverage",
+        "zh": "使用 Medicare 医疗保险"
+      }
     },
     {
       "id": "housing-urban-development",
@@ -727,8 +950,8 @@
         "zh": "住房与城市发展部"
       },
       "mission": {
-        "en": "Supports housing and community development and works to ensure fair access to housing.",
-        "zh": "支持住房和社区改善项目，并保障人们在获得住房时受到公平对待。"
+        "en": "Runs housing and community-development programs and addresses housing discrimination, including discrimination against renters.",
+        "zh": "该部负责住房援助和社区发展项目，也处理住房歧视问题，例如租客因受到歧视而无法租到房子。"
       },
       "example": {
         "en": "A renter finds a housing counselor or reports possible housing discrimination.",
@@ -738,8 +961,18 @@
       "leaderName": "Scott Turner",
       "sourceIds": [
         "usa-housing-urban-development",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-housing-urban-development"
+      ],
+      "leaderNameZh": "斯科特·特纳",
+      "leaderRole": {
+        "en": "Secretary of Housing and Urban Development",
+        "zh": "住房与城市发展部长"
+      },
+      "exampleTitle": {
+        "en": "Reporting housing discrimination",
+        "zh": "举报住房歧视"
+      }
     },
     {
       "id": "transportation",
@@ -748,8 +981,8 @@
         "zh": "交通运输部"
       },
       "mission": {
-        "en": "Coordinates federal transportation programs and sets safety rules for major forms of transportation.",
-        "zh": "协调联邦交通项目，为主要交通方式制定安全规定。"
+        "en": "Runs federal transportation programs and sets transportation-safety rules. Its highway-safety agency also receives reports of vehicle defects.",
+        "zh": "交通运输部管理联邦交通项目，制定交通安全规定。下属机构也处理汽车安全缺陷的报告。"
       },
       "example": {
         "en": "A driver reports a possible vehicle safety defect to the department’s highway-safety agency.",
@@ -759,8 +992,18 @@
       "leaderName": "Sean Duffy",
       "sourceIds": [
         "usa-transportation",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-transportation"
+      ],
+      "leaderNameZh": "肖恩·达菲",
+      "leaderRole": {
+        "en": "Secretary of Transportation",
+        "zh": "交通运输部长"
+      },
+      "exampleTitle": {
+        "en": "Reporting a vehicle safety defect",
+        "zh": "报告汽车安全缺陷"
+      }
     },
     {
       "id": "energy",
@@ -769,8 +1012,8 @@
         "zh": "能源部"
       },
       "mission": {
-        "en": "Develops energy policy, supports scientific research and manages federal nuclear infrastructure.",
-        "zh": "制定能源政策，资助科学研究，管理联邦核设施。"
+        "en": "Develops energy policy, funds scientific research, and manages federal nuclear infrastructure.",
+        "zh": "能源部制定能源政策，资助科研，并管理联邦核设施。"
       },
       "example": {
         "en": "A research team receives department support to study a new energy technology.",
@@ -780,8 +1023,18 @@
       "leaderName": "Chris Wright",
       "sourceIds": [
         "usa-energy",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-energy"
+      ],
+      "leaderNameZh": "克里斯·赖特",
+      "leaderRole": {
+        "en": "Secretary of Energy",
+        "zh": "能源部长"
+      },
+      "exampleTitle": {
+        "en": "Researching new energy technology",
+        "zh": "研究新的能源技术"
+      }
     },
     {
       "id": "education",
@@ -790,8 +1043,8 @@
         "zh": "教育部"
       },
       "mission": {
-        "en": "Supports educational achievement and equal access to education through federal programs and resources.",
-        "zh": "通过联邦教育项目和资源，帮助提高教育质量，让学生有平等受教育的机会。"
+        "en": "Runs federal education programs, including student financial aid, and works to protect equal access to education.",
+        "zh": "教育部负责联邦教育项目，包括学生资助，并推动学生获得平等的受教育机会。"
       },
       "example": {
         "en": "A student looks up federal student-aid information through StudentAid.gov.",
@@ -801,8 +1054,18 @@
       "leaderName": "Linda McMahon",
       "sourceIds": [
         "usa-education",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-education"
+      ],
+      "leaderNameZh": "琳达·麦克马洪",
+      "leaderRole": {
+        "en": "Secretary of Education",
+        "zh": "教育部长"
+      },
+      "exampleTitle": {
+        "en": "Finding federal student aid",
+        "zh": "查询联邦学生资助"
+      }
     },
     {
       "id": "veterans-affairs",
@@ -811,8 +1074,8 @@
         "zh": "退伍军人事务部"
       },
       "mission": {
-        "en": "Provides eligible veterans and families with health care and benefits, including education, disability compensation and home-loan support.",
-        "zh": "为符合条件的退伍军人及家属提供医疗和福利，例如教育资助、伤残补偿，以及住房贷款方面的帮助。"
+        "en": "Provides eligible veterans and families with health care, education benefits, disability compensation and home-loan support.",
+        "zh": "该部向符合条件的退伍军人及家属提供医疗、教育资助、伤残补偿和住房贷款支持。"
       },
       "example": {
         "en": "An eligible veteran receives care at a VA medical facility.",
@@ -822,8 +1085,18 @@
       "leaderName": "Doug Collins",
       "sourceIds": [
         "usa-veterans-affairs",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-veterans-affairs"
+      ],
+      "leaderNameZh": "道格·柯林斯",
+      "leaderRole": {
+        "en": "Secretary of Veterans Affairs",
+        "zh": "退伍军人事务部长"
+      },
+      "exampleTitle": {
+        "en": "Health care for veterans",
+        "zh": "退伍军人就医"
+      }
     },
     {
       "id": "homeland-security",
@@ -832,8 +1105,8 @@
         "zh": "国土安全部"
       },
       "mission": {
-        "en": "Works on border and immigration enforcement, disaster response, counterterrorism and cybersecurity.",
-        "zh": "负责边境检查和移民执法，应对灾害，防范恐怖袭击和网络安全威胁。"
+        "en": "Handles border inspections, immigration enforcement and disaster response, as well as counterterrorism and cybersecurity work.",
+        "zh": "国土安全部负责边境检查、移民执法和灾害应对，也承担反恐和网络安全工作。"
       },
       "example": {
         "en": "A traveler entering the United States goes through inspection by border officers.",
@@ -843,8 +1116,18 @@
       "leaderName": "Markwayne Mullin",
       "sourceIds": [
         "usa-homeland-security",
-        "wh-cabinet"
-      ]
+        "wh-cabinet",
+        "senate-confirmation-homeland-security"
+      ],
+      "leaderNameZh": "马克韦恩·穆林",
+      "leaderRole": {
+        "en": "Secretary of Homeland Security",
+        "zh": "国土安全部长"
+      },
+      "exampleTitle": {
+        "en": "Inspection at the U.S. border",
+        "zh": "入境时接受检查"
+      }
     }
   ],
   "courtOverview": {
@@ -852,8 +1135,8 @@
     "zh": "最高法院处理联邦法律和宪法问题，是美国最高一级的法院。它通常复审下级法院的裁决，解释法律，也可以判定某项法律违反宪法。九位大法官都由总统提名、参议院确认。"
   },
   "executiveOverview": {
-    "en": "The executive branch implements and enforces federal laws. The president leads it with support from the vice president, 15 executive departments and other agencies. The Cabinet advises the president; its membership can include officials beyond the 15 department heads.",
-    "zh": "行政部门负责执行联邦法律。总统领导这一部分政府，副总统、15个行政部和其他机构协助工作。内阁成员为总统提供建议，其中包括各部负责人，也可以包括其他官员。"
+    "en": "The president leads the executive branch, which carries out federal laws. The 15 departments handle areas such as diplomacy, taxation, defense and education. Their heads advise the president as Cabinet members; the Cabinet also includes officials who do not lead one of these departments.",
+    "zh": "总统领导行政部门，负责执行联邦法律。15个行政部分别负责外交、税收、国防、教育等事务。各部负责人都是内阁成员，向总统提供建议；内阁还包括不掌管这15个部的其他官员。"
   },
   "limitations": [
     {

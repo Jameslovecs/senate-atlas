@@ -82,7 +82,7 @@ test("brief export follows the selected event in both languages with evidence an
       for (const s of h.sources) assert.ok(out.includes(s.url));
       for (const l of h.limitations) assert.ok(out.includes(l[lang]));
       for (const q of h.questions) assert.ok(out.includes(q.text[lang]));
-      for (const key of ["whatHappened", "whyCare", "whatChanged"]) assert.ok(out.includes(h.readerGuide[key][lang]));
+      for (const key of ["whatHappened", "whyCare", "whatChanged", "whyCareTitle", "whatChangedTitle", "evidenceNote"]) assert.ok(out.includes(h.readerGuide[key][lang]));
       for (const term of h.terms) assert.ok(out.includes(term.meaning[lang]));
       for (const person of h.participants) assert.ok(out.includes(person.intro[lang]));
       for (const position of h.positions) assert.ok(out.includes(position.takeaway[lang]));

@@ -54,7 +54,7 @@ export function searchIndex(data) {
     title: m.title || (typeof m.name === "string" ? { en: m.name, zh: m.name } : m.name) || m.term,
     summary: m[summary] || m.summary || m.dek || m.definition,
     path: typeof path === "function" ? path(m) : path + m.id,
-    keywords: [textOf(m.role), textOf(m.role, "zh"), m.leaderName || ""].join(" "),
+    keywords: [textOf(m.role), textOf(m.role, "zh"), m.leaderName || "", m.leaderNameZh || "", textOf(m.leaderRole), textOf(m.leaderRole, "zh")].join(" "),
   }));
   add(data.learning.lessons, "lesson", "learn/");
   add(data.learning.glossary, "term", (m) => route("glossary", { term: m.id }), "definition");
@@ -134,6 +134,12 @@ export function validateCivics(data) {
       bilingual(row.summary || row.mission, row.id);
     }
   }
+  for (const department of data.government.departments) {
+    bilingual(department.leaderRole, department.id + " leader role");
+    bilingual(department.exampleTitle, department.id + " example title");
+    bilingual(department.example, department.id + " example");
+    if (!department.leaderName || !department.leaderNameZh) fail("missing department leader name");
+  }
   if (data.learning.lessons.length !== 6 || data.learning.lessons.reduce((sum, l) => sum + l.minutes, 0) !== 30) fail("30-minute curriculum");
   for (const group of [data.learning.lessons, data.learning.scenarios, data.learning.glossary]) {
     unique(group, "learning record");
@@ -158,10 +164,13 @@ export function validateCivics(data) {
   }
   unique(data.events.events, "event");
   for (const event of data.events.events) {
-    bilingual(event.title, event.id); bilingual(event.dek, event.id);
+    bilingual(event.title, event.id); bilingual(event.dek, event.id); bilingual(event.limitTitle, event.id);
     checkSources(event, data.events.sources);
     if (event.relatedHearingId && !data.hearings.some((h) => h.id === event.relatedHearingId)) fail("event hearing link");
     event.sections.forEach((s) => { bilingual(s.title, event.id); bilingual(s.body, event.id); checkSources({ ...s, id: event.id }, data.events.sources); });
+  }
+  for (const hearing of data.hearings) {
+    if (hearing.relatedEventId && !data.events.events.some((event) => event.id === hearing.relatedEventId)) fail("hearing event link");
   }
   return true;
 }

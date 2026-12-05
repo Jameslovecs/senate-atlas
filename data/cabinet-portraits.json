@@ -1,0 +1,351 @@
+{
+  "reviewedAt": "2026-12-04",
+  "assets": [
+    {
+      "id": "portrait-cabinet-state",
+      "path": "media/cabinet/state.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-state",
+      "departmentId": "state",
+      "name": "Marco Rubio",
+      "alt": {
+        "en": "Official portrait of Marco Rubio",
+        "zh": "Marco Rubio 的官方肖像照"
+      },
+      "caption": {
+        "en": "Marco Rubio — portrait published on the White House Cabinet page.",
+        "zh": "Marco Rubio——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Marco-Rubio.jpeg?resize=453,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-treasury",
+      "path": "media/cabinet/treasury.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-treasury",
+      "departmentId": "treasury",
+      "name": "Scott Bessent",
+      "alt": {
+        "en": "Official portrait of Scott Bessent",
+        "zh": "Scott Bessent 的官方肖像照"
+      },
+      "caption": {
+        "en": "Scott Bessent — portrait published on the White House Cabinet page.",
+        "zh": "Scott Bessent——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Scott-Bessent.jpeg?resize=428,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-defense",
+      "path": "media/cabinet/defense.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-defense",
+      "departmentId": "defense",
+      "name": "Pete Hegseth",
+      "alt": {
+        "en": "Official portrait of Pete Hegseth",
+        "zh": "Pete Hegseth 的官方肖像照"
+      },
+      "caption": {
+        "en": "Pete Hegseth — portrait published on the White House Cabinet page.",
+        "zh": "Pete Hegseth——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Pete-Hegseth.jpeg?resize=464,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-justice",
+      "path": "media/cabinet/justice.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-justice",
+      "departmentId": "justice",
+      "name": "Todd Blanche",
+      "alt": {
+        "en": "Official portrait of Todd Blanche",
+        "zh": "Todd Blanche 的官方肖像照"
+      },
+      "caption": {
+        "en": "Todd Blanche — portrait published on the White House Cabinet page.",
+        "zh": "Todd Blanche——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.justice.gov/ag/staff-profile/meet-attorney-general",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/04/Todd-Blanche.jpg?resize=499,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-interior",
+      "path": "media/cabinet/interior.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-interior",
+      "departmentId": "interior",
+      "name": "Doug Burgum",
+      "alt": {
+        "en": "Official portrait of Doug Burgum",
+        "zh": "Doug Burgum 的官方肖像照"
+      },
+      "caption": {
+        "en": "Doug Burgum — portrait published on the White House Cabinet page.",
+        "zh": "Doug Burgum——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Doug-Burgum.jpeg?resize=400,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-agriculture",
+      "path": "media/cabinet/agriculture.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-agriculture",
+      "departmentId": "agriculture",
+      "name": "Brooke Rollins",
+      "alt": {
+        "en": "Official portrait of Brooke Rollins",
+        "zh": "Brooke Rollins 的官方肖像照"
+      },
+      "caption": {
+        "en": "Brooke Rollins — portrait published on the White House Cabinet page.",
+        "zh": "Brooke Rollins——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Brooke-Rollins.jpeg?resize=480,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-commerce",
+      "path": "media/cabinet/commerce.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-commerce",
+      "departmentId": "commerce",
+      "name": "Howard Lutnick",
+      "alt": {
+        "en": "Official portrait of Howard Lutnick",
+        "zh": "Howard Lutnick 的官方肖像照"
+      },
+      "caption": {
+        "en": "Howard Lutnick — portrait published on the White House Cabinet page.",
+        "zh": "Howard Lutnick——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Howard-Lutnick.jpeg?resize=464,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-labor",
+      "path": "media/cabinet/labor.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-labor",
+      "departmentId": "labor",
+      "name": "Keith Sonderling",
+      "alt": {
+        "en": "Official portrait of Keith Sonderling",
+        "zh": "Keith Sonderling 的官方肖像照"
+      },
+      "caption": {
+        "en": "Keith Sonderling — portrait published on the White House Cabinet page.",
+        "zh": "Keith Sonderling——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.dol.gov/agencies/osec/keith-sonderling",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/04/Keith-Sonderling.jpg?resize=464,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-health-human-services",
+      "path": "media/cabinet/health-human-services.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-health-human-services",
+      "departmentId": "health-human-services",
+      "name": "Robert F. Kennedy, Jr.",
+      "alt": {
+        "en": "Official portrait of Robert F. Kennedy, Jr.",
+        "zh": "Robert F. Kennedy, Jr. 的官方肖像照"
+      },
+      "caption": {
+        "en": "Robert F. Kennedy, Jr. — portrait published on the White House Cabinet page.",
+        "zh": "Robert F. Kennedy, Jr.——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Robert-F-Kennedy-Jr.jpeg?resize=450,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-housing-urban-development",
+      "path": "media/cabinet/housing-urban-development.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-housing-urban-development",
+      "departmentId": "housing-urban-development",
+      "name": "Scott Turner",
+      "alt": {
+        "en": "Official portrait of Scott Turner",
+        "zh": "Scott Turner 的官方肖像照"
+      },
+      "caption": {
+        "en": "Scott Turner — portrait published on the White House Cabinet page.",
+        "zh": "Scott Turner——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Scott-Turner.jpeg?resize=480,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-transportation",
+      "path": "media/cabinet/transportation.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-transportation",
+      "departmentId": "transportation",
+      "name": "Sean Duffy",
+      "alt": {
+        "en": "Official portrait of Sean Duffy",
+        "zh": "Sean Duffy 的官方肖像照"
+      },
+      "caption": {
+        "en": "Sean Duffy — portrait published on the White House Cabinet page.",
+        "zh": "Sean Duffy——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Sean-Duffy.jpeg?resize=478,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-energy",
+      "path": "media/cabinet/energy.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-energy",
+      "departmentId": "energy",
+      "name": "Chris Wright",
+      "alt": {
+        "en": "Official portrait of Chris Wright",
+        "zh": "Chris Wright 的官方肖像照"
+      },
+      "caption": {
+        "en": "Chris Wright — portrait published on the White House Cabinet page.",
+        "zh": "Chris Wright——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Chris-Wright.jpeg?resize=480,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-education",
+      "path": "media/cabinet/education.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-education",
+      "departmentId": "education",
+      "name": "Linda McMahon",
+      "alt": {
+        "en": "Official portrait of Linda McMahon",
+        "zh": "Linda McMahon 的官方肖像照"
+      },
+      "caption": {
+        "en": "Linda McMahon — portrait published on the White House Cabinet page.",
+        "zh": "Linda McMahon——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Linda-McMahon.jpg?resize=600,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-veterans-affairs",
+      "path": "media/cabinet/veterans-affairs.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-veterans-affairs",
+      "departmentId": "veterans-affairs",
+      "name": "Doug Collins",
+      "alt": {
+        "en": "Official portrait of Doug Collins",
+        "zh": "Doug Collins 的官方肖像照"
+      },
+      "caption": {
+        "en": "Doug Collins — portrait published on the White House Cabinet page.",
+        "zh": "Doug Collins——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/02/Doug-Collins.jpeg?resize=480,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "id": "portrait-cabinet-homeland-security",
+      "path": "media/cabinet/homeland-security.jpg",
+      "kind": "portrait",
+      "personId": "cabinet-homeland-security",
+      "departmentId": "homeland-security",
+      "name": "Markwayne Mullin",
+      "alt": {
+        "en": "Official portrait of Markwayne Mullin",
+        "zh": "Markwayne Mullin 的官方肖像照"
+      },
+      "caption": {
+        "en": "Markwayne Mullin — portrait published on the White House Cabinet page.",
+        "zh": "Markwayne Mullin——白宫内阁页面刊载的肖像照。"
+      },
+      "sourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "identitySourceUrl": "https://www.whitehouse.gov/administration/cabinet/",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/03/Markwayne-Mullin.jpg?resize=464,600",
+      "credit": "The White House / U.S. government",
+      "license": "Public domain (U.S. government work)",
+      "licenseUrl": "https://www.whitehouse.gov/copyright/",
+      "reviewedAt": "2026-12-04"
+    }
+  ],
+  "missing": []
+}

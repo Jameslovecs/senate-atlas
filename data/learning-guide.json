@@ -207,8 +207,8 @@
         },
         {
           "title": {
-            "en": "Federal is not the whole map",
-            "zh": "还要看归哪一级政府管"
+            "en": "Federal, state and local responsibilities",
+            "zh": "联邦、州与地方政府各有职责"
           },
           "body": {
             "en": "There is also a separate question: which level of government is involved? States have their own governments and courts, and local governments handle local responsibilities. A state court is not simply a field office of the federal judiciary. For a story about a school, road, or permit, first locate the responsible government and rule. Then ask which branch can make, implement, or review that decision.",
@@ -271,8 +271,8 @@
     {
       "id": "house-senate",
       "title": {
-        "en": "House and Senate: two different kinds of representation",
-        "zh": "众议院和参议院有什么不同"
+        "en": "Senate seats are equal by state; House seats follow population",
+        "zh": "参议院每州两席，众议院按人口分配"
       },
       "dek": {
         "en": "Both chambers matter, but they represent people differently and have some different jobs.",
@@ -385,8 +385,8 @@
       "sections": [
         {
           "title": {
-            "en": "An idea needs a legislative vehicle",
-            "zh": "先由议员正式提出法案"
+            "en": "A member of Congress introduces a bill",
+            "zh": "议员先向国会提出法案"
           },
           "body": {
             "en": "A bill is a proposed law or proposed change to a law. A member introduces it in the House or Senate, and it is usually referred to a relevant committee. Introduction puts a proposal into the process; it does not guarantee a hearing, a vote, or passage. Imagine a proposed repair-label requirement for appliances: a sponsor's announcement alone changes no customer's legal obligations.",
@@ -517,12 +517,12 @@
         },
         {
           "title": {
-            "en": "Authority also needs resources and scrutiny",
-            "zh": "有权执行，也要有经费并接受检查"
+            "en": "The president requests funding; Congress considers appropriations",
+            "zh": "总统提出预算，国会审议拨款"
           },
           "body": {
-            "en": "The president's budget request is a proposal, not permission to spend every requested dollar. Congress provides appropriations through law. Congress also uses hearings and investigations to examine agency conduct; courts resolve legal disputes within their jurisdiction. For the imagined labeling policy, ask four practical questions: who has authority, what document is final, when does it operate, and which institution can check it?",
-            "zh": "总统提交预算，是向国会提出用钱的计划，并不是获准花掉其中每一笔钱。国会通过拨款法律，决定允许政府怎样用钱。国会还可以开听证会、进行调查，检查行政机构的做法；法院可以审理自己有权处理的法律争议。看一项标签政策时，可以问：谁有权制定要求？哪份文件是最终版本？从哪天执行？谁能监督或审查？"
+            "en": "A presidential budget is a request for funding. It does not authorize the requested spending. Congress provides appropriations through law, and uses hearings and investigations to examine how agencies carry out their duties. Courts hear legal challenges within their jurisdiction. In the appliance-label example, the agency needs both legal authority and funding to carry out the program.",
+            "zh": "总统的预算是一份用钱计划，不能凭这份计划直接花钱。国会须通过拨款立法，也会开听证会、进行调查，检查行政机构如何执行法律。法院则审理有权受理的法律争议。以家电标签项目为例，行政机构既要有法律授权，也要有经费才能实施。"
           }
         }
       ],

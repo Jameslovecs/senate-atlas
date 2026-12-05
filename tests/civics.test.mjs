@@ -59,6 +59,8 @@ test("site search finds bilingual institutions, lessons, and events with distinc
   const treasury = searchCivics(data, "财政部")[0];
   assert.equal(treasury.id, "department:treasury");
   assert.equal(parseHash(treasury.path).params.department, "treasury");
+  assert.equal(searchCivics(data, "贝森特")[0].id, "department:treasury");
+  assert.equal(searchCivics(data, "Marco Rubio")[0].id, "department:state");
   assert.ok(searchCivics(data, "Loper Bright").some((r) => r.id === "event:loper-bright-2024"));
   assert.ok(searchCivics(data, "impeachment").some((r) => r.category === "term"));
   assert.equal(searchCivics(data, "  ").length, 0);
@@ -106,7 +108,15 @@ test("all new screens and every House profile render in both languages without m
     for (const branch of ["congress", "executive", "court"]) {
       const html = render("institutions", lang, { branch });
       assert.doesNotMatch(html, /undefined|\[object Object\]/);
-      if (branch === "executive") assert.equal((html.match(/class="department /g) || []).length, 15);
+      if (branch === "executive") {
+        assert.equal((html.match(/class="department /g) || []).length, 15);
+        for (const d of data.government.departments) {
+          const summary = html.split('id="department-' + d.id + '"')[1].split("</summary>")[0];
+          assert.ok(summary.includes("media/cabinet/" + d.id + ".jpg"), d.id);
+          assert.ok(summary.includes(d.leaderName), d.id);
+          assert.ok(summary.includes(d.leaderRole[lang]), d.id);
+        }
+      }
       if (branch === "court") assert.equal((html.match(/class="justice-card"/g) || []).length, 9);
     }
   }

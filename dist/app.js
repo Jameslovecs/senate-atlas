@@ -1,4 +1,4 @@
-import { messages, partyKey, glossary } from "./i18n.js?v=8668e7ea8aa4";
+import { messages, partyKey, glossary } from "./i18n.js?v=c8a79ae99479";
 import {
   committeeId,
   filterMembers,
@@ -8,15 +8,15 @@ import {
   validateStoredIds,
   safeUrl,
   sortMembers,
-} from "./model.js?v=8668e7ea8aa4";
-import { renderHearingRoom } from "./hearings.js?v=8668e7ea8aa4";
-import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=8668e7ea8aa4";
-import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=8668e7ea8aa4";
+} from "./model.js?v=c8a79ae99479";
+import { renderHearingRoom } from "./hearings.js?v=c8a79ae99479";
+import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=c8a79ae99479";
+import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=c8a79ae99479";
 import {
   selectHearing,
   hearingBriefMarkdown,
   hearingPermalink,
-} from "./hearing-model.js?v=8668e7ea8aa4";
+} from "./hearing-model.js?v=c8a79ae99479";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (v) =>

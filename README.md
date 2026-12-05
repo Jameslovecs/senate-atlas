@@ -10,7 +10,7 @@
 - **30-minute starter guide:** six five-minute lessons, knowledge checks with explanations, browser-saved progress, and a downloadable full guide in English or Chinese.
 - **Three-branch explorer:** Congress, the presidency, and federal courts, with six interactive decision scenarios covering legislation, executive orders, litigation, shutdowns, appointments, and impeachment.
 - **Congress directory:** 100 senators and 439 current House members. Search names, Chinese summaries, state/territory, party, chamber, voting role, and House district. The House snapshot distinguishes 433 occupied voting seats, two vacancies, and six additional nonvoting members.
-- **People and institutions:** nine Supreme Court justices, President and Vice President, and 15 executive departments with verified current leaders, responsibilities, everyday examples, and official sources.
+- **People and institutions:** nine Supreme Court justices, President and Vice President, and 15 executive departments with portraits of all 15 verified current leaders, bilingual names and titles, responsibilities, concrete examples, and official sources.
 - **Real photographs:** 426 House portraits, all nine justices, President/VP, Jensen Huang, and three building exteriors, alongside the existing Senate portraits. Every new photograph has a public source and license credit. Images load locally without third-party tracking.
 - **Event context:** four hearing briefings and two historical worked examples: the GENIUS Act's enactment and the Loper Bright decision. Every event has an explicit date and primary sources.
 - **Hearing room:** select an actual hearing and immediately read what happened, why it matters, and what changed. Participant cards show portraits, short backgrounds, plain-language positions, and obvious biography links. Expand term definitions, source statements, and optional follow-up questions; download the same material as Markdown, print, or share a permalink. No prompt input is required.
@@ -80,7 +80,7 @@ This is a reviewed snapshot, not an automatic political intelligence or live new
 
 Ten House members lack a matched full biography. Darline Graham's Senate biography remains unverified. Missing committee assignments are explicitly labeled. Historical biographies and portraits do not establish a current office.
 
-Thirteen House portraits and twelve other hearing-witness portraits are unavailable in the reviewed photo set. The site uses labeled initials in those cases. The 441 added images occupy about 27 MB in the repository; pages load only the pictures they use, with lazy loading below the fold. See [photo sources](https://jameslovecs.github.io/senate-atlas/#photos) and [image license notices](NOTICE.md).
+All 15 executive department heads have verified official portraits. Thirteen House portraits and twelve other hearing-witness portraits are unavailable in the reviewed photo set. The site uses labeled initials in those cases. The 456 added images occupy about 28 MB in the repository; pages load only the pictures they use, with lazy loading below the fold. See [photo sources](https://jameslovecs.github.io/senate-atlas/#photos) and [image license notices](NOTICE.md).
 
 Validate the photo registry with `python3 scripts/refresh-media.py --check`. The registry lists exact approved source images; follow the script's help to restore missing local files. Do not replace a missing portrait with a predecessor's photograph.
 
@@ -117,3 +117,9 @@ No paid services were enabled. A purchased domain is optional.
 ## Corrections
 
 Open an [issue](https://github.com/Jameslovecs/senate-atlas/issues) with the affected page, the exact fact, a primary source, and its date. See [CONTRIBUTING.md](CONTRIBUTING.md) and [NOTICE.md](NOTICE.md). Original code and editorial work are MIT licensed. This independent project is not affiliated with the U.S. government or a political party.
+
+## Editorial approach
+
+The December 4 revision studied six examples from three complementary publications: Ballotpedia for profile structure, AP for action-led reporting, and BBC News 中文 for clear explanations and attribution. The result is original English and Chinese copy, with factual claims still sourced to official records. See [the benchmark study](docs/EDITORIAL_BENCHMARKS.md), [the copy audit](docs/COPY_AUDIT.md), and [the applied writing rules](docs/PLAIN_LANGUAGE.md).
+
+To update a department head, review `data/government.json` and the matching portrait in `data/cabinet-portraits.json` together. Builds reject a photo whose recorded name differs from the current leader. Photo restoration and checks cover both image registries: `python3 scripts/refresh-media.py --check` (or `--download` to restore missing files).
