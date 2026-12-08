@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,8 +19,13 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
+      - name: Refresh public news headlines
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/refresh-news.py
       - name: Validate source and data
-        run: npm run check
+        run: |
+          npm run check
+          python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Build static site
         run: npm run build
       - name: Check build assets

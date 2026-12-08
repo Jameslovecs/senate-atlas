@@ -178,6 +178,8 @@ const dataset = {
   topics,
   questions,
   usMap,
+  news: await read("data/news.json"),
+  newsWire: await read("data/news-wire.json"),
 };
 validateMedia(media, new Set([...all, ...house.members, ...government.justices, ...government.executiveLeaders, ...hearings.flatMap((h) => h.participants), ...government.departments.map((d) => ({ id: "cabinet-" + d.id }))].map((p) => p.id)));
 for (const asset of media.assets) {
@@ -218,6 +220,8 @@ const sourceFiles = [
   "state-map-model.js",
   "state-map.css",
   "analytics.js",
+  "news.js",
+  "news.css",
 ];
 const sourceContents = new Map(await Promise.all(sourceFiles.map(async (file) => [file, await readFile("src/" + file, "utf8")])));
 // GitHub Pages caches static files. Version the whole UI bundle so returning
@@ -232,6 +236,7 @@ for (const [file, source] of sourceContents) {
   await writeFile("dist/" + file, output);
 }
 await writeFile("dist/data.json", JSON.stringify(dataset));
+await writeFile("dist/news-wire.json", JSON.stringify(dataset.newsWire));
 await writeFile("dist/.nojekyll", "");
 await cp("dist/index.html", "dist/404.html");
 await buildAnalytics(dataset);

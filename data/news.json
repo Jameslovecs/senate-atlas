@@ -1,0 +1,197 @@
+{
+  "reviewedAt": "2026-12-08",
+  "items": [
+    {
+      "id": "house-funding-proposal-2026-12-08",
+      "category": "congress",
+      "date": "2026-12-08",
+      "title": {
+        "en": "House appropriators release a new government funding proposal",
+        "zh": "众议院拨款委员会公布新一轮政府拨款方案"
+      },
+      "summary": {
+        "en": "The House Appropriations Committee released a package combining temporary funding with full-year appropriations for the legislative branch, military construction and veterans' affairs. The committee's announcement describes a proposal; it does not establish that both chambers have passed it or that the president has signed it.",
+        "zh": "众议院拨款委员会公布新方案：部分政府支出继续靠临时拨款维持，国会运作、军事建设和退伍军人事务则安排全年经费。现有拨款将在12月11日到期，方案仍需两院通过并由总统签署。"
+      },
+      "status": {
+        "en": "Proposal released",
+        "zh": "方案已公布"
+      },
+      "next": {
+        "en": "Watch for House and Senate votes and any changes to the text before the December 11 funding deadline.",
+        "zh": "接下来关注两院是否表决、是否修改文本，以及能否赶在12月11日现有拨款到期前完成立法。"
+      },
+      "sourceName": "House Appropriations Committee",
+      "sourceUrl": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
+      "contextPath": "learn/bill-law"
+    },
+    {
+      "id": "arizona-voter-registration-2026-12-08",
+      "category": "courts",
+      "date": "2026-12-08",
+      "title": {
+        "en": "Supreme Court hears Arizona voter-registration dispute",
+        "zh": "最高法院就亚利桑那州选民登记争议举行口头辩论"
+      },
+      "summary": {
+        "en": "The Supreme Court docket records oral argument on December 8 in Republican National Committee v. Mi Familia Vota, a dispute over Arizona voting rules. Lawyers for the Republican National Committee, the federal government and the respondents presented their arguments; this procedural step is not a ruling.",
+        "zh": "最高法院12月8日听取亚利桑那州选民登记案的口头辩论。共和党全国委员会、联邦政府和被申请方的律师分别陈述意见，法院尚未在本次核对的案卷中公布判决。"
+      },
+      "status": {
+        "en": "Oral argument held",
+        "zh": "已举行口头辩论"
+      },
+      "next": {
+        "en": "Follow the case docket for an opinion or further order. No decision date is stated in the reviewed entry.",
+        "zh": "后续看法院是否发布判决或其他命令。本次核对的案卷条目没有给出判决日期。"
+      },
+      "sourceName": "Supreme Court · Docket 25-1017",
+      "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1017.html",
+      "contextPath": "learn/courts"
+    },
+    {
+      "id": "rotor-aviation-agreement-2026-12-07",
+      "category": "congress",
+      "date": "2026-12-07",
+      "title": {
+        "en": "House and Senate negotiators agree on aviation safety bill",
+        "zh": "两院谈判代表就航空安全法案达成协议"
+      },
+      "summary": {
+        "en": "Republican and Democratic leaders of four congressional committees announced a deal combining provisions of the ROTOR and ALERT bills. Their agreement would expand aircraft traffic-alert equipment requirements and strengthen coordination between the FAA and Defense Department; it still requires legislative action.",
+        "zh": "国会四个委员会的共和党和民主党负责人宣布，就整合 ROTOR 和 ALERT 两项法案达成协议。方案拟扩大飞机配备周边航空器预警设备的要求，并加强联邦航空局与国防部的协调；谈妥方案后，仍须完成立法程序。"
+      },
+      "status": {
+        "en": "Bipartisan agreement",
+        "zh": "两党达成协议"
+      },
+      "next": {
+        "en": "The committee says the text is expected to be considered in a broader year-end package. Watch for the actual votes and final enacted text.",
+        "zh": "委员会称，方案预计将纳入年底的一揽子法案审议。下一步要看实际表决和最终成法文本。"
+      },
+      "sourceName": "Senate Commerce Committee · bipartisan announcement",
+      "sourceUrl": "https://www.commerce.senate.gov/press/rep/release/key-congressional-leaders-announce-deal-on-rotor-act/",
+      "contextPath": "learn/bill-law"
+    },
+    {
+      "id": "lutnick-hearing-request-2026-12-03",
+      "category": "congress",
+      "date": "2026-12-03",
+      "title": {
+        "en": "Cantwell seeks a joint hearing with Commerce Secretary Lutnick",
+        "zh": "坎特韦尔要求两委员会联合听取商务部长作证"
+      },
+      "summary": {
+        "en": "Senator Maria Cantwell asked Banking Chair Tim Scott and Commerce Chair Ted Cruz to hold a joint public hearing with Howard Lutnick on December 17. Her letter raises concerns about AI-chip export oversight; it records her request and allegations, not an established committee finding or a confirmed hearing schedule.",
+        "zh": "参议员玛丽亚·坎特韦尔要求银行委员会和商务委员会12月17日联合举行听证会，请商务部长霍华德·卢特尼克说明人工智能芯片出口监管情况。她在信中提出质疑；目前这是一项听证请求，尚不是正式排期。"
+      },
+      "status": {
+        "en": "Hearing requested",
+        "zh": "已提出听证请求"
+      },
+      "next": {
+        "en": "Check whether either committee publishes a hearing notice, witness list or response to the request.",
+        "zh": "后续关注委员会是否发布正式听证通知、证人名单，或对这封信作出回应。"
+      },
+      "sourceName": "Senate Commerce Committee · Cantwell letter",
+      "sourceUrl": "https://www.commerce.senate.gov/press/dem/release/cantwell-requests-senate-banking-commerce-committees-jointly-convene-public-hearing-with-commerce-secretary-lutnick-on-december-17/",
+      "contextPath": "learn/reading-news"
+    },
+    {
+      "id": "faa-ground-stop-oversight-2026-12-02",
+      "category": "executive",
+      "date": "2026-12-02",
+      "title": {
+        "en": "Senators question Duffy about the nationwide ground stop",
+        "zh": "参议院就全国停飞事件询问交通部长达菲"
+      },
+      "summary": {
+        "en": "The Senate aviation subcommittee questioned Transportation Secretary Sean Duffy about the November 13 nationwide ground stop following a telecommunications disruption. The committee says the hearing also examined the department's request for additional air-traffic-control modernization funding.",
+        "zh": "参议院航空小组委员会请交通部长肖恩·达菲说明：11月13日一次通信故障，为何导致全国航班暂停起飞。委员会公告称，听证会还审查了交通部为升级空中交通管制系统提出的追加经费要求。"
+      },
+      "status": {
+        "en": "Oversight hearing held",
+        "zh": "已举行监督听证会"
+      },
+      "next": {
+        "en": "Follow the FAA's explanation of the failure and any funding decisions. A hearing alone does not approve additional spending.",
+        "zh": "接下来关注联邦航空局对故障的解释，以及国会是否批准追加经费。举行听证会本身不等于拨款获批。"
+      },
+      "sourceName": "Senate Commerce Committee · aviation subcommittee",
+      "sourceUrl": "https://www.commerce.senate.gov/press/rep/release/aviation-subcommittee-chairman-moran-holds-hearing-with-secretary-duffy-on-recent-faa-ground-stop-atc-modernization/",
+      "contextPath": "learn/executive-agencies"
+    },
+    {
+      "id": "iran-funding-amendment-2026-12-01",
+      "category": "foreign",
+      "date": "2026-12-01",
+      "title": {
+        "en": "Three senators propose limits on funding military action against Iran",
+        "zh": "三名参议员提出限制对伊朗军事行动拨款的修正案"
+      },
+      "summary": {
+        "en": "Senators Tammy Duckworth, Tim Kaine and Jeff Merkley announced an amendment to bar funding for military force against Iran without congressional authorization, with specified exceptions. Duckworth's office says it would also require recurring Defense and State Department reports; the announcement does not show that the amendment has passed.",
+        "zh": "塔米·达克沃思、蒂姆·凯恩和杰夫·默克利宣布一项修正案，拟在国会授权前禁止为对伊朗使用武力提供经费，同时保留若干例外。达克沃思办公室称，方案还要求国防部和国务院定期提交报告；这份公告并不代表修正案已经通过。"
+      },
+      "status": {
+        "en": "Amendment proposed",
+        "zh": "提出修正案"
+      },
+      "next": {
+        "en": "Watch whether the amendment is brought to a vote or included in a funding agreement, and whether its text changes.",
+        "zh": "后续看修正案是否进入表决、是否被纳入拨款协议，以及条文有无修改。"
+      },
+      "sourceName": "Office of Senator Tammy Duckworth",
+      "sourceUrl": "https://www.duckworth.senate.gov/news/press-releases/duckworth-kaine-merkley-announce-new-amendment-to-cut-off-funding-from-trumps-illegal-iran-war",
+      "contextPath": "learn/branches"
+    },
+    {
+      "id": "fed-december-meeting-2026-12-08",
+      "category": "economy",
+      "date": "2026-12-08",
+      "title": {
+        "en": "Fed holds December 8–9 policy meeting; announcement due Wednesday",
+        "zh": "美联储举行两天议息会议，周三公布结果"
+      },
+      "summary": {
+        "en": "The Federal Reserve calendar lists a two-day policy meeting on December 8–9, with the announcement scheduled for 2 p.m. Eastern on December 9. The calendar gives a timetable, not a decision to raise or lower interest rates.",
+        "zh": "美联储日程列明，12月8日至9日举行议息会议，结果定于9日美东时间下午2点公布。日程只说明何时开会和公布消息，不能据此说已经加息或降息。"
+      },
+      "status": {
+        "en": "Policy announcement pending",
+        "zh": "等待政策结果"
+      },
+      "next": {
+        "en": "Read the December 9 statement and the 2:30 p.m. Eastern press conference; meeting minutes are scheduled for December 30.",
+        "zh": "接下来看12月9日的政策声明及美东时间下午2点半的记者会。会议纪要安排在12月30日公布。"
+      },
+      "sourceName": "Federal Reserve Board · December calendar",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "contextPath": "learn/reading-news"
+    },
+    {
+      "id": "third-country-removals-brief-2026-12-01",
+      "category": "immigration",
+      "date": "2026-12-01",
+      "title": {
+        "en": "Third-country deportation case heads toward December 9 argument",
+        "zh": "第三国遣返案将于12月9日辩论，政府已递交答复"
+      },
+      "summary": {
+        "en": "The Supreme Court docket records a December 1 government reply in Department of Homeland Security v. D. V. D., with argument scheduled for December 9. The case concerns the legality of the government’s third-country removal guidance and the lower court’s authority to hear the challenge and grant relief.",
+        "zh": "最高法院案卷显示，在国土安全部诉 D. V. D. 案中，政府于12月1日递交答复，口头辩论定于12月9日举行。争点包括政府的第三国遣返指引是否合法，以及下级法院是否有权受理并作出相关裁定。"
+      },
+      "status": {
+        "en": "Reply filed; argument scheduled",
+        "zh": "已提交答复，等待辩论"
+      },
+      "next": {
+        "en": "Follow the December 9 argument and subsequent docket entries. The reviewed docket does not contain a final merits decision.",
+        "zh": "接下来关注12月9日的辩论和之后的案卷更新。截至本次核对，案卷尚未列出对案件实体争议的最终判决。"
+      },
+      "sourceName": "Supreme Court · Docket 26-426",
+      "sourceUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html",
+      "contextPath": "learn/courts"
+    }
+  ]
+}

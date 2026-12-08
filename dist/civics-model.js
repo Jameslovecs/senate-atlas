@@ -1,5 +1,5 @@
-import { normalize, route, validateStoredIds } from "./model.js?v=2cba48fd759a";
-import { states } from "./i18n.js?v=2cba48fd759a";
+import { normalize, route, validateStoredIds } from "./model.js?v=a073aa25cd70";
+import { states } from "./i18n.js?v=a073aa25cd70";
 
 export const territories = {
   DC: ["District of Columbia", "哥伦比亚特区"],

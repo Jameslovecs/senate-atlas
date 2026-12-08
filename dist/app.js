@@ -1,4 +1,5 @@
-import { messages, partyKey, glossary } from "./i18n.js?v=2cba48fd759a";
+import { renderNews, renderSidebar } from "./news.js?v=a073aa25cd70";
+import { messages, partyKey, glossary } from "./i18n.js?v=a073aa25cd70";
 import {
   committeeId,
   filterMembers,
@@ -8,19 +9,19 @@ import {
   validateStoredIds,
   safeUrl,
   sortMembers,
-} from "./model.js?v=2cba48fd759a";
-import { renderHearingRoom } from "./hearings.js?v=2cba48fd759a";
-import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=2cba48fd759a";
-import { stateMapRoute, mapStateLabel } from "./state-map-model.js?v=2cba48fd759a";
-import { trackPageView, analyticsDisabled, ANALYTICS_OPTOUT } from "./analytics.js?v=2cba48fd759a";
-import { renderDiscoveryView, discoveryTitle } from "./discovery.js?v=2cba48fd759a";
-import { cleanFollowState, toggleFollow, markTopicRead, cleanNotebook, addNotebookQuestion, topicMarkdown, questionLimit } from "./discovery-model.js?v=2cba48fd759a";
-import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=2cba48fd759a";
+} from "./model.js?v=a073aa25cd70";
+import { renderHearingRoom } from "./hearings.js?v=a073aa25cd70";
+import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=a073aa25cd70";
+import { stateMapRoute, mapStateLabel } from "./state-map-model.js?v=a073aa25cd70";
+import { trackPageView, analyticsDisabled, ANALYTICS_OPTOUT } from "./analytics.js?v=a073aa25cd70";
+import { renderDiscoveryView, discoveryTitle } from "./discovery.js?v=a073aa25cd70";
+import { cleanFollowState, toggleFollow, markTopicRead, cleanNotebook, addNotebookQuestion, topicMarkdown, questionLimit } from "./discovery-model.js?v=a073aa25cd70";
+import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=a073aa25cd70";
 import {
   selectHearing,
   hearingBriefMarkdown,
   hearingPermalink,
-} from "./hearing-model.js?v=2cba48fd759a";
+} from "./hearing-model.js?v=a073aa25cd70";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (v) =>
@@ -106,7 +107,7 @@ function header() {
   return `<header class="site-header civic-header"><div class="header-inner"><a class="brand" href="${url("home")}" aria-label="Civic Atlas"><span class="logo-mark">Ca.</span><span>${lang === "zh" ? "美国政治指南" : "Civic Atlas"}<small>${lang === "zh" ? "CIVIC ATLAS · 人物、事件与常识" : "THE U.S. POLITICS GUIDE"}</small></span></a><nav aria-label="${lang === "zh" ? "主导航" : "Main navigation"}">${["home", "learn", "institutions", "people", "topics", "ask"].map((v) => `<a ${active === v ? 'aria-current="page"' : ""} href="${url(v)}">${civicLabels[lang][v]}</a>`).join("")}</nav><div class="header-tools"><a class="header-search" href="${url("search")}" aria-label="${civicLabels[lang].search}">${icon("search")}</a><button class="language-toggle" data-action="language" aria-label="${t("language")}">${icon("globe")}<span>${lang === "en" ? "中文" : "EN"}</span></button></div></div></header>`;
 }
 function footer() {
-  return `<footer class="site-footer"><div><a class="footer-brand" href="${url("home")}">Civic Atlas <span>美国政治指南</span></a><p>${lang === "zh" ? "弄懂美国政治的基本规则，认识新闻里的人，看懂具体事件。" : "Learn the basics, meet the people, and understand a real political event."}</p><p class="fine">${lang === "zh" ? "原 Senate Atlas。资料按标明日期保存；并非实时新闻流。" : "Formerly Senate Atlas. Sources are dated snapshots, not a live news feed."}</p></div><div class="footer-links"><a href="${url("glossary")}">${civicLabels[lang].glossary}</a><a href="${url("about")}">${civicLabels[lang].about}</a><a href="${url("photos")}">${civicLabels[lang].photos}</a><a href="${url("saved")}">${lang === "zh" ? "收藏的参议员" : "Saved senators"}</a><a href="https://github.com/Jameslovecs/senate-atlas" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/Jameslovecs/senate-atlas/issues/new" target="_blank" rel="noopener">${t("reportIssue")}</a><span class="fine">${t("noAccount")}</span></div></footer>`;
+  return `<footer class="site-footer"><div><a class="footer-brand" href="${url("home")}">Civic Atlas <span>美国政治指南</span></a><p>${lang === "zh" ? "弄懂美国政治的基本规则，认识新闻里的人，看懂具体事件。" : "Learn the basics, meet the people, and understand a real political event."}</p><p class="fine">${lang === "zh" ? "媒体快讯定时抓取；简报与人物资料按标明日期核对。" : "Headlines refresh on a schedule. Briefings and profiles carry their own review dates."}</p></div><div class="footer-links"><a href="${url("glossary")}">${civicLabels[lang].glossary}</a><a href="${url("about")}">${civicLabels[lang].about}</a><a href="${url("photos")}">${civicLabels[lang].photos}</a><a href="${url("saved")}">${lang === "zh" ? "收藏的参议员" : "Saved senators"}</a><a href="https://github.com/Jameslovecs/senate-atlas" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/Jameslovecs/senate-atlas/issues/new" target="_blank" rel="noopener">${t("reportIssue")}</a><span class="fine">${t("noAccount")}</span></div></footer>`;
 }
 function hero() {
   const counts = { D: 0, R: 0, I: 0 };
@@ -320,6 +321,7 @@ function render() {
   let content = renderDiscoveryView({ data, lang, view, params, follows, notebook, query: questionQuery, submitted: questionSubmitted });
   const discovery = content !== null;
   if (!discovery) content = renderCivicView({ data, lang, view, params, completed, answers });
+  if (view === "home") content = renderNews({ data, lang, params, saved: storage.read("news-saved", []) });
   const civic = content !== null;
   if (civic) { /* Civic routes are rendered by the guide module. */ }
   else if (view === "directory" || view === "saved" || view.startsWith("committee/"))
@@ -333,9 +335,10 @@ function render() {
   else content = emptyPage(t("unknownProfile"));
   $("#app").innerHTML =
     header() +
-    `<main id="main" tabindex="-1" class="main-container ${civic ? "civic-main" : ""}">${content}</main>` +
+    `<div class="channel-layout">${renderSidebar(lang, view, params)}<main id="main" tabindex="-1" class="main-container ${civic ? "civic-main" : ""}">${content}</main></div>` +
     footer() +
     '<div id="compare-tray"></div>';
+  if (window.matchMedia("(max-width:1000px)").matches) $(".channel-menu")?.removeAttribute("open");
   updateResults();
   updateCompareTray();
   document.title =
@@ -449,7 +452,17 @@ document.addEventListener("click", async (e) => {
   if (!b) return;
   const action = b.dataset.action,
     id = b.dataset.id;
-  if (action === "language") {
+  if (action === "news-save") {
+    const valid = [...data.news.items, ...data.newsWire.items].some(x => x.id === id);
+    if (!valid) return;
+    const stored = storage.read("news-saved", []);
+    const ids = Array.isArray(stored) ? stored.filter(x => typeof x === "string").slice(-300) : [];
+    const next = ids.includes(id) ? ids.filter(x => x !== id) : [...ids,id];
+    const ok = storage.write("news-saved", next);
+    render();
+    document.querySelector(`[data-action="news-save"][data-id="${id}"]`)?.focus({preventScroll:true});
+    toast(ok ? (lang === "zh" ? "收藏列表已更新，保存在当前浏览器。" : "Reading list updated in this browser.") : (lang === "zh" ? "浏览器未能保存收藏。" : "Your browser could not save this item."));
+  } else if (action === "language") {
     lang = lang === "en" ? "zh" : "en";
     history.replaceState(null, "", url(view, params));
     render();

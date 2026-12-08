@@ -120,3 +120,11 @@ Thirteen House members and twelve other hearing witnesses still have no reviewed
 - Browser at 390px: checked long English department names, Chinese cards, homepage, hearing brief and historical-event article. No horizontal overflow was observed. Bessent's Chinese alias search returned Treasury; the result opened the correct card. Language switching retained the department selection. The card's credit link opened the matching photograph with its source and license.
 - Browser: downloaded the Chinese Huang brief and inspected the saved Markdown for edited headings, the lead, evidence notes and official links. Followed the stablecoin hearing's later-event link to the GENIUS Act article. Checked the court appointment explanation and an English AI-hearing lead. No console errors were recorded during these flows.
 - The final copy review updated hearing review dates to December 4 and balanced mobile hearing-title wrapping. Full video/transcript review remains outside the coverage of these sourced briefs, as disclosed on site.
+
+## News channel — December 8, 2026
+
+- 54 JavaScript tests and one Python feed-parser test passed, including bilingual brief provenance/routes, filtering, date ordering, corrupt saved preferences, escaping, allowed publisher domains, duplicate removal and rejection of future feed timestamps.
+- Eight dated bilingual official-source briefs and 20 NPR/PBS source headlines seeded the release. The House funding source also returned HTTP 200 with the expected committee title.
+- Browser: desktop feed and sidebar; save a brief, open Saved and reload; economy/immigration categories; English/Chinese switching; expanded next-step details.
+- Browser: 390 × 844 collapsed/expanded category menu, Chinese story layout and existing state map; document width remained 390 pixels with no horizontal overflow. No console errors in checked flows.
+- Automatic headline refresh runs in the GitHub deployment workflow every two hours; the first release exercises this same fetch/check/build path. Future scheduler execution depends on GitHub Actions availability. Chinese briefs and directory facts remain editorially maintained.

@@ -1,5 +1,5 @@
-import { parseHash, route, safeUrl } from "./model.js?v=2cba48fd759a";
-import { localText, resolveQuestion, suggestedQuestions, topicHasUpdate, stepLabels, questionLimit } from "./discovery-model.js?v=2cba48fd759a";
+import { parseHash, route, safeUrl } from "./model.js?v=a073aa25cd70";
+import { localText, resolveQuestion, suggestedQuestions, topicHasUpdate, stepLabels, questionLimit } from "./discovery-model.js?v=a073aa25cd70";
 
 const escape = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 function helpers(lang) {

@@ -137,3 +137,7 @@ Open an [issue](https://github.com/Jameslovecs/senate-atlas/issues) with the aff
 The December 4 revision studied six examples from three complementary publications: Ballotpedia for profile structure, AP for action-led reporting, and BBC News 中文 for clear explanations and attribution. The result is original English and Chinese copy, with factual claims still sourced to official records. See [the benchmark study](docs/EDITORIAL_BENCHMARKS.md), [the copy audit](docs/COPY_AUDIT.md), and [the applied writing rules](docs/PLAIN_LANGUAGE.md).
 
 To update a department head, review `data/government.json` and the matching portrait in `data/cabinet-portraits.json` together. Builds reject a photo whose recorded name differs from the current leader. Photo restoration and checks cover both image registries: `python3 scripts/refresh-media.py --check` (or `--download` to restore missing files).
+
+## News channel
+
+The homepage now has a permanent topic sidebar, reviewed bilingual briefs, source headlines, category/edition filters and a local reading list. GitHub Actions refreshes NPR/PBS headlines every two hours and deploys automatically; reviewed Chinese/English briefs remain an editorial task. See [news publishing and operations](docs/NEWS.md) for how to update without AI, check failures, and disable the schedule. No new paid service or API credential is required.
