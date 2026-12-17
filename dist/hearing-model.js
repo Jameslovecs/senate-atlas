@@ -1,5 +1,5 @@
-import { route } from "./model.js?v=a073aa25cd70";
-import { outcomeMarkdown } from "./discovery-model.js?v=a073aa25cd70";
+import { route } from "./model.js?v=415dd87265b9";
+import { outcomeMarkdown } from "./discovery-model.js?v=415dd87265b9";
 
 export const hearingText = (value, lang = "en") =>
   value?.[lang] || value?.en || "";

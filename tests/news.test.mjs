@@ -22,3 +22,18 @@ test('feed escapes external titles, handles empty categories and links both lang
  for(const lang of ['en','zh']){const html=renderNews({data:fixture,lang,params:{edition:'wire'},saved:12});assert.ok(!html.includes('<img src=x'));assert.ok(!html.includes('href="javascript:'));assert.ok(html.includes('&lt;img'));assert.ok(renderSidebar(lang,'home',{}).includes('aria-current="page"'));}
  assert.match(renderNews({data:{...data,news:{...data.news,items:[]}},lang:'en',params:{category:'immigration'}}),/No items here yet/);
 });
+
+test('Chinese wire headings never fall back to English and English remains available on demand',()=>{
+ const fixture=structuredClone(data);
+ fixture.newsWire.items=[{...fixture.newsWire.items[0],title:'House overrides a veto',titleZh:'众议院推翻否决',translation:{status:'passed'}}];
+ const html=renderNews({data:fixture,lang:'zh',params:{edition:'wire'}});
+ const headings=[...html.matchAll(/<h2>([\s\S]*?)<\/h2>/g)].map(x=>x[1]);
+ assert.ok(headings.some(x=>x.includes('众议院推翻否决')));
+ assert.ok(headings.every(x=>!x.includes('House overrides')));
+ assert.match(html,/<details class="news-original"><summary>查看英文原题/);
+ assert.ok(renderNews({data:fixture,lang:'en',params:{edition:'wire'}}).includes('House overrides a veto'));
+ fixture.newsWire.items[0].titleZh='';fixture.newsWire.items[0].translation.status='held';
+ const held=renderNews({data:fixture,lang:'zh',params:{edition:'wire'}});
+ assert.match(held,/这条新闻的中文翻译正在核对/);
+ assert.ok(!/<h2>[^]*?House overrides[^]*?<\/h2>/.test(held.split('<details class="news-original">')[0]));
+});

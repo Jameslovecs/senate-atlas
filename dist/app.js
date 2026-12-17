@@ -1,5 +1,5 @@
-import { renderNews, renderSidebar } from "./news.js?v=a073aa25cd70";
-import { messages, partyKey, glossary } from "./i18n.js?v=a073aa25cd70";
+import { renderNews, renderSidebar } from "./news.js?v=415dd87265b9";
+import { messages, partyKey, glossary } from "./i18n.js?v=415dd87265b9";
 import {
   committeeId,
   filterMembers,
@@ -9,19 +9,19 @@ import {
   validateStoredIds,
   safeUrl,
   sortMembers,
-} from "./model.js?v=a073aa25cd70";
-import { renderHearingRoom } from "./hearings.js?v=a073aa25cd70";
-import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=a073aa25cd70";
-import { stateMapRoute, mapStateLabel } from "./state-map-model.js?v=a073aa25cd70";
-import { trackPageView, analyticsDisabled, ANALYTICS_OPTOUT } from "./analytics.js?v=a073aa25cd70";
-import { renderDiscoveryView, discoveryTitle } from "./discovery.js?v=a073aa25cd70";
-import { cleanFollowState, toggleFollow, markTopicRead, cleanNotebook, addNotebookQuestion, topicMarkdown, questionLimit } from "./discovery-model.js?v=a073aa25cd70";
-import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=a073aa25cd70";
+} from "./model.js?v=415dd87265b9";
+import { renderHearingRoom } from "./hearings.js?v=415dd87265b9";
+import { renderCivicView, civicLabels, civicTitle } from "./civics.js?v=415dd87265b9";
+import { stateMapRoute, mapStateLabel } from "./state-map-model.js?v=415dd87265b9";
+import { trackPageView, analyticsDisabled, ANALYTICS_OPTOUT } from "./analytics.js?v=415dd87265b9";
+import { renderDiscoveryView, discoveryTitle } from "./discovery.js?v=415dd87265b9";
+import { cleanFollowState, toggleFollow, markTopicRead, cleanNotebook, addNotebookQuestion, topicMarkdown, questionLimit } from "./discovery-model.js?v=415dd87265b9";
+import { learningProgress, checkAnswer, guideMarkdown } from "./civics-model.js?v=415dd87265b9";
 import {
   selectHearing,
   hearingBriefMarkdown,
   hearingPermalink,
-} from "./hearing-model.js?v=a073aa25cd70";
+} from "./hearing-model.js?v=415dd87265b9";
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (v) =>

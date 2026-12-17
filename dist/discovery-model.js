@@ -1,4 +1,4 @@
-import { normalize, parseHash, route, safeUrl, validateStoredIds } from "./model.js?v=a073aa25cd70";
+import { normalize, parseHash, route, safeUrl, validateStoredIds } from "./model.js?v=415dd87265b9";
 
 export const questionLimit = 500;
 export const localText = (value, lang = "en") => typeof value === "string" ? value : value?.[lang] || value?.en || "";

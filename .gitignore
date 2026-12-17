@@ -12,3 +12,6 @@ data/candidate/
 coverage/
 *.log
 .openai/*.local.*
+
+.venv-translation/
+artifacts/

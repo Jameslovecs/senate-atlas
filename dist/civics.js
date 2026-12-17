@@ -1,9 +1,9 @@
-import { renderStateMap, renderStateDirectory } from "./state-map.js?v=a073aa25cd70";
-import { stateDirectory } from "./state-map-model.js?v=a073aa25cd70";
-import { discoveryEntry, discoveryNav } from "./discovery.js?v=a073aa25cd70";
-import { personPhoto, placePhoto, placeAsset, portraitAsset, portraitCredit, renderPhotoCredits } from "./media.js?v=a073aa25cd70";
-import { route, parseHash, safeUrl } from "./model.js?v=a073aa25cd70";
-import { textOf, regionName, civicStates, filterPeople, personPath, searchCivics, checkAnswer } from "./civics-model.js?v=a073aa25cd70";
+import { renderStateMap, renderStateDirectory } from "./state-map.js?v=415dd87265b9";
+import { stateDirectory } from "./state-map-model.js?v=415dd87265b9";
+import { discoveryEntry, discoveryNav } from "./discovery.js?v=415dd87265b9";
+import { personPhoto, placePhoto, placeAsset, portraitAsset, portraitCredit, renderPhotoCredits } from "./media.js?v=415dd87265b9";
+import { route, parseHash, safeUrl } from "./model.js?v=415dd87265b9";
+import { textOf, regionName, civicStates, filterPeople, personPath, searchCivics, checkAnswer } from "./civics-model.js?v=415dd87265b9";
 
 const escape = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 export const civicLabels = {

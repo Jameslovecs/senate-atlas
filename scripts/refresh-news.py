@@ -61,9 +61,15 @@ def main():
             sources.append({'name': name, 'url': url, 'checkedAt': now.isoformat(), 'ok': True})
         except Exception as error:
             print(f'{name}: refresh failed ({type(error).__name__}); retaining prior dated headlines')
-            items.extend(x for x in previous['items'] if x['sourceName'] == name)
+            items.extend(x for x in previous['items'] if x['sourceName'] == name and now-dt.datetime.fromisoformat(x['publishedAt']) <= dt.timedelta(days=14))
             prior = next((s for s in previous['sources'] if s['name'] == name), {})
             sources.append({'name': name, 'url': url, 'checkedAt': prior.get('checkedAt'), 'ok': False})
+    cached = {x['id']: x for x in previous['items']}
+    for item in items:
+        old = cached.get(item['id'], {})
+        if old.get('title') == item['title']:
+            for key in ('titleZh', 'translation'):
+                if key in old: item[key] = old[key]
     result = {'checkedAt': now.isoformat(), 'items': sorted(items, key=lambda x: x['publishedAt'], reverse=True), 'sources': sources}
     target.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
     print(f"Saved {len(items)} dated headlines; {sum(s['ok'] for s in sources)}/{len(sources)} sources refreshed")

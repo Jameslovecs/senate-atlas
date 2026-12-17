@@ -1,0 +1,66 @@
+[
+  {
+    "id": "override-not-veto",
+    "en": "House overrides the president's veto. Senate votes next.",
+    "good": "众议院推翻总统的否决。参议院接下来将表决。",
+    "bad": "众议院否决总统的法案。",
+    "must": [
+      "众议院",
+      "推翻",
+      "否决",
+      "参议院"
+    ]
+  },
+  {
+    "id": "proposal-not-law",
+    "en": "Senator proposes a ban; it is not law.",
+    "good": "参议员提出禁令建议；这尚未成为法律。",
+    "bad": "参议员通过禁令，现已成为法律。",
+    "must": [
+      "提出|提议|建议",
+      "未|不|没有|非"
+    ]
+  },
+  {
+    "id": "attribution-denial",
+    "en": "Prosecutors allege fraud. The senator denies the allegation.",
+    "good": "检察官指控存在欺诈。该参议员否认这一指控。",
+    "bad": "参议员欺诈罪成立。",
+    "must": [
+      "指控|声称",
+      "否认"
+    ]
+  },
+  {
+    "id": "future-hearing",
+    "en": "Supreme Court to hear an appeal on December 19.",
+    "good": "最高法院将于12月19日审理一宗上诉。",
+    "bad": "最高法院已裁决上诉。",
+    "must": [
+      "最高法院",
+      "将|定于",
+      "19"
+    ]
+  },
+  {
+    "id": "numbers",
+    "en": "Senate votes 51-49 on a $3.9B funding bill.",
+    "good": "参议院以51比49票表决一项3.9B美元拨款法案。",
+    "bad": "参议院一致通过拨款法案。",
+    "must": [
+      "51",
+      "49",
+      "3\\.9\\s*B|39亿"
+    ]
+  },
+  {
+    "id": "closed-not-close",
+    "en": "Alaska officials close investigation into Senate race, find no criminal laws broken.",
+    "good": "阿拉斯加官员结束参议院选举调查，未发现违反刑法的行为。",
+    "bad": "阿拉斯加官员密切调查参议院选举，发现违法。",
+    "must": [
+      "结束|结案|终止",
+      "未|没有|无"
+    ]
+  }
+]
