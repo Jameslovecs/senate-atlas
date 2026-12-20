@@ -1,322 +1,322 @@
 {
-  "checkedAt": "2026-12-17T16:52:09.033163+00:00",
+  "checkedAt": "2026-12-20T04:22:20.798830+00:00",
   "items": [
     {
-      "id": "wire-4a9615a926744a00",
-      "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next",
-      "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-17T16:13:05+00:00",
-      "titleZh": "众议院以压倒性多数投票推翻特朗普对爱泼斯坦透明度法案的否决。参议院随后表决",
-      "translation": {
-        "sourceHash": "b20eb28a8e66d1741959da102993b603d5a83c2e7ecbc51969cce9c17c6cacd1",
-        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-886ac5c51972b7e3",
-      "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
-      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
+      "id": "wire-f55818279cf1e7aa",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
       "sourceName": "NPR",
-      "publishedAt": "2026-12-17T16:08:21+00:00",
-      "titleZh": "爱泼斯坦幸存者对特朗普否决爱泼斯坦透明度法案作出反应",
+      "publishedAt": "2026-12-20T00:38:41+00:00",
+      "titleZh": "一名美国士兵因涉及马杜罗突袭投注被定罪。以下是需要了解的信息",
       "translation": {
-        "sourceHash": "5d5361c73b664d6711b88e4e5a00c9fa87db51fb51aed5cc955067fc8ec89a42",
+        "sourceHash": "dca8e732cf1a1a514097e99442d5ec06ec979bd0b6d90eab111054fe130e55e9",
         "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-9de13872cf2ed4bc",
-      "title": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
-      "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-17T15:59:59+00:00",
-      "titleZh": "阅读特朗普关于否决第二份爱泼斯坦文件发布法案的完整声明",
-      "translation": {
-        "sourceHash": "d3f457902fec88a5195a4561761dfc5815e6df51a0ec4d762527f0775d747b2d",
-        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-d7e616fb8377228c",
-      "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon",
-      "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-17T14:46:08+00:00",
-      "titleZh": "观看：卢特尼克称，Alice Huang及其丈夫“很快”将被起诉",
-      "translation": {
-        "sourceHash": "44375de843815eb6884ea33b3f7e7bc3b5ffbf4de1760bf08a795c6ec62c9494",
-        "engine": "reviewed",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-a45cfe75bb59a4f8",
-      "title": "Trump vetoes 2nd Epstein files bill, daring Congress to override him",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him",
-      "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-17T14:40:25+00:00",
-      "titleZh": "特朗普否决第二份爱泼斯坦文件公开法案，挑战国会推翻否决",
-      "translation": {
-        "sourceHash": "3fc6326c39bed9856fd0b14f404676e8cb7c73c799218c80a54810a8bf19d45d",
-        "engine": "reviewed",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-d71f30851e42d25c",
-      "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
-      "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-17T14:12:52+00:00",
-      "titleZh": "实时更新：商务部长卢特尼克在参议院就人工智能芯片和中国问题的听证会上作证",
-      "translation": {
-        "sourceHash": "8737aff71699da35e884ef9dc7006226d3c5bd40c0215f94c0c040c4bc8397af",
-        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-cce5e86fb37bc7eb",
-      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-      "sourceUrl": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "id": "wire-37cf41eb14f3dabd",
+      "title": "Tense moments at Turning Point USA's 'America Fest'",
+      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
       "sourceName": "NPR",
-      "publishedAt": "2026-12-17T12:13:24+00:00",
-      "titleZh": "特朗普否决爱泼斯坦法案。此外，最高法院将听取司法部对E·简·卡罗尔案的上诉",
+      "publishedAt": "2026-12-19T22:27:15+00:00",
+      "titleZh": "Turning Point USA“美国节”现场紧张时刻",
       "translation": {
-        "sourceHash": "4cd0a84aaf6ef3273b843fed40fb1cd9b7b5ae0abec06f273892459d6d734274",
+        "sourceHash": "2a4d6b6e4dbf827f482585cc4093074031e7a7a35536c92a5c8617be97079648",
         "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-bec78c7b230cbf55",
-      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "id": "wire-a475be70ac5492bf",
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
       "sourceName": "NPR",
-      "publishedAt": "2026-12-17T10:00:00+00:00",
-      "titleZh": "现场直播：英伟达丑闻持续发酵，商务部长霍华德·卢特尼克到参议院作证",
+      "publishedAt": "2026-12-19T21:00:36+00:00",
+      "titleZh": "鲁比奥称索马里难民是‘威胁’，拟驱逐数千人",
       "translation": {
-        "sourceHash": "cc8d48877b05d0c3da92bb23a7e5163404e0ed08343eb3db3b9f0c86219eb9e6",
-        "engine": "reviewed",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-9ee0b1ac301fa193",
-      "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
-      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-      "sourceName": "NPR",
-      "publishedAt": "2026-12-17T10:00:00+00:00",
-      "titleZh": "联邦监狱系统已陷入崩溃边缘，该系统负责人表示他有一个计划。",
-      "translation": {
-        "sourceHash": "53e87273c4124374c2bc8c611e177659758b999e61fb85c91e867fe0c8bd9d10",
+        "sourceHash": "5a01e2c7fdaf42355945f01a706fe10288f53843aedb68f8a6558b7be62782fb",
         "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-b4987c10aa9312e8",
-      "title": "Swing voters weigh in on Nvidia scandal",
-      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
-      "sourceName": "NPR",
-      "publishedAt": "2026-12-17T09:25:16+00:00",
-      "titleZh": "摇摆选民就英伟达丑闻发表看法",
-      "translation": {
-        "sourceHash": "1403d2cbc7feeb48989a0482fa95826046c836f33b10595d1c6bb777893d029d",
-        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-bb29fb46d150a7a5",
-      "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
-      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
-      "sourceName": "NPR",
-      "publishedAt": "2026-12-17T09:20:14+00:00",
-      "titleZh": "前美国贸易官员探讨卢特尼克在英伟达及出口管制中的作用",
-      "translation": {
-        "sourceHash": "d610c76632454e6d8e1444c5927ddb2df690705416caa7d9f8bcb74719a299dd",
-        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-279f9cc151502d56",
-      "title": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote",
-      "sourceUrl": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-      "sourceName": "NPR",
-      "publishedAt": "2026-12-17T05:26:09+00:00",
-      "titleZh": "众议院推翻特朗普对爱泼斯坦透明度法案的否决，将进入参议院表决",
-      "translation": {
-        "sourceHash": "ce2092ee3ded1aff151f23a65e12902f0079901f1a632fc839b8888296f18626",
-        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-c5231c03d80a2b4d",
-      "title": "What's in the farm bill Congress is racing to pass before the year ends",
-      "sourceUrl": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
+      "id": "wire-df72053f2eb0faed",
+      "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
       "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-16T23:40:35+00:00",
-      "titleZh": "国会赶在年底前推动通过的农业法案，包含哪些内容？",
+      "publishedAt": "2026-12-19T20:51:20+00:00",
+      "titleZh": "直播：范斯在凤凰城Turning Point USA的AmericaFest大会上发表演讲",
       "translation": {
-        "sourceHash": "79bab4da78bcdaab317094a9c647896fd62741bb6b8ad59dcc4dc37105b37f4b",
-        "engine": "reviewed",
+        "sourceHash": "2af88b2945895696d4dcbcd6c45b430a19fb46d485dabb39d73693ca4fca3d38",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-3f72ea331858e659",
-      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-      "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+      "id": "wire-339069b83211b088",
+      "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
+      "sourceName": "PBS NewsHour",
+      "publishedAt": "2026-12-19T17:26:33+00:00",
+      "titleZh": "特朗普的华盛顿特区国民警卫队行动即将依赖更少由共和党控制的州来提供兵力",
+      "translation": {
+        "sourceHash": "4a98d1f42339d2f3fbe9c5d6540428e1630a848a2ca5c80fa03cb470233822ae",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-6ab7a3488815cdd5",
+      "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects",
+      "sourceName": "PBS NewsHour",
+      "publishedAt": "2026-12-19T16:24:08+00:00",
+      "titleZh": "法官对12月31日就特朗普华盛顿项目举行听证会的时机表示怀疑",
+      "translation": {
+        "sourceHash": "ea69c6d01e27176e92b081e6aab2925165b82205cdc609557465cd0ff97f0407",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-5414aa7af0f6cc23",
+      "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
+      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
       "sourceName": "NPR",
-      "publishedAt": "2026-12-16T22:57:06+00:00",
-      "titleZh": "特朗普的一项命令导致联邦选民登记表仅限英语，并引发诉讼",
+      "publishedAt": "2026-12-19T12:37:34+00:00",
+      "titleZh": "霍华德·卢特尼克在国会前的一周经历颇为艰难。他的证词揭示了什么？",
       "translation": {
-        "sourceHash": "54216ca73b099e57f97c55d3e265eeab58ed2368f97ad2250d1e062ba92e0185",
+        "sourceHash": "30b05ca172ff3aec8902561ff48cd51a171d14f575c0802310c2b2daa715d4f4",
         "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-ec498b48fa789f9d",
-      "title": "Rep. Henry Cuellar, whom Trump pardoned, may now be facing a censure in the House",
-      "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+      "id": "wire-fd798923f65a00ce",
+      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
       "sourceName": "NPR",
-      "publishedAt": "2026-12-16T22:52:15+00:00",
-      "titleZh": "被特朗普特赦的众议员亨利·库埃拉尔可能现在将面临众议院的谴责",
+      "publishedAt": "2026-12-19T12:37:24+00:00",
+      "titleZh": "政治周报：国会推翻特朗普对爱泼斯坦的否决；卢特尼克就英伟达接受质询",
       "translation": {
-        "sourceHash": "c3e1c71fe8846462ff67b3e3cb877a89ffe46687af3a0b6be6d4d894efffca5a",
+        "sourceHash": "6e8d835b1f6093cca9180c7f87e86ade42d3f5489c1a8c25cf2bc921f321830d",
         "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-4a7c25f7a89fa37b",
-      "title": "The U.S. spent $3.9B on private immigrant detention centers. State oversight could suffer",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/the-u-s-spent-3-9b-on-private-immigrant-detention-centers-state-oversight-could-suffer",
+      "id": "wire-3719002cfc0b2505",
+      "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
       "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-16T22:46:10+00:00",
-      "titleZh": "美国花费39亿美元用于私营移民拘留中心。州级监管可能受损",
+      "publishedAt": "2026-12-19T00:31:58+00:00",
+      "titleZh": "无永久居留权的索马里难民可以被驱逐，卢比奥裁定",
       "translation": {
-        "sourceHash": "99f4b7935e857748d7f5cdf828ffe3fdf6c7ace602b10ce213186536028385e0",
+        "sourceHash": "0787802bda6780879dbe6bd82f85dbd504e606ea26c7d56899a81aa4e9a2872d",
         "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-a59726b37a5768ca",
-      "title": "Trump's Medicaid cuts stripped many legal immigrants of benefits. Here's how one family is navigating changes",
-      "sourceUrl": "https://www.pbs.org/newshour/nation/trumps-medicaid-cuts-stripped-many-legal-immigrants-of-benefits-heres-how-one-family-is-navigating-changes",
-      "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-16T22:02:12+00:00",
-      "titleZh": "特朗普削减医疗补助使许多合法移民失去了福利。一个家庭如何应对这些变化",
-      "translation": {
-        "sourceHash": "c7941af0b77680a9fd4077dcd74477f77d4e09d9f9013d19122d46bb1b320158",
-        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
-        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
-        "status": "passed",
-        "errors": []
-      }
-    },
-    {
-      "id": "wire-3de353bb3f16f1aa",
-      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-      "sourceUrl": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+      "id": "wire-d464d9e4f94d9f9a",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
       "sourceName": "NPR",
-      "publishedAt": "2026-12-16T21:52:47+00:00",
-      "titleZh": "最高法院将听取特朗普对E·简·卡罗尔诽谤判决的上诉",
+      "publishedAt": "2026-12-18T23:47:40+00:00",
+      "titleZh": "众议院伦理委员会对众议员科里·米尔斯提出刑事调查建议",
       "translation": {
-        "sourceHash": "7c0aace1c08bf340526533466aad924d1a839198ffb89cc83c9e5e997eed8056",
+        "sourceHash": "c573b0b7b1f68a3c876d71a6ca5a6e61a92d61ba3b28b4fd972cea2db0e4637f",
         "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-b388d15841050d31",
-      "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+      "id": "wire-0d4e51dd4c1516f3",
+      "title": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade",
       "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-16T21:52:28+00:00",
-      "titleZh": "阿拉斯加官员结束对美国参议院选举的调查，未发现任何刑事违法行为",
+      "publishedAt": "2026-12-18T23:42:52+00:00",
+      "titleZh": "随着特朗普政府对古巴的言论日益激烈，美国入侵的可能性有多大？",
       "translation": {
-        "sourceHash": "14821bf7a6ece9a340cca824e49fb9f6c5b79371eb1c5353918fa1bbcf7f4231",
+        "sourceHash": "b02eb4ce5a47d1363685b7d24b46ad12969307698636c8e377cd5b7e13c806b5",
         "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
     },
     {
-      "id": "wire-9f5695df1ec55e51",
-      "title": "Federal panel moves to exempt Trump's plan for Lincoln Memorial promenade from its authority",
-      "sourceUrl": "https://www.pbs.org/newshour/politics/federal-panel-moves-to-exempt-trumps-plan-for-lincoln-memorial-promenade-from-its-authority",
+      "id": "wire-fda0c18f04002704",
+      "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+      "sourceUrl": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
       "sourceName": "PBS NewsHour",
-      "publishedAt": "2026-12-16T21:10:54+00:00",
-      "titleZh": "联邦委员会推动将特朗普的林肯纪念堂步行道计划排除在自身管辖范围之外",
+      "publishedAt": "2026-12-18T23:35:14+00:00",
+      "titleZh": "布鲁克斯和卡佩特探讨特朗普否决爱泼斯坦文件的政治后果",
       "translation": {
-        "sourceHash": "713fb6298c5f13f868579a34a856c0129c8ed3850a616ef6803d02a0d7a9b38f",
-        "engine": "reviewed",
+        "sourceHash": "7126b8826178702e637c8e3a6af920ea0be175b6978555977a0fb1ac7b063efd",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
         "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
-        "evalVersion": "headline-zh-v4",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-fb0f8ad4442f504b",
+      "title": "The Nvidia scandal is coming for the Trump administration",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+      "sourceName": "NPR",
+      "publishedAt": "2026-12-18T23:07:39+00:00",
+      "titleZh": "英伟达丑闻将波及特朗普政府",
+      "translation": {
+        "sourceHash": "393a995e364ba39b16ac5d39631aeae91a8546503608ab3c8f0be7c1f627bd60",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-9bfab1ae7562616b",
+      "title": "Arkansas Supreme Court chief justice challenges suspension over bar exam scandal",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal",
+      "sourceName": "PBS NewsHour",
+      "publishedAt": "2026-12-18T22:43:46+00:00",
+      "titleZh": "阿肯色州最高法院首席大法官挑战因律师资格考试丑闻而被暂停职务",
+      "translation": {
+        "sourceHash": "b3dfcd709ee40dc9d7d272e8e72e912f7f841c195e56838bf3f5d0b193bbe376",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-c80c05211bcd203f",
+      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+      "sourceName": "PBS NewsHour",
+      "publishedAt": "2026-12-18T22:33:47+00:00",
+      "titleZh": "特朗普表示他将在明年与金正恩会面，同时威胁要从韩国撤军",
+      "translation": {
+        "sourceHash": "0fc217b208e0547a81d72c4e1d7b8a48a67d7b76e2f39047f5a5ead366c14415",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-fc504ae84d734f5a",
+      "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
+      "sourceName": "PBS NewsHour",
+      "publishedAt": "2026-12-18T21:17:51+00:00",
+      "titleZh": "众议院民主党领袖杰弗里斯公布新一届国会前100小时议程",
+      "translation": {
+        "sourceHash": "7856dfb4dcde1adbb5ec9e28e092441b6d7b19708ed6a93a3fc6622223aa2256",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-461e8c20bf8e28fa",
+      "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+      "sourceUrl": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
+      "sourceName": "PBS NewsHour",
+      "publishedAt": "2026-12-18T19:23:08+00:00",
+      "titleZh": "美国国务院反驳中国关于特朗普与习近平在晚餐会上谈及台湾的言论的说法",
+      "translation": {
+        "sourceHash": "71135599e979bbac5d67c4864e7c53cd83b89b49314b4cea2b4158f44ce451f2",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-bd9f7436b623e6aa",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "sourceName": "NPR",
+      "publishedAt": "2026-12-18T15:53:15+00:00",
+      "titleZh": "国会通过备受期待的农业法案，联邦SNAP补助金削减推迟两年",
+      "translation": {
+        "sourceHash": "37ed6b933d5559b3ac338ab3a10493a125ec5761a228b0e7665c1051f3be9bee",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-32a938a4db501dbb",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "sourceName": "NPR",
+      "publishedAt": "2026-12-18T15:52:14+00:00",
+      "titleZh": "汽油降价在即？国会表决使E15汽油全年合法化",
+      "translation": {
+        "sourceHash": "db6161717eba1b1a78fb7510ae055e26b2ee8e5ca99ff5b6fa1db0001505eb98",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
+        "status": "passed",
+        "errors": []
+      }
+    },
+    {
+      "id": "wire-1b6b0a0033f4981a",
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+      "sourceUrl": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "sourceName": "NPR",
+      "publishedAt": "2026-12-18T15:26:52+00:00",
+      "titleZh": "在爱泼斯坦文件之争中，托马斯·马西最后说了算，胜出特朗普",
+      "translation": {
+        "sourceHash": "90b9d2f74b056b4b7a4f61adaa81a9906d14f068fb01e94f48dcc348b393833b",
+        "engine": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+        "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+        "evalVersion": "headline-zh-v6",
         "status": "passed",
         "errors": []
       }
@@ -326,20 +326,20 @@
     {
       "name": "NPR",
       "url": "https://feeds.npr.org/1014/rss.xml",
-      "checkedAt": "2026-12-17T16:52:09.033163+00:00",
+      "checkedAt": "2026-12-20T04:22:20.798830+00:00",
       "ok": true
     },
     {
       "name": "PBS NewsHour",
       "url": "https://www.pbs.org/newshour/feeds/rss/politics",
-      "checkedAt": "2026-12-17T16:52:09.033163+00:00",
+      "checkedAt": "2026-12-20T04:22:20.798830+00:00",
       "ok": true
     }
   ],
   "translationHealth": {
     "passed": 20,
     "held": 0,
-    "evalVersion": "headline-zh-v4",
+    "evalVersion": "headline-zh-v6",
     "engineError": null
   }
 }

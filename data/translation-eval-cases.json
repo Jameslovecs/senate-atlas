@@ -62,5 +62,16 @@
       "结束|结案|终止",
       "未|没有|无"
     ]
+  },
+  {
+    "id": "no-untranslated-action",
+    "en": "Rubio moves to deport 2 people on Dec. 31.",
+    "good": "鲁比奥拟于12月31日将2人驱逐出境。",
+    "bad": "鲁比奥拟于12月31日 deport 2人。",
+    "must": [
+      "驱逐|遣返",
+      "31",
+      "2"
+    ]
   }
 ]

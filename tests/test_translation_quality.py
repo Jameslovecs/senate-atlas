@@ -16,6 +16,16 @@ class QualityTests(unittest.TestCase):
   self.assertEqual(evaluate('Senate may vote','参议院可能表决'),[])
   self.assertEqual(evaluate('Spend $3.9B','支出39亿美元'),[])
   self.assertEqual(evaluate('Supreme Court to hear on December 19','最高法院将于12月19日审理'),[])
+ def test_observed_live_translation_regressions(self):
+  self.assertEqual(evaluate("Tense moments at Turning Point USA's 'America Fest'", 'Turning Point USA“美国节”现场紧张时刻'), [])
+  self.assertEqual(evaluate('Hearing on Dec. 31', '听证会将于12月31日举行'), [])
+  self.assertEqual(evaluate('A U.S. soldier was convicted', '一名美国士兵被定罪'), [])
+  self.assertEqual(evaluate('Deport 2 people on Dec. 31', '12月31日驱逐两人'), [])
+  self.assertEqual(evaluate('Cuts face a 2-year delay', '削减计划推迟两年'), [])
+  self.assertIn('numbers_changed', evaluate('Cuts face a 2-year delay', '削减计划推迟三年'))
+  self.assertIn('untranslated_news_word', evaluate('Rubio moves to deport thousands', '鲁比奥拟 deport 数千人'))
+  self.assertEqual(evaluate('Rubio moves to deport thousands', '鲁比奥拟驱逐数千人出境'), [])
+  self.assertIn('thousands_magnitude_changed', evaluate('Rubio moves to deport thousands', '鲁比奥拟驱逐数万人出境'))
  def test_white_house_is_not_the_house_of_representatives(self):
   self.assertEqual(evaluate('White House announces policy','白宫宣布新政策'),[])
  def test_feed_health_rejects_stale_duplicate_and_wrong_source_translation(self):
